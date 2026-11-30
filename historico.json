@@ -1,166 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Vendas do varejo caem 4% em outubro e Centro-Oeste tem a maior queda regional, diz Cielo",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWlKQWEwUndHSUlCNkk0bXdWME9Fam96bTBoU3BWeWhLT05lQjdiU3Flb19aRHByZUVYTllZV2UwS2dQblppdUZHeGdFbGVaTmE5UVBWTkVkQlpYdHk3UlF5ZkgybEttUzRBeUpCRmdJYmdYdnA4aHpuZnlWa2w4dGtIbw?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Varejo cai 4% em outubro e Centro-Oeste registra maior retração do país",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1JmZERqbTg1STJtTFAyS1loN1hLZFFERDVTWXQzS0ExOENfbzlyVFQ2N3ZUWkJmdXYxWWkwVFE5c1hKai1PZi1LcmVxNGJUWXB1bC1uSlp4UW9XcGZobjVnVjdYaTNSaEtWTjN3SmpvcjJ6UUdxSVJnZ3U5aU5tQTk1RnFMLUNyRTNYSVFqTWFLWkNMcWdfSWhqejAxcFJfRDV3UA?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Cielo: ICVA aponta queda anual de 4% nas vendas do varejo em outubro, descontada a inflação",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ204WWtuY2czWlBhMy1nNnV0MUFMR2cxTm9aUlk2Z1JoWXVsTG1EbVQ3LVluUndTNjcyeDF3M0I4S004VUloUi0xaDlkbjRubW14UUlQRlJsQ0R1NUNxRDFoVHNHOENLZVh6WEd4ZkxDQjRiUHdWcC03c1AxNWRIVmxRbXFJX05uN2Zmd0lNd0xFVnptUjR5ZHp5dTVqRVdORnVjVm1wd2Jpc1ZrTXJScnpvbWNJX0NudWRBb0hqUHpQSEhIckVNazhKWTVVb2R1LWFpMk1XbnNNU0JUS3I0RmlB?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "ICVA mostra queda real de 4% nas vendas no varejo no Brasil em outubro",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UdmlMTTY2X0I0cEVKY3AwZTRPM3ZoSDhUYVpDLWM3SEpJcEo4LThiRzA0dExSckVmWV9ycmYwRWVHWmVCb0lsUVhJN2c5N3Y2OXY2MkY0WGdOSm04bG9zYWlOZ214Nzg1dVRYVlNEcHQyZnFPcDlr?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Consumidor gasta menos: Varejo brasileiro sofre a 17ª queda mensal em 2026",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa09wbVhzcm56WmRVeDBUNnhIODZIeWZWT0Znb2x1Z0p6eWtNT3pTTnFxaEdoLXBQQ0ZSTUJYa2NqcFBiVW9Ddjd3UGtPSjI3MUFxYWJWcEd4Q2FIWWpXbTJtazQyeDVLR2plTU1wb08wdDFZREo1WnZJSlAzSTlxX2M2MlNlcUJ0VC1fM0xUdTl5REx5MHhJcUlmNmE4d3dUMDlqRHBrV1pvVERYRU1abjRQTkg1bHV0?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Vendas do varejo brasileiro recuam 4% em outubro e acumulam 17 meses de queda",
-      "link": "",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí é condenado por restringir ida ao banheiro e assediar funcionários",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1RsUnFvVUVUWmdPUW5LeDB5Vl9wTUtTa2FlQVpPUmhyZUpfZ0xGczZqSXB6eFRTSjNwbmMxeGk1Tkk3aG80UjNJb0tCUmZKZEF5bWh5LWRrdXl4N0pJdVQ0MHRxN2NSVDFMUG5CcnM4cDdpLUh3Skppa2tsdmNpdW1abG1seHlzWkhUUU53SUJvdjFxNmN3RzFDd3NZQ054cHB1ZGlIbThBNWo3MW1IUEVHMjdaWE5xYkFJT1BNYTVRQQ?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí terá que pagar R$ 50 mil após denúncias de assédio",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRkZ5M281a3R2UHhlUVdlWHh6QzFsV19WM0JjY050SXV1cGg1aWFxZHY1UWFERjlhTjByb295d0tDUjB0NVZSNkcwdDVrZUotNTMyUFNOa1FsVFNZTWJ2QjdrdFFoRU9TS3ZvWWl3MkdWU2ZvQk9xWWlxellRb1RFR0d1TjRpN2lSNUpJeDRfSURrYkZQdUZTU2ZtUDVfTGww0gGmAUFVX3lxTE80ang2dVdrZFUzdnpVWW1GWVhFUDI2UDJ0OHRjQ2RLLUk5UUtqSWZvbU1qSWpYNzh0QUpnVnlJbGdFa3lVSHBtYTdZbUY0ZWlhblE4REk5TUUzVFprZ0lhZFlhTFE1cFN0SWl4OUJTWW9Ba29kMDBZVHJTTjRWZVNVejZ3NHJMQ0ZIS0VrUk1TVEdZSkwwOW5ia280Y2NxczhMbkdFSUE?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí reduz alavancagem para 2,15 vezes no 3T26",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDFCODVROVVtQnRKdGxldmItT1IwR2thU0MtUURUNENtbnY5aEtlYVFzM25NMEEtYmhLRktwUm8zMFVQUjBSaDlTRjlvVlVvSVFKUlBJT2M4aFdYMmdQa3RKNUF5UUhzM2txaUZ5NEpHemtTTGZtU2tBdTVtaEdydERYUHdRMnFMQmVhNFd3?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí aponta crescimento de 3,9% nas vendas após o fim das bets",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGU0MDFoNUtuOWdfNU5peVhvOHpWckY5LUNTeTdCeWpoQ2U3WnB6TWQtMUhteGxvajRlVE5FdklWWnlQZC1JWUk3dUtlcWtFamhmRUs2TVNoNjdGWkFnWWZweUpnNlkzN1dFa2dvOHVTNFNlR3hCVzQwRW00OFhlb3V6R2d6bkI3eFduYl9vMDlWeFVMX1J6dVRRd1JMQld4OEt4d2tR?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí (ASAI3) é condenado em R$ 50 mil por limitar idas ao banheiro e assédio",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUEhFbVViWEoxc3I1NGdiWUNfWmFhWEVEZ1VyNjZWNGlVZnpfcmFBZjNidXB6QUxSd05YZnpYQV8zUlZNOGo0MFAxSXZPQzRhT3RmTW12N0V1NXlBOTJEb1hMdFJRa3N0Zldpd0xKOUpXbFBKelNxUlBjbGhWWGJoSGEtTE9VWWl0dy14MWRqdjlxcF8tbVJIaUhCTmlKNVZhb0ZRcG82enY4ZmYySk9ROXJWU25LTFhIcWtEVXRnR1rSAcABQVVfeXFMT1BIRW1VYlhKMXNyNTRnYllDX1phYVhFRGdVcjY2VjRpVWZ6X3JhQWYzYnVwekFMUndOWGZ6WEFfM1JWTThqNDBQMUl2T0M0YU90Zk1tdjdFdTV5QTkyRG9YTHRSUWtzdGZXaXdMSjlKV2xQSnpTcVJQY2xoVlhiaEhhLUxPVVlpdHcteDFkanY5cXBfLW1SSGlIQk5pSjVWYW9GUXBvNnp2OGZmMkpPUTlyVlNuS0xYSHFrRFV0Z0da?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Justiça condena a rede Assaí a pagar R$ 50 mil por restringir banheiro e assediar operadores de caixa",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNnQwU3N6TXJ0Z1ZpdHEtVGptcVQwLWJQRDZ4RDJWME5iMVF0WG9acTRGR19SSldlOHpiNmdzUFZpLVB3RUxNd1lJaGg2bWQtY1R5OVVfbmRiaTltZ05rY2w3TjdtdTRWaFJQaElYVkllaWwyX25fSGJQZm1lWGRoTFhJMHFPR1dvRWl4WkVudHVNT1V6aF9HNERkQ01uM0ZwNVR3dGExblFOd0FRMVJpT2FBX3c1dTVEVFdGSkJUdC1pRTBzRV91cl9KWlRwVWdRQ3luZmhxeVdlR3RRYS1MSjhEYmV6MnlqVkJj0gH6AUFVX3lxTFBPMlFxbDUyc3RKRzVKNmxISnpHaEhPNEhTLU5UNUJzM1I2RmloRm4zSzQ5N3ZPaExvcnE2dEJZNU1uRm5jNGx2anZITzZIaDBMaWxRSmdMcG1KUVB6SktvejRycW04UDhEZDNuV2JxWHUtQmcwOFdma0JsSURJOVZfMi04LTlTQlJzNjNjc0tBN2tINlZ5V0NOb2w5VUloM1hWSloyREhjcTFJMHdLV2dZazhQWUhPc2tJdjRkVGhUdGJJU0x1eEdVeFhTQ0wyWm1SNU13RlFWWVRmWHNEaGplQXkzaGZ0QXRTa2tJWGNxMkNxVm5ZV0VQZ0E?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí sente aperto no bolso dos brasileiros e lucro decepciona; XP vê sinais de reação",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSF9peUVvZGVGRlZtQnVwZTZYMjh3dE1QUmFHVVRveWlVOUtnM1JnWjJEVXZWcjlLOEdfcXVfNnY1SElQaDlWbTRoYS05VTlwZ0xqMjNWV09GWGota2pKMlVCaUx4LVlQMUpmVUNHT2UzbC1fcWFXc3g1ZDBHUWtEODY3bEdjNXI5bmJBMzJNUkdZMUhxYi1pQTVacmM2OEN4Q19uSXB1WTlWaVVHVm85bGR2R2hsUWY3NUt0TGR4dGMwYjlJeWMwV2VJczdvNUo2VEVsZlJLeWJsSzNESjNaWTFnRWNzUHM?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí é condenado a pagar R$ 50 mil por restringir idas ao banheiro de funcionários",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0YxY08ybkJ4dkszV2xkRFY1MEFoallPQldpMWh2RXc1dEJ4cU9KeWhsLXU0d0p2aUFfWW9MSmNkSjRkVmpPWWx1djdBRTdpQ1pBWVUxT2RtaWx6MlFYdUlHb2JZTzlGWWRybE00eE5iUnJrRG9scVJFcngtc1BOYm5hRkNzMmF0TVFyVTBHVDBQVHZuQ1pqWDdvaERIcXpkQUdiUlNKYlpUZw?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Vendas do Assaí crescem 3,9% após proibição das bets, mas analistas apontam recuperação incerta",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdk9TY1pMU3VLRktpQkd1NkdMQURJSFdlb1lYek5odFg3NFpBX1dLU2tXMXZLRnIzOTFsVzh4dG9PcTJOM0h4NllZM3VXajVmVi1hVUJYZlNQZ21acGdpbmJSSUJuUUpleEI3Ym5sdTJRV01OcXlhdGdxcXp5bzBZdUxxd0psdVYzYW03dHVOSThOaEdtaDAxUnNaVnVjR0JTdkRsR1ZFZmpwdnU1b2RPT2FWSXZtM2hGdGxGM1FlYUNIeGEyOEU0Um1n?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí é condenado após funcionários relatarem restrição ao banheiro e humilhações em SP",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxRVpMUElWX251eDlpRWF1WEF4TDdIakZTYkpRcGx1Sjk2SXM2UnZHa2tfNEpGYWF5cmxDOUpEMEZtMXpuWXcxWUZscklFQ0JaM3gzNmh5T1dUVnpUVjVTQk9sU1FzZkllbW5tMTM3eVJpTENROGJWcQ?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Justiça condena rede Assaí por humilhações e restrição ao uso de banheiros",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSi1JZjVIYVFBb1dRYXhxc1k2dlhuQ1JJQVpyTjhvd1h0ZTRqc083UUpzM1Q2WVQ0SG03V1d3X3J4TVRCZHQyd290LVJ4bXEwTGloWndvaTZoQkdVMjFKUGlYdFRGT1NHY0NxaWxtZG1LbmNDTi1IZjlfTi0xUkRfVkJZQnpCOTg4T0ExM0FvSXdscEpJdE1fdl80VDF3OGM0bTJvZmdFa2RlZTFBWmlGSGhLYURiWFQ3ZGRkTw?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Assaí é condenado por assédio e registra crescimento de vendas após proibição de bets",
-      "link": "",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Supermercados BH incorpora mais quatro unidades do Epa",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazFDd2pBOE94MlpQWmJDME5yQkxlbDdTN0hINmNiN0VBU0tRNjFwT2d0S1FGMEpabUNZT1Z5c0c1eHRVN3RwU2R5QThUMU5ab05TWndZbkRJRFZyWmtPcURubUkwS0xMZWlKdW1oR2tueUkwVWJoMWNWaFJ6RmJMOHJvMGotYXRCa0hPWUNFZG5TZkk?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Mais quatro lojas que eram Epa passam a operar como Supermercados BH nesta segunda",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjJEc1cwVUkwQ2dzZnlCcmFxdmIxd1dRRjBpZkJ5M3NTT09jeTFFRVpneTh2ZVpyYnEyWXRfX0x3RE9pcFRpdl82SXg3bTlCZnJPWDRkdl9RRk1WUDJBd0VPQ3lmYUs5QXduWDd6R1dyNnQ2Z21YUXdZMERQZmZwWk03UF9CQ0JaWUFsZlZkNnJ5V25rRkxwdnFGUGk1QmNZOS01czZrZWNrYUN0WGFjTWdBWGJ2UHZTb3NYaTU2VXoxSE55Z2c?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Supermercados BH assume quatro novas unidades da rede Epa em Minas Gerais",
-      "link": "",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Mais de 35% dos varejistas de Minas irão oferecer descontos de Black Friday",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmJqTUtkUzJoT28wMTNsRXVJNnkwN1J5MHEzYm54UEtTdUFlZGtlVFltX29WUVBBVC1SLUl1aGNtcEJkLVdoNk9EMkpvMU1VdGV1SXE2N2Q0R1pPcVJSUGRyMFVYZ2NtR1dzRTMxcVM4ektqeGo0ZWxjSmFsdWg4MGh1YTVQWXN0T2tUczJkVXBQU3M1aE41NUtZNnlyNTFCZkFNOVJwZWtJaWhQWGNQaGh1MUVRd1d0N0Yw?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Black Friday: O panorama do comércio mineiro para a temporada de descontos",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDMwaXJUblhHbS1naXFENzFyaXNrV2VrMm8zUTBQVzViVW9YZC04clZlN2VINHpKUDVpSFlkZHNYbmNwVnMtZExrV3plNDZubkhCQVNVN0w5Y2xUNHBzTS13NUVlb1pLNG5wUExzTk1DOERLMGJhU0JPbVBYVHJWS2p2akNaMG9pLWNXRWNpWlJIS1k0V2QzaTk4UGhNWmJ3bnhibjJLSEt6NXNOdlgycDM3T1NmNHROR01maE15QQ?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Unilider prevê inaugurar até três centros de distribuição em Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjN5MHZ0MjNaNGJwT2lsUTJUZ3FJZlZHZjNpYnFsUzNlMkY0bmJoalBlSDJMNmpaZEpNNVhmVmdNX1ZROF9ON3NqLXdRNC15enlWWXlXMGVnNGxuUEY3Zk9ZX3hJWXFoM1RwNC1weWNYQjhpRFZWaUltY2hKVzZUWFpKZlA1VGhmUndHa1BOM1YyT1lxaF9BNXFSTHBobjdEZG1EN0VyRjlYZ1I0OUlENnpBazlka3lYLWhkdkh1ZG9Wa3hXZzJR?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Mais de 35% dos varejistas mineiros planejam descontos para a Black Friday",
-      "link": "",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Fim das bets e Bolsa Família: varejo alimentar tem melhor resultado do ano em outubro",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUHpaS0pGZWZfMjlKdHp4MndjcUFFeTh6aHJmZ1NuN3NSbGZYUndRZnI2cnpOM3lKbl9YSnh6Q1VRamtxNklZa1oybE1nclFSdFRHTUFFWTRZRWZqVkNjdm9MalhzNWlvRk02UnY3czdWaUh3MGQyVXFKb0dzZTBIeWRqS2FTMnZZYW9qdVAzSmtFOW9IY2FPbzRuMldpZHNCVkh6TnluMVNhMi1HRUtNNDZTamRIX2xKRXVaWk5mZjYxQkdmdThHZ2phWGFKamVKU2VBT1UwSHc5dEXSAeABQVVfeXFMUHoxTVNIWFg5MWFabjdTQlE3MkNlMlBGb1E1UjVOOElpOUVGT1oyVlhEcjc0ZVo3RWZGQXotT0lYMjJVa3dsWDV1OXMwa3dQd1N3Uzl5eWJlZDA5X1MwVWlDemR6YzVCWFNMemd1aWVpR1p2TktHbnh0RGkzRW1yRUZBNFdFaVFsZVpkTW80aVBRLUdEMkZDam5Cb2o4MUNpTHljTUJLN0JySVlCWHBYUHZhckdnZTFFS3M2bDRBMlFLYWZ5MUxvaVdSdXRiZllQU0VuS0VJOGh6TDM2eUZBOGM?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Consumo de alimentos cresce após proibição das bets no país, diz Abras",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUtaTU9JbHlHNmFWdmZaZmNfQVhXbHhyb0Z6U2VIcV8tWmVYSmtuRmNvU2lIMk43Y0hLeGhkRWNnQ0NRZmpHWVhfX2hsS2dCdHp4UFg2TldWeVhaWktCaFAzOEJzNXFqeTZIOG9OYXZocV9FWndUQzM5THctM3RiYjh0alJyS3Jvd08wOEMtLWVzTjZCWXlSU1BZUDZ3UGlyYjg3akVWbmFuNjM2dmJMOEJ6cFBmUnVFMmc?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Proibição de apostas online impulsiona consumo de alimentos em outubro",
-      "link": "",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Tesouro Direto hoje cai mesmo com ata mais dura do Copom; IPCA+ 2032 vai a 7,71%",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMm5zemYxVW5rTE15LV9LWENGVjNINXpLaFVvNkt2d2ZyYW52NHFHbFI3cEMxZnBZOHYweHdKemVkM0xqMkhDb3FPTmczdllzVDBkRk15U09rNzFqc3d5WHRyMFNEVGtZOUtHMHhVWDNyMFludVhCU2dYY0hZdFJaWU5IY05wLVZ4YzF1X2ZTQl85Z1FSbEpFYzFoTjRmNTRVUU9IN3pwZVpTeXQ4X1ZjOHNiWEt5NGVxdGpwSzVjWEw4Y3F0ek04VDRyaTVoUmJZcjFDWjFR0gHWAUFVX3lxTE8ybnN6ZjFVbmtMTXktX0tYQ0ZWM0g1ektoVW82S3Z3ZnJhbnY0cUdsUjdwQzFmcFk4djB4d0p6ZWQzTGoySENvcU9OZzN2WXNUMGRGTXlTT2s3MWpzd3lYdHIwU0RUa1k5S0cweFVYM3IwWW51WEJTZ1hjSFl0UlpZTkhjTnAtVnhjMXVfZlNCXzlnUVJsSkVjMWhONGY1NFVRT0g3enBlWlN5dDhfVmM4c2JYS3k0ZXF0anBLNWNYTDhjcXR6TThUNHJpNWhSYllyMUNaMVE?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Ata do Copom deve detalhar por que ficou mais difícil cortar a Selic",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblhKMlp0OHBxTFVLTnU2V2k0SVRUZ1ZObDZ0UlFybHdIcnRUbTROSm9kRTF1SHhtaDZkUjNodDQwWDdhUnFWdjF3cGgwNVRJWjNNS3dhbUZUOXUyWkxfZmdVSVVsNXZFYmN4aGVqVUg2a0dVSF9mZDZiQTRnMXk3aWFRakF6dXB3MThDSUt6UnBOakJOcTBiay1UQTJYOXhhcXd5UlFJbTdYdlJ0NG5wYThiVmUtbklSd2xSeW1EVnU4bnNITUJJTWZQbWFkSFgxVjdKeEtZM2J4R0tsOEVLNVNRcw?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Copom diz que cenário de inflação exige juros mais elevados por maior tempo",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjN3M1ZpRVl0cDBmWmFXaDBBNXo4TlQtMzBYVm8taG10ZFhFTWlEZzJCNWJSaG52OVV3dXZsWTdoRXF2dWpJWklWVGZMRHNNSnNBY0xiLVNwVERmdzNsNXFENDA2ckVlcVdmbDV3Y2RoUUE4em1aZmlWQWVhTHJueWo0ZERhXzl1T0dJcU9oMU9XOGNrR0h4REQyZHh5SEpvNWx1czMtY3YyZWViX3c?oc=5",
-      "data": "2026-11-10"
-    },
-    {
-      "titulo": "Copom afirma que cenário de inflação requer juros mais altos por mais tempo",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGpsNHVCdzdUUXdKdXFvN0x6QTY5U3IyWE5pVWwzVFdTanBRa3NQbDR2WFJIRmRBRUYwbkdhajl1aFV5YWVGXzN2M0JOOERaZlphZDJQUkt2d2Zmck03UDBCSUEwN0NQUWdQRG1EV05nLUt4ZUdxcnc3NUQtaVU3Nk5nRmJfN1MwQ2NPYmRjQTg3TjdCSDhMN0NubExBOFhwMkow?oc=5",
-      "data": "2026-11-10"
-    },
-    {
       "titulo": "Banco Central alerta para inflação pressionada e defende manutenção de juros elevados no Brasil",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalRXMW9JZXpVRWZpYWpSS3p5N2F5SXVkb2p1ZTNRN0hSOXpSeWM4UXhnWEhBZ2lxbkxaRnh6OGFCcm1NM24xZkxucGRER0RzM3dHQnBmbWtkeU1jdFRKVFJ0eDV6RWpEeElpT0YzWnZsOHp2cW15TWlsaTg1ZW0xZ0lZMlM3TURsSzhvcjNZLU1IamdjV05QaUlxYWhlNzExWEpoWi1DNG54cWw4VUhDRnVkanpqRHVQbE4zSjdn?oc=5",
       "data": "2026-11-10"
@@ -3999,6 +3839,166 @@
       "titulo": "Netanyahu oferece cargo de premiê a rival para manter coalizão em Israel",
       "link": "",
       "data": "2026-11-29"
+    },
+    {
+      "titulo": "CEO do Carrefour prevê inflação alimentar entre 3% e 4% a partir de abril",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMllWOGNCSFRvOGltMTVGbWlYcUZNbFhlLU52MUlBNWRManFaR3M2OFlkcWpEUUZHQWp4T0l3VFV2eGhvRFEzV2VObGM1OEFOSGpoQzltR1VIUWwwdVBqeHM3Y25kX3lweHJkc3lWdkpfMUdWSjEzTE1lY0lRU1M4azJjM1M2eEtnRVZ4RkduUUFta2FBZVJmRGdYYVpSbUxPZ1Z6OFhrem1mbGh3WEE5R3Y2M21VMTJPa0dzY1FNUGY2YXhvZlE?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "CEO do Carrefour prevê inflação alimentar entre 3% e 4% a partir de abril",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Black Friday fraca coloca Natal sob pressão no varejo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGowYnRjRHNfR1FPeGJWWjIzNHFFME00MVZUUjFNR0J4cmc0TUpWNzBuckdROXZzWE85T2xERm9OM2ZHUXd5VXBVemFNZUlDVmxyMllFSnFKWmtHZVRCM2FnUnFXRkthQUFzcGI3Z1RRZTk0cjZhMlltb2Rhak5lWDlLRzhxTHI3XzBZamdxeFhwRk9YVnRCbHFJN0RJSERwalo2ZmloV2QybkowWGtWcA?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Black Friday 2026 no Brasil tem resultados aquém das expectativas",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZk80WHJlYmxZejVGdnIxaFF2NW1RN2lPSjNHM1ZVM1pxT1VleTBxaTNsUkpwZTNBakxyNm1JTk9tVVp1VENWWVd3amNELVFGS1hpQThfRm1SNzVlaGVqdlRqUTNRNHJBMDNWQWJaSHc2T1JsWnMzZVdPeXRhWF9JN1U4dUFaejd6SG12X1dSRFhCYVl3YzhsOW5vOXlvUQ?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Black Friday com resultados abaixo do esperado aumenta pressão sobre vendas de Natal",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Supermercados BH abre mais de mil vagas em feirão",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWxpbWg2QTZxcFNvZnlLM3pqZjRfOE8wV09OcnJLZm5ITTlnelplVDRqQjBySkxIVHdmTHBuR3lhLVAzRDNiVkxNMVF2X3pickx2ZjQ5X3dkbjEzdUdKMnJBWWZGSllGS3R4ekRza0lKYlNFcnkyQ0VNUWlWYjUxSldTZ0JvM1gwNVFHeUtocVB6WldoWGM3cXhaRDhaYU83dkxJQzNDWnVHS3F2SVB1bjFrMkFyVXcwWEJ4TFZENVFZbnBNYjcwVTNOUnE?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Supermercados BH abre feirão com mil vagas",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUFOUURkM2NqZEU0MVJBMlhUYmlFbU9rX1lvMzdMSlc3ZWs4SHdnUE5oMEJYUWdnMG5fWE8tVGJQb3RzaU5rLTFnZkZXS3dVUFZpcmIxQ1ZZQ21PT3dyaHVuZHdTSm91emNmd3I0bWtVTU8xcVhYdUZmLXl5Sm84TlJB?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Supermercados BH abre feirão com mil vagas de emprego em Minas Gerais",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "ASSAÍ UTILIZA BATERIAS BESS PARA ARMAZENAR ENERGIA E REFORÇAR A EFICIÊNCIA ENERGÉTICA NAS LOJAS DA BAHIA",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFNVQVdUcS04NUM3d0taeG8ySXR3ZTRVYWNaUTR2aHdIQTVxVmpIOEJhaWY2V25qazBZRUNjVXJKQS1iSHdrNzBMZnozN0gtQ2NCTW5ESmY5MDBWVkpqQlJRaEtmRGJ6US1aLVlQYTB3czFmTXRlNmIzZHJOV0o4c1BiYkowQmdUaklqQWZjTWMtQTBvOEMxVk4tRkM3RG5xeTFlck85b0M4dnpXeXp3aXUxLUQ2UjNPREZnb2ZHQXlPN29fWE14dGZKZXRvSjNVVGN2blBnbThWVy1f?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Assaí adota baterias de armazenamento de energia em unidades da Bahia",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Grupo familiar do Piauí, com 67 anos, investe R$ 100 milhões em farmácia gigante e supermercado",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaW9DTFFQUElPd2JTeEtIcFhtZ05aX21GaDlVd1lsaEFEcnpSUnAzZlRkWGhsVEdFT2lxVEg4RHY0S053TjZxOHl1ZFRnZ3hjTm9CODlJNUYwQkRuR1BPTy1UZ0VVS2hPSWlOeEJGQzA4d2pITDJzbVU1bEZCV2dIYXNOeFUxU25BOGpnVjEteHdxbnNEekZ4eXhfVEswbXV0S0g2VTJhejVpLVdkM1BoWVVHVG5SRkpxRVhKVQ?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Grupo do Piauí investe R$ 100 milhões em nova farmácia e supermercado",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Carrefour Bairro de São Bernardo encerra atividades neste domingo para troca de bandeira; reabertura ocorre",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUTAzSTdpbDQ1Y3dHMzV4cUtya2k0NWI4U1pSNE9RbmhTSlY5M0RPSWx3VVgtRXNVQWowb2MxSTRkQ3RJNXhETE56eUpRZUVHZ1pCRnVOSWhxWnc5MDNRZ0EtczZkY3NhajN0bVY4aHNWal9GcGZMUEVRWFlNUUxWTEdFLTJZaHc1bDhYWG0zTGZXM3JtVVlaWGhJX1JnakJ4RldTRXlrTDBudlFycmhOR3prdW5qdWNjMVZYakU2UGlTQ0RkWC1SQkY0TXVhM3BXNW5KVUJDanRBM2ZHMkdNWkFsQjhOVjJLTWNqMWlCSW9nMlhuRHZhNmRZc2I4LXhGNUZUZXV30gGLAkFVX3lxTE1xSF9SNTdseS1UZEs5X0hGSmVWSmplSTVieVlUbDFIWVpQMUxsV2RSc1pIRVBRUEl3QW9TR2NaRXd0WHplTkpSVEczWWNsRzZfTTd3ZTQ3eldpTzdfempqN1BXd3g5ck84cmVveG1yWTFHNmtrNUNwX0hORjF1bUxybGM2MlIzVHkzeEFpa0YzeHk0a3FPVU9NREtqVTUtMDd3ZmdDRkVNRjBHME1saWNuNW5yUFplS2lVTUVHWTl6eDBfZE5nS1E1Y2JhUUtqdWZpSlFxZjZncXpPc2drckpnTXU2ZUpsSXJpbUF1YzE4cHZfQmwwM1ZiMlZSOC1tNjFPOWZzTGFkMlhKOA?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Unidade do Carrefour Bairro em São Bernardo fecha para troca de bandeira",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Choques de preços devem levar inflação ao maior nível em quatro anos",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVh3QXB4ekNYc1AxV0ZyVHI5V0x5Q3RTWkJacThRY1RCemhVaWhzNG0yVU5fd19neDRpcG1KNXdXcDJrUjdvcnNCVUkzbXd4RGhpSTFJaDlxRkdWWkFBMG1OTFgwdFRZQXhkMWdPWFVXSF9TYUdqdHNFOEhuRVBqU0NwdThrRE10TER6QkZ4dW54ZVVtdGNUTE9qSWZjSndJdXA1OVRCTWVyejRD?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Inflação deve atingir pico em 4 anos com alta de alimentos e energia",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHg0WmJkSVk0UDF6MTNqR3ZIMTNsWExOUF9xMHRIUGJheUh1WVp1UmRpVkVNSWpLTVRndGMxV0w2ZGNzU2Z0bEZMcVMxLXN0LVZ2dktQTWFPYXFFZjl0NnVHNkFvVTRndnBydUd5VTlnWVMxVW5kWThZLTQwVjM4c3FNNWJzR1VPWHp2UkM2OUY5ajZNekMzc2owQkRYWmx5a2h2WXZBdU41YmpPb0RfbQ?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Inflação deve subir e alcançar máximos em quatro anos, alertam economistas",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlg4WGhQOGxTS01aLUZlREhqT01wNU1kalFnTlpGbkZLMlpmNDl2cm9ldDVPN3l0Q0Z4TnNKNWZKS0xkV0ZqWS1ObDRKQlJfNURVOEpoZS1kR0hsLVRMeDNnRm1qWXBSYnZVTjdWbzlaVXF0d0MtVVhCSE9ZbC1rRG9xR0ZBcURWTGc?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Choques de preços em série devem levar inflação a pico em quatro anos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTk1UcVV1TEhCS0RsU25rZjVJS2dUcVpwX2M3T3Y3UnBnZWNPQkhJVkxyRk4ycl8tVGxmY2ZsZlVrazkxbHVNUExYTEI3ZEphRVRhM3ozS2ZieDN2TmJxRUhhajVLeTNkZkIwWUlqdmwwOUN6SDdRcjdXa0tCVDgxaW9uNjhBLUFpWTBYRkJIbHJuZXlaYW1VNjNfUlNSX3doTTRBTGF6Z0oxdUdKTFhQeEVUWE5XMFHSAbcBQVVfeXFMTk5NVHFVdUxIQktEbFNua2Y1SUtnVHFacF9jN092N1JwZ2VjT0JISVZMckZOMnJfLVRsZmNmbGZVa2s5MWx1TVBMWExCN2RKYUVUYTN6M0tmYngzdk5icUVIYWo1S3kzZGZCMFlJanZsMDlDekg3UXI3V2tLQlQ4MWlvbjY4QS1BaVkwWEZCSGxybmV5WmFtVTYzX1JTUl93aE00QUxhemdKMXVHSkxYUHhFVFhOVzBR?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Inflação deve atingir o maior nível em quatro anos",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15SmtOQldPLWVVZ1otMXZSWkJ5STdxbjU3UlE0YTVYZS1Uck5RSFpITnYwQ0hHYmVwWUNsd2FRTUJPNGoyeEdDTHJ0Sy1CczBYN1Z6MW54aFV4LVB5cm5iQ0hjdVh3SmRWUHVFbnlVeHhBN2tWWnJLMW1xdw?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Pressão sobre o IPCA deve fazer inflação atingir maior nível em quatro anos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGxSUWVSRWYxbmgyU2FMcl9NSE1HdE5fN0pkWS1wYTM3MG5VcHpqRjV1SmdKaUJHTk1xcDdkNUNjS3dFY3gyZ2Qzd3ZxVFFfd1dBbkFIYV9VYTBmbTN5VDZ6NEQyNFpfWGhjaHZkQU9ENXJqc2dQdG9nSGx4THlLSHVRUTBTWEZGbnhoRWlYWHJ1UjNNRmFMQWdfM3U1UGhrMm1fWnZDUTVRb3ZTNUpKeER6Mmc0MHc?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Choques de preços em alimentos e energia devem levar inflação ao maior nível em quatro anos",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Moradia e alimentação consomem 57,1% dos gastos de famílias com até 2 salários, diz IBGE",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmEtclNuNWh6T01nYS1IbmRCdUlDd2ZRZXBMUl9SbW5JcjQ5dFRRb0lmSTBBcGpaRzltNXJQZnZ4SVllUTQ4aG1FbWx5a2EzUDQ2dTNhWXl4MkhvVG9NZEthUkM0WS1LLVRONGxxY2ZKaTNpU1RwR1ByaEFXQ3k2Q3VFclhvcjg4MHZEeTI2aHI0QTlIWlRj?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Famílias de baixa renda gastam 57,1% do orçamento com moradia e alimentação",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "13º salário deve injetar R$ 400 bi na economia, mas endividamento das famílias pode frear consumo",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdFpjejZSWXF6S1hMTWpzbTdWN1FXOVN1Ty1faGtfaTNzRnRseHBkQUdEakhMRXd5N2VpSjNXSTNGV3FKN0U5d1lSY0dhSU9kcWpsbUJpSV9NdHBuVHEzRjZhMVZWaHBBWDQ2NGVRMHFsd2hMM25ySW5ONWt2NWlCazcwemo2bDk4YzRkMzZkSWN0dGluSHhXYnJQRHBnMHNSYTBBMnlLRlU2d0JwTFNybExiakFKQlNsS3M0eHVJd2lsaFFmTUZqaWNkSHR1VXM5OGFsZDJOY1dqY3pxRGhMaU5rc0xmbFYydy1VcTNpOWFlTi1Zek9DdGpPMUt3aE9taGd2NQ?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Injeção de R$ 400 bilhões do 13º salário pode ser limitada pelo endividamento",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Rússia derruba mais de 1.000 drones ucranianos em uma única noite",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRnB2THdiaWpjQXQ1Z29TYmFiS1JISmlpSEY5cHlUblpRWWg2Ung4cXJwRVJGWWJIR1R6OW1sTXBxNnloUGJIMDZQNmxjNFpiZFYyUHItSVdTY0xuRHBTai1vOW5OOE5MMWhNRWNCR2NlOUpPTlhzLXZHSXJMNlF2UkhNYTV2ZUdBeFBtTXM1UHc4MVRLaEdLVFk5Yl82X0t0UC12X0pUZmlXU3JvSG9HM2JCZGg?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Rússia afirma ter atacado fábrica de cigarros da Philip Morris em Kharkiv, na Ucrânia",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzlrR093MWw2RkFBc0k2di1UVGZzcWFnSThGSFpXQWZtQjRxLUstc3NDRGp1STRJcDF1QVM0ZmRLTC0xOGxrUm02OUkxS1hlNlNqbHF6elRjSkg4b1hsVWhZMXdkR1BvYjFvbVJZMEhXUUJvbUxYaVEtQzBHOTYxbUNlbE9obGtXSnMtVzFWQ2FzeEdBalJjdDA2cnNjbGhxZ0xmTk1HSlpsYlNHTFBDTl96SWZETVlVdUVLUUNQbUFYUUNpY1BzZ0ZGM25rY19VdnZ2clFHY2I?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Rússia ataca fábrica da Philip Morris na Ucrânia e relata destruição de mil drones",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Líder norte-coreano, Kim Jong-un visitará a China",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMndtdVh3WXlud29YdnhCckFIaTJsZHJqZndMTUI0N09BdEJvMjJCUUg4QkNkVmltN1RyOXozSGxKZzJsRV82UzFKSmtvWFNZbEpYSlo1RDl6RjBRbkxBZ0tiMHI0d2hud29tMDROYWdxU1MwSlRKSXBrWmlTcDlFa3JBd1V6RTBwSnRWaEcwMWxlY1BWWlYtWl9PdzFDckFOMEdQcXoya9IBtgFBVV95cUxQVU9uTEU4Nk1Qai1XZTJzRHZFMi1TZF9SUUJaWXFrZGFrNlE2UW0wVE1hUVVtRjFCTFBjMmxQR3NvbGJuS2xKSmZvS1BsNzRjRUo3QkppODZsdFk3dG9XWlpHNHAyM0cxMXFfbXV2dVAyRDVOeVZzckxpRHFRQW5id3BlMzVUdUw2SXZSSFo4WWdRdUpFNHBMdE1vSVY5QXd5WHdJQkZLYmN2S3JncTMxdkdaVWh4QQ?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Kim Jong-un visitará a China para encontro estratégico com Xi Jinping",
+      "link": "",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkN3WWk0cmZGRHNiS29KQlk5dERWTVI2S2tHNVJvOGR5UEliek5qcGF5ajhkdlE0VHZ5SkNWaENzM1paUEhnd3JGXzFNdFJrZkFQMVVaY0diWE9OMTV3amZhUW5xTGd3dGJiWlVlelF0WDlxUFFOUjExcUNOMDBDY0hLRDk5RHp0aDN1dGVLR2VIN0VZazFvNm80cGtKRFRHQnVGQzJDYW9MVlBpRFU0by1PTVlsekFHd08yeGJ3WjIyTHfSAdIBQVVfeXFMUGVJb2laM3RjLVdNRmZaLWpBWHNVUC1ibmI1Tk5Bek1lc190RTdWbF9fNkNrNHJJSEdyemd0MzNrSmJ0UG41c3JQaTgzNGRDRzFNWXpJYUNveG9TckdzaWYwRGk0eDM3VEN1QWFZLV9JRThRZjBrcnNVeUxlXy16N095eUwxME14Sm41bk1BQThZSERqd3B0ZURqRjZDWUhBYVNsVzRnT3E2WUN1ZDFLaUNTOWpMdHFCQXhOMGNGZzVQeXEzMzJITnpZcEZ5ZTJ0Z1hn?oc=5",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Estados Unidos destroem drone iraniano no Estreito de Ormuz",
+      "link": "",
+      "data": "2026-11-30"
     }
   ],
   "curiosidades": [
@@ -4028,6 +4028,7 @@
     "A origem do carrinho de compras",
     "A origem do sistema de pesagem no hortifrúti",
     "A psicologia do preço quebrado",
-    "A Taxa de Prateleira (Slotting Fee)"
+    "A Taxa de Prateleira (Slotting Fee)",
+    "O truque do spray de água no hortifrúti"
   ]
 }
