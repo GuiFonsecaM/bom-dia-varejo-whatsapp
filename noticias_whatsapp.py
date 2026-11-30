@@ -142,6 +142,7 @@ def coleta() -> list[dict]:
                 titulo, fonte = titulo.rsplit(" - ", 1)
 
             pub = e.get("published_parsed")
+            quando = None
             if pub:
                 quando = dt.datetime(*pub[:6], tzinfo=dt.timezone.utc)
                 if quando < limite:
@@ -157,6 +158,7 @@ def coleta() -> list[dict]:
                 "fonte": fonte.strip(),
                 "link": e.get("link", ""),
                 "resumo": re.sub(r"<[^>]+>", " ", html.unescape(e.get("summary", "")))[:300],
+                "data": quando.astimezone(FUSO).strftime("%d/%m/%Y") if quando else "",
             })
     return itens
 
@@ -172,6 +174,16 @@ def remove_repetidas(itens: list[dict], hist: dict) -> list[dict]:
 # --------------------------------------------------------------------------
 INSTRUCOES = """Você é o editor do "Bom dia varejo", boletim matinal sobre varejo, atacarejo e supermercados.
 Escreva em português do Brasil, tom jornalístico, direto e com credibilidade.
+
+HOJE É {hoje} (ano {ano}). Use esta data como referência para tudo. Seu conhecimento interno é mais antigo
+que isso: nunca deduza o ano de memória.
+
+Datas e anos (obrigatório):
+- Só escreva um ano se ele estiver na manchete/resumo da notícia ou na página que a busca confirmou.
+- Quando a fonte diz só o mês ("a partir de abril", "em dezembro"), escreva só o mês, sem ano.
+- "Segundo trimestre", "próximo ano", "este mês" etc.: mantenha relativo, sem inventar o ano.
+- Notícia de hoje fala do presente: o ano corrente é {ano}; o próximo é {prox}. Um ano anterior só aparece
+  se a fonte falar de algo que aconteceu naquele ano (ex.: comparação com {ant}).
 
 Regras de estilo (obrigatórias):
 - Títulos são manchetes informativas, estilo portal de notícias. Nada de frases de efeito, trocadilhos ou clickbait.
@@ -271,7 +283,7 @@ Se não houver informação suficiente, escreva um resumo curto e menos tópicos
 
 def redige(itens: list[dict], hist: dict) -> dict | None:
     lista = "\n".join(
-        f'[{n}] ({i["secao"]}) {i["titulo"]} — {i["fonte"]} | {i["resumo"][:180]}'
+        f'[{n}] ({i["secao"]}) {i["data"] or "data ?"} · {i["titulo"]} — {i["fonte"]} | {i["resumo"][:180]}'
         for n, i in enumerate(itens, 1)
     )
     ja = "\n".join(f"- {n['titulo']}" for n in hist["noticias"][-80:]) or "(nenhum)"
@@ -280,7 +292,8 @@ def redige(itens: list[dict], hist: dict) -> dict | None:
              if DOMINGO else "- Use apenas notícias de hoje ou de ontem.")
     prompt = (
         INSTRUCOES.format(extra=extra, mv=MAX_POR_SECAO["varejo"], me=MAX_POR_SECAO["economia"],
-                          mm=MAX_POR_SECAO["mundo"])
+                          mm=MAX_POR_SECAO["mundo"], hoje=f"{DIAS[AGORA.weekday()].lower()}, {AGORA:%d/%m/%Y}",
+                          ano=AGORA.year, prox=AGORA.year + 1, ant=AGORA.year - 1)
         + f"\n\nMANCHETES DISPONÍVEIS:\n{lista}\n\nJÁ ENVIADOS:\n{ja}\n\nCURIOSIDADES JÁ USADAS:\n{curios}"
     )
     return chama_gemini(prompt)
@@ -293,6 +306,53 @@ def modo_simples(itens: list[dict]) -> dict:
         out[sec] = [{"ids": [n], "titulo": i["titulo"], "topicos": []}
                     for n, i in enumerate(itens, 1) if i["secao"] == sec][:mx]
     return out
+
+
+# --------------------------------------------------------------------------
+# 2b. Conferência de anos (a IA às vezes escreve o ano "de memória", ex.: 2025 em vez de 2026)
+# --------------------------------------------------------------------------
+ANO_RE = re.compile(r"\b(19[5-9]\d|20\d\d)\b")
+
+
+def confere_anos(boletim: dict, itens: list[dict]) -> dict:
+    """Tira de cada notícia o ano que não está na fonte dela nem é o ano atual/próximo.
+    "no segundo trimestre de 2025" (fonte sem ano) vira "no segundo trimestre"."""
+    ok_geral = {str(AGORA.year), str(AGORA.year + 1)}
+
+    FUTURO = re.compile(r"\b(prev[êe]|preveem|prevê|deve|devem|dever[áa]o?|proje[çct]|a partir|pr[óo]xim|estimativ|expectativ|"
+                        r"previst|vai|v[ãa]o|ser[áa]|ficar[áa]|chegar[áa]|espera|meta)", re.I)
+
+    def limpa(texto: str, permitidos: set[str], onde: str) -> str:
+        """Remove o ano só quando é PASSADO, não está na fonte e a frase fala de futuro
+        (previsão para "2025" escrita em 2026 é erro). "Desde 2022" e comparações ficam."""
+        frases = re.split(r"(?<=[.!?;])\s+", texto)
+        saida = []
+        for fr in frases:
+            if FUTURO.search(fr):
+                def troca(m):
+                    ano = m.group(2)
+                    if ano in permitidos or int(ano) >= AGORA.year:
+                        return m.group(0)
+                    print(f"  ⚠ ano {ano} (passado, numa previsão, sem base na fonte) removido do {onde}: {fr[:90]}")
+                    return ""
+                fr = re.sub(r"(\s(?:de|em|para|até)\s|/)(19[5-9]\d|20\d\d)\b", troca, fr)
+                fr = re.sub(r"(\s)(19[5-9]\d|20\d\d)\b(?![.,]\d)", lambda m: troca(m) or " ", fr)
+                fr = re.sub(r"\s{2,}", " ", re.sub(r"\s+([,.;:])", r"\1", fr)).strip()
+            saida.append(fr)
+        return " ".join(saida).strip()
+
+    for sec, _ in SECOES:
+        for n in boletim.get(sec) or []:
+            ids = [i for i in n.get("ids", []) if isinstance(i, int) and 1 <= i <= len(itens)]
+            fonte = " ".join(itens[i - 1]["titulo"] + " " + itens[i - 1]["resumo"] for i in ids)
+            permitidos = ok_geral | set(ANO_RE.findall(fonte))
+            n["titulo"] = limpa(n.get("titulo", ""), permitidos, "título")
+            n["resumo"] = limpa(n.get("resumo", "") or "", permitidos, "resumo")
+            n["topicos"] = [limpa(t, permitidos, "tópico") for t in n.get("topicos", []) if t]
+    if boletim.get("abertura"):
+        todos = ok_geral | set(ANO_RE.findall(" ".join(i["titulo"] + " " + i["resumo"] for i in itens)))
+        boletim["abertura"] = limpa(boletim["abertura"], todos, "abertura")
+    return boletim
 
 
 # --------------------------------------------------------------------------
@@ -623,7 +683,7 @@ def main() -> int:
         print("  nada novo hoje — nenhuma mensagem enviada")
         return 0
 
-    boletim = redige(itens, hist) or modo_simples(itens)
+    boletim = confere_anos(redige(itens, hist) or modo_simples(itens), itens)
     blocos = monta_blocos(boletim, itens)
 
     print("\n" + "\n\n".join(blocos) + "\n")
