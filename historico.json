@@ -1,256 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Após proibição das bets, varejo alimentar do Paraná registra alta de até 11,5% nas vendas",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkgwb01hNGd4ZkJ0VnZNaVNnUUNOa1hxbjVUMHVnYk9RaTlQMDVPd1pEbi1UclFqQWVXek1VNDBwYkJXY2tEME5fUXRIQWZaMzM3OTRJMmg1djAzaWpDU2UzM0hDNjBmSnNXTTJNcjVpeDNCcll3N202Y1p3a2htQy1rSlFVQ3Z5OG91cTcxbldURjJuZUIxcVBCWDd3Qll0cWVOd2JVOVhjc0swVXk3UTZPaHNaTDgxejBKZm5R?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Varejo alimentar do Paraná registra alta de 11,5% após restrição de apostas",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Maior supermercado do Norte e Nordeste estuda mudar horários de lojas com fim da escala 6x1",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV09TM0pxQ3JibnAzZms4bHVmdVZ3MzhRREFpSEpkZFktNmFCc1E5SHdEMUNuTkFvQ0g3UUZ2SXZqYzdQcmRZOTY3cWJDTDJORW9ITFFVSXd3VTdGX3hfMDhZMGtLcTdvVkF2YmJRU2JON1BzckQ0T1FHbmpYQ0VzVkQzdnNEUkhDNkpjVkxFdkFvb0ZuWEVJZnBNVXdmQ2VqU1hlQy1OUEZFcXUxNVJ6bnJ5QTZvbWNCcE5LQm1jNmpBLTdC?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Grupo Mateus avalia alteração no horário de funcionamento de lojas",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Varejo de Minas registra queda nas vendas, apesar de alta no faturamento",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFc1ZDdFajhiUERlSDJRMFBlMVJ4emZoZzdqUHRSZ3E3dWZKOHNZdXA0bml2QmZMRmdxZXF4ZnJlOE9mNUNMZkNsVEZ4ZHJ0dUJQdDBKNGNBYkktYl9jSFBmX0IxcTZZUU1fNENNc29mVXRhRVRwb3BYbUp4LU1vZnNremU?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Patos de Minas ganha a primeira unidade da Drogamart, nova drogaria do Grupo Economart",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFpKb2ZJU3kzdDlXdzBTUWYtVGVCOTZBX21sNjNxU1o3RktnbFRxYWNMcWZQckV6amRMQVBDcEl2cWh0VEZfcnlpcVBBWkZybTZjUXl1OV80UjA2ZktDQXFEWWQtYnc1Wk1hSTNmbTYteXMwMWRTXzNCaVpBMHE2bjJ2eDJBWGRJSW00Q1lrck40YnI4YVdqY0xlVHhzTHhXd3VhOTBfUjI3NHlJcFZxZjlkdE1EM2s2SlY2MTJndXNxRTlkODVrd3R3?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Divinópolis deve receber investimentos de três grandes empresas com aporte somado de R$ 1 bilhão, diz prefeita",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSVlRaGpQcmZvOGNQMVd5SVdraW1sUi1rQWt4WnpHWjdCX3dXb08xWmtsNG1oMEVSTjljelJoaFdWQTZuM1hIZ0RLdWFvM041T0dNbGx4cnRJZGNxSlBjU2NOM1p2VHIyYlBvcnV5bUZncGVHRG9mVzlCNHEwUWk2MEU5ZXJWdlRYOTFDcnN3TmZGbnpnNi1fRHlWalJXYmRZYmpZVnlkdVU5TVZvb2hjWk5xclNDN21aaVRhSktqUVZHd3MxTDZNcHE3R3JUdnBVUkVsaE9SY0ZSd2dqeE9FSGFqTmR1eWV2NFFB?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Varejo mineiro registra queda no volume de vendas apesar de faturamento maior",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Assaí faz mutirão com mais de 100 vagas para nova loja em Guarulhos (SP)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSEJNTjBTcVhCR0hrS1lzYlZQaWJnVGsyMV9uVmJQRmFORFMwOUdFR3hrNm9ldE83WUhGLTdPd09zbGVsbmNYVHh1eWxONFQ1ZFdxazR2NWhmaGttVll5alhiM1dZNkpHOUJmeEFCLVltQnNkaWJ4WkNhTWRQTm1Ib1l1c2QxaWZQbUpUTDFNeDRsTnVGRXd6Z1NiNEFOWHdFcFRN?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Assaí abre seleção para mais de 100 vagas em nova unidade em Guarulhos",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Por que Galípolo compara debate sobre juros a torcida organizada",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3FMa0tRTkdyRWtwWmdvdExFTFpfNFRodDFtYUN6TEN2dy1YNVhQX0hhT01FN2dkTUxOWmRnTkFEM081Vm9oVkpkRXZ4SmpPTnJqdU10ZFVyVXkxVWFzOTloV2JmY1J4RkRpSlFaMzBNUFJKaXBuSWI2Yi12U2JRaWVBT3o1Z3Q4aGVtVEloSlM3eS0wb0NPa0FRZ1VDWGdIMkFMdnBUSVE3cm9zTnhYQmt4aEFYWk9JU3c?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Presidente do Banco Central, Gabriel Galípolo alerta que queda da Selic não garante redução dos juros de longo prazo",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcmRydjhqV1E1b3daMHh0Y09ORVpxY3FBVTNMSjRHclJYR2dLVTR3YUtTM01CSl9KSXllVTh1RS02MHU4SDUtOGprSWNIVnRFaUg1N2dzZnNkcG9XOVJESWxqWHNacGlnb3FhZENjbV9fSDltcDRoRDZhYkt5aG9oWGhMM0NKNGhXU2lIX05MWE1haUtlQVA1NlJMT2hGY0ZTai1RbjRzRjAwN0RIVF9VX2NVaDdIMHFVRU42NWp3UjU0Y1pPSzExVkU4OGxXZ2lwWWFXdEN4Z3lpd2M0N1NZdm1wMkY?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Galípolo evita sinalizar próximos passos da Selic e cita incertezas na economia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTU1U3dnUmNCajRyelpNaTRnQ1d0WXFST3pHMEZqem5oMUxvTkNVUmVPaHZCYThwM29pcUlHSzhmclpNXzlpOGx3MXpRRndjcGNvMnBmRkdjZzJhOUNrTlk1SEttdjBsZEhjWGRLN0hXVHdpN2FrY3kwYUJaSnE0LUJocmhfMVRwazVDWGEzX3JzQlF6UExxWFg4b2M1MC1rSmNpQldXcGRHcEVjakFxTGl3?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Galípolo alerta que Selic alta não assegura queda dos juros de longo prazo",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Em meio à trégua, Irã diz ter atacado radar dos EUA no Bahrein",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdUhmNVFlZG9GZ2ozLVNRQ3g0Zk8xWDBoSkk4eWdJeDF6a3RIY0JlNjM3Y3RYRzFvNU13d2FTLVFDRHIycmIydmxaM19qdzZMb0V0cG5EUGw2T0M5WG9PX1JoZjdBckFNN0VaQXg0dkhxbmwzalluQ01NWlRFNFdkOG4tbFExZ056X0d2Vm15NzJMUlhEdTZVUkJrYjNtS3dUWnpoRTdGRE0?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Irã exibe arsenal militar em Teerã: 'EUA acabarão falhando e desistirão'",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2tLQmlZTVV0Mk53Unc0ZjlFN0ZaS3FkeUU5aHpHeEJHU09oNS1wWDZmN3JWdDJ3R0dpRXBIRzVsR1ZCdnZKSDRBaVlWdDdUc3BqOTdMODlKRnY1VXplalZ6M1NJVm91Ul9hdHFPQjRMM1pMY2ZBaUhGZmUyOFFaME1LOHdYVFJmYy14dFZ4UWZtUVI5NkJxZGt3U3BJWkU0YktDdXFXekFPZEt1WUpPQnBPRU1GWFVvbnRMZExn0gHMAUFVX3lxTE5scTBxeUtsR2hlZ0J5YnpXOHpPM0lRbHlZcEpXMVB6UDJWS3NlNGxXeTFaS2ZZTW5TSnl5Smp0WG00ZlM2Q3BkRmNsNEhmdkJqX2pqUmc0ZVN2empVRGk2SUF6c2h0N1dVZlRkdkFHZVFsSjZFNzBIMng5Sk5hc3NncHlWVVhCNTY3V3RPeTlraUFwaXBLSkNkbEJyeHVwelFvOEhDUk1McWxGMVBJd0NwdjJQWExWSWRUUHVWa3NFUm1QdF9pc29VdE1rdw?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Irã ataca radar dos Estados Unidos no Bahrein e exibe arsenal militar",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Ucrânia faz grande ataque de drones contra a Rússia, que segue atacando energia ucraniana",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMTBqUkZ3YU1VLVNGTjNNMF96cDk1ME9DN0FrNm5wZXdZcGpzSVVrRURqalIweDV1QndLbTdNZWY4VWxKRlhhU2FHTVgyUFk0TVR4QVdqelp5V0xDdTJkQms2V3VWQlRUcXpIdVdoWm1aRVFZMWtDM0I3OU9iME8tZ2lQODFfOVhwdDhDZzh0eVprempDVl9UNDM2cF9qa01FTTlzU2lZS1lhQ3pnY3JiN1lmaHdBLXNqa2JLNHZyeUlWLTRIWDB3X2dmMXRXMHpMZ0FoYlhVa9IB5gFBVV95cUxNdVV6c3JLcTQ5U2Q2QlNVNVctclF2d3Y1enVoUkZSQ19KeDdwZDBPRWZNNTR6REZvbG1jZEdTcTlhTS0wX2VVWmR0THluQi1SMFhhLTF6TG1ZcjA4Q3Z0dWZ1SDhZUUxYSzgyWU1UTEt4amVRMVRXcHhUa3JOMGpHUGVDVHRlT0RubXJXNW1VUjNJdXVTVDUwWFdzem1KbXh2UVZLYjh6eWFTdnJMWXNYaF8wcHZDaHdsdnlpZDRhX1pFdXlLNFp3NHhRcHdaTUpTX0lUZXRhVnZSVjlERzlsZ0Z3YjF0Zw?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Carro-bomba explode em Moscou e fere ex-assessor de político ucraniano; é o segundo ataque na semana",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYUhDaFJhVlFhVHF6MXI1TzlWWDB2WkZFeG91M3hHYTA4YWpJSUVFZjFFQVA1YXhvU2p4UnBBRWdXWUtyUmxoNW5McmN3alJoMnVaNkdKUEgtYXpqa0tGNnM1NnJQNjVOM2RtOFFVWTduaUFLT2lKVUV4d083ZW1tV29kY0TSAZMBQVVfeXFMUGJXdzFmOXdWN0xkOHlMY0RvbmpBYTI5RUdQcl93RS1pZTBwcjVNZXJQN1FHVm9kMG5SaTlscC1zMUlFdE1ZLURDeWk5bUNSaHJ1NURZWGJiRG9PejdmZlR6dmh3ZDdPbUFrS0ZTRXo4WE9MWFlNMy1EZTkzd1N1QjhNMDN2ZENIZmp0Qm1DZm1GWTIw?oc=5",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Ucrânia lança ofensiva massiva de drones contra infraestrutura russa",
-      "link": "",
-      "data": "2026-11-13"
-    },
-    {
-      "titulo": "Pão de Açúcar fecha acordo com Casas Bahia e extingue disputa de R$ 424 mi",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSDhwVzB3UkdhTm1fZkN3WXM3VC0zZHYwbnhaUUMyNlVlOWxxWWYxQmdiSFVSSjNSMk5uMC1jY3FucklNRlRET0VoTmpJXzZ6LTBZX2xPSkJCOW1iRnlFOGUzM1dGWktIdGc1TGRFSVViTUZCY3o2eWg1aUNPcmJvc0twRzlJZ3hWQlljN19OMWZ4ZTRsYndreVZ6cHg5VGxKRWtFcFFjUHpiNmFGLVRGT1Z1OUVBYmRTaGlIRUtaZ3FBbTZna1FmMnlmUQ?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Casas Bahia (BHIA3) e GPA (PCAR3) selam paz após disputa bilionária",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWgzNFNpejdFUlkxQ01KcUFTVHZwb0VGZDhYaTBLRGljMi1jOWo3U19fYk5PemYxMmJNYVY4SkxsZ092SFV2MGtjWkRLVmpqaHF5aXJtMUlzX2Nhd3l3dk9KOTkzNlpYVTFhYzl1OWhmVC1Ub2ZDR295aEFrUk41LXZ0VDFsZE56NUxFdm05YWExdDdiQVNlc2hB?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "GPA e Casas Bahia encerram disputa judicial de R$ 424 milhões",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Outras 5 lojas passam a operar como Supermercados BH a partir desta sexta-feira (13/11)",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcFd0dDJMZWltUTRfR3RxTjRuUGpSNWw0WjVCS1RBaFZBYVpwaDNocXE5VWUzYUQyN1FlWDFaQjBmVHcyTnBnSlhsNkFPbDZZQXNDNmdWTGFHdGlNeFFLSUxadE9xTUZZVTZxWWFYdVhDdW5mck1kY0VrWURkbGpnOTVSTk5RSUxPbzZGUDA1WW9XU0d4N3BiVTFHR2ZONlI0TjcwSW1GZ2dTZGlwZ2NwQ3BrQk1aSFpJcm1XWC1YVVl2VU9pRk00WHZydw?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Segundo maior evento do setor supermercadista no Brasil reúne mais de 60 mil participantes em BH",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUHhRNllyU0xaODRHY24tQlRzZl9zRGo0d25qQnh3bDRBTXJuMnhyT3NlYzNvcVJhT3g0SWMwSjdreHIwMWpyOEppc2ZEajc0MWZ2bHVfOFJQa3dlZnhnVU14aU8tY1hxZGxSZlYwSHpOTjZLZWJ6b1VUZlVRXzYzUDQ1MHlQeWR3RndJS0stMlJ1Wnc3SEZWRWwtUU1fYTVqTDNzQVNCU09mTTBwbWhMa2RTcDR0R2xhN0h6MnpRVFpYa1M1Vy1kb2tpRWk4bUduR2Ruek5xWURORGM2MlR4S2lVcGVnWFJQX3FjZGlJUURaczNxcmNfdm1oUXpCako1SjVhVGp6SQ?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Supermercados BH assume cinco novas lojas e participa de grande evento do setor",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "MPT quer R$ 1 milhão em indenização do Atacadão por manter trabalhadores sob calor de até 32°C",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODJrS1ZDRE51X3BZWXRqb25ZU3FrRzZNb2dPZ2trcTdld2xROUU1dmk4eDdyNnVreFpnckxpMUlPLXlYU1Bqdk1Jc3l6TXh4dWZJRjV1bl9vUUxmcWVLRjZYYjFJajJpamdUZlhEMHVadmtoV0RUMnRLVGJvbFFGdDYxNEhXaXE3WmF3Tk5RNXUyaTE5NEIyR0NFYnB2NDlaTGE0clQwRFRkN2xreVQtcS1IMnZXc255X0JQQjVFWFlvdzlCR0lFWGtrektmQQ?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "MPT processa Atacadão em Sergipe por calor excessivo e cobra indenização de R$ 1 milhão",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRThpMGdpQWJlM18yekg3aUJ3QjY1UV9ROFo0blVBLWcwY0J4RlZQT3BkNEdUQk9aN29OOVRhMmd5czJlZUtsNV9xSDVkcFFIc1RkaWc5OGVyTnlPbVRTcDRvVEtldGszTTVxVFpIb2xEWWVpUGZSeVZ0MGJQYnd3Z2Q5RWZVMGpFY1J3TkZhUm5VZG9Id0dzM2RxUnpRMWFkblR0a0VROXpGMWJL?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "MPT processa Atacadão por calor excessivo em lojas de Sergipe e pede indenização de R$ 1 milhão",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkpyVGVySGI4dGcxREVrRVNjanFCQWpFYm52eTY3RDRua1ZfNHFMbC1KektkRnRUX2puTzJUVkIwbGR0ZE8tNGlJWUdRdFI3bFk5c1plVFpyYTZjSDNLbUNHa1V6bGItUFRPYU1NaXh1OU1MVmNqbWVSZjFLRERyUm00SDFOTl9GWDEtU1lCeWppT1owdl91em51b0NEOHF0QU1hWUpvblVvVGdsSnFMb19ZN0xhUFZrZ1ljVEpfeVlHMUhuU1E?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "MPT processa Atacadão por calor excessivo e cobra R$ 1 milhão em indenização",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Atacarejo segue no centro, mas Assaí prepara 2027 com farmácias, crédito e novos serviços",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGZaQUFzTm9VUzNrYkdBMUtjbUpTTmNGRjI2QXJWSS0xVlFlU3pxOGxEZ3YwRm1jTXlQY004b3lOUVd1cGJKQldnQzhabUs0WHlmOXJxMng0ci01WjEwa0N5VVF0Q2JQcE0zQzl4MnZ4aTViZjdSNnZ5X0FyRnhzWFJFd1RDU3BMM0NlcXhWcWFPc3gyNkVnYXFTajVpOGJUcFdfUnhrdXM3aW14T1NlcUNHZkZhS2VaWDJoSnZOMlMzajR3dG9JR2Njcw?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Assaí entra em 2027 com mais frentes e menos dívida",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWRPUDJtaXRoRmFFdlY0dVM1UzZCN2k3QzJsclhhUncxYWlqZDJBTlZFRWZGcHZRSEwxVWxTU3FYaG9fYXhCYUpxYWhzU1dJdno0RkZEeUZyUjRhTVVWMUtXN1pDWGVqMDhGUzRXb2pyZlZOMFBYdUFkYUkzaWhtMThORC1OMGdOTlE?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Assaí projeta expansão para farmácias e serviços financeiros até 2027",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Mercado Livre abre nova frente de disputa no varejo farmacêutico",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWRWUHpiUTZyY24xQ19yeW1HNjBuY3NHdmkzUzg1WG5QX2cyekZtekJpamtTNmN6dlB4OFFiaGRnZm9Ea3lXQmttWjFrMG5BWTRmbFNZNUdEUWdUenFoMXpvVDlvNFphejNDbWVoajhDdGhjVFEyZUhJWVFnVkJJSHJwQzlUdGV1dkQ2U1FocEpqeTdBMHBvSjVjN1RVSDc1Z0JQYQ?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Mercado Livre abre nova frente de disputa no varejo farmacêutico",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Inadimplência atinge maior índice da história com 75,55 milhões de consumidores negativados em outubro, aponta CNDL e SPC Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWRLcGp1dW4tRGlXY2VacEF1ZXk2VlVyeXZJWlFoWDRLYy1lVm52Vk83NFZOUUgxb1ZGcXVhNFVDRjlOYWpBdjNkMzMwSXBDZDlGR1dGZ1B6MUhLRUdRWjFvTjRqcGVoRnFsOXozcUxvT2FDM3g3VEZ1NFVHU0FOVUxob2tlSlRCeDBERGR3SGhIX29IMGpoMzJDMThNOTNuMk14R1ZUMzJBRnNocEx6LXI0VzlGUGdhY1VIWVJrLXA1UnZHSmVTY0ZZU1pWZGJPb0lialA2ZVdFZlF0dGFLNEhNbjBETWc?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Inadimplência atinge recorde histórico com 75,5 milhões de negativados",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Inflação desacelera em outubro, mas tomate sobe quase 20% e pressiona preços dos alimentos",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEM4b2wzT1JDODFaVm1SOHg4T1JCTVdENlNieGxhV2gxeWFyWE0zaC1kYUhIeGxSSl9fNS12T2U0MkxmRjhubVZpUXdlMk0zMVloMXFvRnFZX2pLWmJkSGIzY2JBeEdhaUI0Ymt2c2pmempJcE1pZVlmNDMwY1FyVnJUeTAyRnpzRl9fUnBJTHJXcXlfZ3NpU3dsaDFRS0xoOHlpVnRmOFN5bERtd3AtclRLZFo5S1hockloag?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Inflação dos alimentos: o que explica alta dos preços do tomate no mercado?",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaLXdSSFB3S0xMb0VralE0M05IdnlFLXBQRnZkcl9QUDZtYjlORWJveE51cEhncm5lVGhsYU4xclBsUTRhMjNlNTBqZFE4YnVnVW5HeG1OU2tDY3NHRml3WjVvNA?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Preço do tomate sobe quase 20% e carnes ficam mais caras em outubro, aponta IBGE",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaW5Ua3ZlVVc4NFo5SUJsd1JQYUREWGVyQjBXU3pPNHhrUUlKUkZORjlVVDQ1ZDlhTF93SGZpMGFwRE96Z09SbGFBaDhUTDhpSDhldERWTGZZM3dHM0VyU0I2S2k2azA0dG5WNVg3RzA0UW9yOTlDUzNOMDZlblBzcW9hMWsxNzdoRE0tU1BkbVBHTVVjVTN4TEI4aFB2UDBrVG9BZjJoWGstSzY3NlRRWUZKNnVhRzg?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Tomate fica quase 90% mais caro em 2026 e pesa no bolso do consumidor",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWlBWHpVUm14Z04tSTNtcGZuZ2ppVXl6SVdsUW03bzJoeE1BYlZfTFNXSUhzd0p4bDJMREhXeTR1ZzA5VXFCNElMSF95U2NLM2N0aFpnZHFMYU00Y19LSXpTV2VzQ25MLXgxOGtYMlJFOTBzTXFvN0x1NXNCaUFYLXZqMDFWc1dZdFo0SjRYTTVqQ3c2Y0RrWDA2UkV2M0FOUi1hNjY4T21vVVF3MThKWTBTSW1EUWs4T0EtRU8weGprdw?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Preço do tomate sobe quase 90% no ano e pressiona inflação de alimentos",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Dólar alto encarece alimentos, combustíveis e eletrônicos; entenda o impacto no dia a dia",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3pkR2pkQmJpTm5zd0gzMmZQeEtuRGl1TVg3RklnS3VOazZzOFJ3bl9BSVZkY2tEWUs2SUVNOHVINmZsbnVJc28wcFZqMTktNnlTQTZGV042cGk5emhHNHhMN0ozWFFpTHluWXpvUjJOQU5LX21QaHZQempTTXJjLU1uMk1CNnBCYXRoTElNTm9fQlNy?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Alta do dólar impacta preços de alimentos e combustíveis no Brasil",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUGswNTZfekZnNEJIam5IWTIyTjR1dVJGM2tKZVFka2lkM0d4SWJianFQb1hOaDloUXBIZjFvMHBRZXRscFVrYWhyeEtqVWpFNFFpb0IzaE9DNWR6dUxhcnRtTWtVN0dIOW5hdjFXOVRCVTBYX1plNmxQa0hnVGZQbWRNZndkUWs0SmFkZFMwYXVlei1Za3lEYmVnb1ZqZ3o5dmNmWnRvVFIyeC1NallyMEFBb1HSAboBQVVfeXFMUEt5ZE1VcTJOQlQyNnhSR2gtbFJSRU05X3lxejhpd3kyZVBLOXRjMFNXY2c3bVlldHhjcEc3VF95RVR6OC1wUjZKUGpkdnRuNFh5V2lmRFo5M0MxdExzWWhNUjk4QVlYRDZwb2t2VUdSaW4yb2gzYVpFNmRPcjFoNVE3MENSUHhQMzNZSlc5M3J2U1dLY2ZUTGJhcURqblhVNlBHRHJYS2JacDI1RlhFRm5rS3dkbVZlQkdn?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Alta do dólar encarece insumos e ameaça preços de alimentos e combustíveis",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Recife registra recorde de endividamento, com quase 500 mil famílias afetadas",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN29yT0oxZThQNGFNVEZodHJJNmVVUno0MFdBY1RiTkN6VVl1RW1Cdi1IQmNhUXdsQTRSbVFYWkUxMkdxOTRia2VpSmt3UDEwWGRUNXNpYWJZZV90SWEwbGdUQWp0RmlBbUJXV09mVnNmTF9Xemxja2pWOWsxZHVON3ozVGpqbVU1d3Q5SEgtSERNOWs4YWFvVXozbEk3UFJudEJhRHZCYlFjcHoxVjQwdnpXLWp6d2NIRTBzRl9LLWZ0QUpPZ1Z4MS1Va1RPQnpCb0l2ZXh3MlVPN21kY3dLN0lWOA?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "208 mil famílias estão endividadas em Cuiabá; cartão de crédito lidera as dívidas",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0l6OFFzei16WFNWb2d1Y1lxMFJYTGxlajZTSUZpRFV0SlRCUDNLM3JDUmVrX1lYbURJcXBFWEpKUnBNWWY2WXZaZ3JxNjFhVmpGdG4ybUNKelQ4OHE2VXd3TjZ3T0hPODQ4ZG1kY0hWNkctVjk1SFQwX2lLc3llNFlhdjR5VWlhUkFzV1BENlVfMHBYWExMSEIxMlVpUmVQU055VDBjV2RKaFVnUWN2V2ZkQ2FXZw?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Recife e Cuiabá registram níveis recordes de endividamento das famílias",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "13º salário deve movimentar R$ 30,24 bilhões em SP",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ROEpEQXNNSkR0Z2N1TnZrRHhUS2h4bUNqdkdVeWZLMm1JdFpGQlAyeVpiZ29lLXE4UnppWUV1Mm5iYzdXcjNHZGNEWU9hdE8zbG5qRjdXd2x4SmpBcGI5SjUzYkl4cGRHQmc3RmZlVi1URlBadFpPVzNoRXE?oc=5",
-      "data": "2026-11-14"
-    },
-    {
-      "titulo": "Décimo terceiro salário deve injetar R$ 30 bilhões na economia de São Paulo",
-      "link": "",
-      "data": "2026-11-14"
-    },
-    {
       "titulo": "Trump se reunirá com Putin e Xi Jinping na China, confirma Casa Branca",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWxlTXl5bFpOV3M3eW93R3BxV1NPeUppWThzckYyaGlKS0lndXhlQlBVV2RhcnVydEk3eDFkWTUxSF9BQmNjTmZDZWVTN3J2OUpVdGx1V21PSTg5WU85ZVNOT3hfcTdWRnc4RWdwc1VMNG5jZnp3aDBRa1ktOXpzb0NmNmFKRldXOFhILVFvQS1iVFo1cUsxREpzdXRDNDRLSWs5UXJMdElwQkF4blljeUNsRQ?oc=5",
       "data": "2026-11-14"
@@ -3999,6 +3749,256 @@
       "titulo": "El Salvador inicia julgamento em massa de 560 membros da gangue Barrio 18",
       "link": "",
       "data": "2026-12-03"
+    },
+    {
+      "titulo": "Veja destruição causada por incêndio em supermercado de BH",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUVNQ3VMRTU1Ym9xWWxtYXM5d2x2emNCX05faHp5OWxwX1VpNDBpeHhBNmxNVHlVaUJQNk1rSldVY0hNUENpMVMtMHNWbWJleWVuUEw5NVpWMWlwaldYR2Mxbm5RSjgtTmZ6cElVWTlEbnpkV1V4T2lqY2E0d2wxVS1NbkNIZHZfVEhfR2Vqa2dNUF9uQ3NqZTZJMTk5dHJBdHFwUnRQY2Joa2dWUTFsR1MwcGo5ZjU3dUF2Q9IBywFBVV95cUxOZVhiNllYOXpkVG5GaTV1MFVUanJ2WTlTQzItdDFUYXA2bWZCZjVBbTgxdVV3cU1zX0hnanFVcl9kX1ozU0ZEMXYyOGNHaDJjX09zenR3WjgzdFZSb1g0ME4tT093UVk2YV9lZVlQMldhR2hROU9aZ0otQ1BscnptM2FTRWNUYmh1MndYQXA1MnBjSER2VGJaZmx2LWFkaEc4MzU1cjB1Rk85VkxuX2RLWDBfMUNVb0RONk44ZFJ0S3VjNjVrRE9zNVdjRQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros encontram corpo após incêndio em supermercado em BH",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2NpTHE0T3BxRlI1YWY0R2E4N1J6S3RSV2Vfd0VOYWlpTDNoOEE0alFGcFVWMU9ZNjhDVDR0WWFFcDBYWTFLamNRb1UyQ0E5RXhUT3YwR1FCazNGM0hLWnlfclhyTnoweTlpTERjTkpBdXota21SNWNGdXphcUNsTGN6aFR4YnpGaWJ0bnRyd2FXQ1dPSVo5V3lxNHhfYXIxSGVXbEJpLUs4TVE3ZXc3MXhhMVFseHU5czRCZmxZcnBvTG5wamZVcXF0SWhHSU9HUFE?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3F6d0VKQ0l1VmxaZ21uaU13WEJmQWVBUi1DbTJiUG8zNkRJRHBzbE1meHFEa1VzMGpvMGthZEZ6VkVxcGw2TmhvT05YaW44NHJLS2k4NldzZm5Ha3JfRURiRnZKeDBIeFZoU0V3SWZsMFR6d29QY2NvelR6Q0duZGtBS1l5NmpDQWhxZzNZY2ZZTkg0MHpTTHpLbHJjYnpqY1dyamxrZW9PRk80cnd0bkoxMEczTUd4UUxlSQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros não descartam novas vítimas de incêndio em supermercado",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR09nNjQza042R2dmeEZHRzY3U251ME5NTmY1ZDQ2UEFXR1J5Q0JtNzJCcDUtMzFMQThPd1p6blY1TmIyQzN4SE5fSlFsU3lvbkdCQURFdGRNMFRzYmJNTC0yeFB0eE1kaHpPUWY5SDlEXzdkcUFDb2tqRlpJaFhPcExNblBwVlc1MDItblpoTUJwWE9JdWVtMmtqWnNFbzhBaDZsTUhvcXIwYk1CQkowZmRhRkxmbHJWeUJPdHZwVjM?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Imagens mostram supermercado destruído após incêndio em BH; Assaí lamenta morte",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZlY4SkFxVXNPdC0wNWYySVA0YnBPQU1ZT3V5MFNSNk5iSUZMLTlQV2hiRlhPYzJVRm9fOXZkaVJSbDF2bElHUDgySldpTnFEYnhDWENrZXpFZXlHYWNSbVZGMmluVGpCVFdzTno0cV8yS0sxV0xHWVg3QkhaYld4SWdFV0lNLVgtOW11UU42LUo4NGZoT0tGcGtLNmJNVXRNaEo3TllqSkNrd0lyc3ludk95Z2hGUFE5NHd3OHhFalZySXV0SXl4alJhQjlOVTJf0gHfAUFVX3lxTE9rVVFKMURfSHJPVVpVUVJPSmkxeUZiSGE2NGhYYzd5cTlNQ05iN1J0ZWhTaU4tRjJiV2hpOFZTVXlScVpEZEIyNVJMZUJiUk45M0ExT2Z6Vmkwc1QtN3o0STR4WWowdEY1d01RSGlWRy1NXzgxYnpBSklPX0ZVa2xLZzRtc3A1bjNLMXJteDZjMmpicFQwWDlZSXlHbXVKdjZtUnpXTDlyQmtBSDEwMWYtTTJfV3NDN1VuZU9CVGVYLXF0d0c5ODdmODUxT3JpaEFZeGFHN1lJNUdLbzZkVE0?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Corpo carbonizado é encontrado após incêndio em supermercado em BH",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQjgxclpERG1oaDBoQlBrS0xXUWZCYXc3MXNBOG1qVWxydVplTlZiU3lGa2Y4NXdNZUN3MjJhVGlDR01YOGlidnlycWd4d2Q1eE9HTmpBR194OUVWQTRHblJLdXlSZXppcWFGZ2UxYWNoX2VZM2o1ZUhsaTE5bUFHekx6SnBCd0VycENERkh4SmFNY2tLdWZzTGlTMHEyLWZVV2dINGhtcngyRHRVT1dodzZIa1JaTGtuU2M4cWN5QVpIRHFqYUZKdk9ZTHFaRVRNTUNZ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Defesa Civil de BH interdita supermercado atingido por incêndio",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGxXLUVYbkNyYWg4R2VaNFFYTGY4NkhJdTd1NlhBM0ZzTkNoUnBrR0JOdlY0ZnhWekE0SzJPeV9jVUtFc1BpblFrMjZjUUpFZkY3MUd1cEpkQmVjSDFORkZvOXpNaXdXeVBPYzNYTlNtY1RFTHdyQ1NyWjRNSFVoeWR3WW1GRmxQX1h3ZVQ2QVRsd3FwbWxCSE5JWlRoeWRnSVRDWU1pallqcVJVQXd4cktHMA?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros acham corpo nos escombros após incêndio atingir mercado e academia em BH",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaHhlQlVrYldTYV9HTWVRLXQzTmk3bE45LTFIc2s0OXVyN1ZobWg2aXd4QXlBZHN4bEdZNFkxZlZQd1N3REpiZmNZaUhlRzRxdFFZbGdWSi1CWGdqdHFKRGE3UXJkeGpDRWFaRmtaVFQ0T2N5akFhNl9IRTVXYXBWQld3ZDktRGUtX2o0ZXJ0THFUUzdQTm1QVElOZGxSTWJoNERnVEN0X2I4LW1ZOE90aXRLLVhaaUxQN05CYnYyc3JKYURTNUF6X3kxRGY2dG9MRzlHd2haSUFZSmhSUGJTWkRxTGFMUdIB9AFBVV95cUxNRWhvcDhXQmZaQlhXNi1KOGNraXJxREdwWnAwWEtaaUFsNkJ6YVNOanZIQkcxMjF5RVhSUmtXR2lTNG5LUlE1Z3ByY3pmMjY4ZElLUkNSSFhqY1MyS2FaYTBjWXJrb1drVDJPWGZTWV9lYmh2amdkSHo2MnFpQnFtWTZwczRRNGhrb2NYVDgxdVEtUXFhUWp2cURpaENoMFlnaWpNLVZ0VDM5OFVnRWlDd3JobjEtRGZLMWxURWxsMlZ0WE1LamZHMDZqaHpsUGtJVXl6LWZlb2ZEalRBbk4tQzdZdkgwU0J0cWxsY2kwTFRkZWcy?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros confirmam uma morte em incêndio no supermercado Assaí, em BH; varredura no prédio continua",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjFXSmNnQTJ5LVRuMTRqZmIwYzJwSExCVFdDMjI4b19lM3JJSkFxVzUxV2xRWTBqaVZkNU9BSUdjcEEyTDlLd2VuRmZ0clN4WUNkV2hvQ1BSaHgxWTFYaV9qamZqRVMyQXQxcm9OZXBNN1JoaEc4Tnd1RjYtcDBBTVFJVGpwU0R0OUJ0M2tRVzRvQVE?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio no Assaí: bombeiros descartam funcionários entre vítimas, mas mantêm buscas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVctUlFLSWFrSjJycW5rNUh4bElMSFZmb2hkZ0VGQTFObElUNTJVSXI4WjFUR3ZRVW5pejczNXN5R0dNbG8wdHVCVnhjQ2lzVWlRUl9iLUNJSDRnUHBtWDdJeFVfNXVqX2p6Yk5fMXFuVkVYTk50UkNQWXJzOHhZSWNtR1UtdmFzcHFQOWRiNm5qVEIzS0luVXBQX1RydDV4TVE1ckNmLWFyc056?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros não descartam encontrar novas vítimas em incêndio no Supermercado Assaí, em BH",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTERxWnAyYWlvTVJzSmdVOU9GYzA3a0R2MTNFRWd3MXYwQ2wxLWJHcjdIelJIOHlYeDZGblY0Y1JmV2IybWdQX0V3cHdSNi10SjNKaWZ1Ry1oSm1mX3l3dkEzS1lvV2JVOTdOLUFGbVFjdFNHZ055RGRNLUVNbEwxWE5jY0I3aGRmOGZkN1FvdlZ3dw?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Defesa Civil interdita imóvel atingido por incêndio no Assaí por risco de desabamento",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0lUWVlyamJCYkpYUkF5SEVXd2h2WUh3OXlPMHpKVC1PV0w1dkRmME9odGNORlhDVkJjUlhkTE9GS202OElIUzFXU2pNT3BsaXZabjhsV0F5WmtFQ0NsY2E5VERtaGRxVjM5MUZMOElOUHktMDlLNHM2X0VMNU5nRTZkZENHVlV2SGxvLXM4Q2oyNUtZeTZGOXRhdmtXdlU2YWhaeDh5MHk2WHhtUU1KOA?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio no Assaí: telhado e fachada correm risco de desabamento, e Defesa Civil de BH interdita imóvel",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdHU2NE5TMW81NEpFV0JQZkUwRkFKMzBMUXItdE1tdFZYLThjY0d4QTNqb0dIVGFMLWl3c3pIcExVemdPaUdlLXd0QzhHS1JaR1NNUXFidF9yNHY5SE5mN2tnUXk1ZGp3bHpURlFXTmFKWU5xbThBTUFUeTRSS2w0Z0VCblpkYmNwRWNhXzZyRkVNZW5tZDl4bkhOWjJ2cE1JTl9IVTBFV21NLUZoN2xhSUZjSUdJZlY2UE9wbTZYLXlQNTdlTFhJ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Defesa Civil interdita supermercado em BH após incêndio e aponta risco de desabamento",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmxrTHU2a3djUGxjdzIyRnY2VExyMlBLUXdnT29hY1MtU0dzMjF6ZGdDdGNtbThmZFhvdDZCU0VKb1p2Z1pDWEhReTdPRXlWdUp0UFgwcTNzSWg0N1VYWXRxZXVBWlhvUmxDUHNYSl9mSUN1YmNfZjlLaUdMT00xakxXeWt6bjBGdENkM3pDaHh5bkg5LU1KTWphck5fd3JKRlRsVWVGTkliVV9IQzFuSWN5bmY0Vk1RdU92a3czRWsxa1ZqQzFYUGRyMjNhclV5TkVoMWVtalJXVmQzSk14OdIB7wFBVV95cUxQNVhLNGEtSU4ybmEyNGpZTkRkZ0I2RjZJSWpSbDZDdWNhYUJpWFdhUjY4UGg3QWktcG5zY2R2UnJBMDNRbnFodGdxY1UzM3FkN3FSZmxxdkMwd0pVWkljUFJrNkl1aHBZcmg0cUdpd3VNRWVTeml1Ym13UVRfNmM1TmROdExkWHlJOEtxZjNXZFVhNmJyYWVEVU8tMmpVMHBmdmV4dDlvaUg2M29MZlJLLV9zZG55WFBqOHUtWlNpWFRGcEk3cnlINWNoY25BZGZiYUduLTF5MXNhWkFxVHlGU3BMN0d6aURUZVlTQ3VUbw?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Veja imagens da destruição causada pelo incêndio em imóvel que abrigava Smart Fit e Assaí, em BH",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT04wNkxkcDJYTlRyMzZPQ1o2SGhJcGFxVlhLRWN5S2t6MlVGTUk3SjF3cE9zVUhtWk9USWRPZ1pWb05VbEZfM0dselcwVUw2MzYxSmpOb1d3aFoxcVFPWVFUYXJaVWtrcXdpRzRQYUNxTjlpQjZsd1dhUlF4bnRZRUtwUlVBTnRK?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros encontram vítima fatal em incêndio que afetou Assaí e Smart Fit",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1QtNmFmZ1dSSjJ0WkkwZjIxdG5aamdkMW5HTEhacy1LQ3FBZWtzTHdma1BrQnY2VTBQeERoNVZELVpRaXJxT1BWZ212cEhwOW1uSkgtaEExZEtvQUtkUkhBLXhseFg3eW5sZXFDblpSbVRmWmVwSUc0QjVkSnU4MEMzTXFZRTBQNnFGcVpNaWM1VVBxdjJETHluZF9SalZKXzNjdXY3V3kzeExjV3VuTjhKdXljNHdhdVRXWTdrcHZGR1RnNENB0gHWAUFVX3lxTE4wYmFwY0pKQUxDZ0M0Tm9Fb1k5cUx4UDBhdXZfT2JOZHRndnZjRUN3eXhWZWFNWU9Hb2w4cjZhVU9mcGdfN0RKZWJXTk9XYlEzQTdfcW8tbGU2NUx2VFBGTnhuamdNbXpTN1owbGl1UTFqQ3NjZnJ4TTRhakFXOFV2aFBqYnhiWG9HaGhOcmozVUZRcGxjY09IdmFzdjNwSUVhQ21NMWdsbzZ3OWtJbDM4U2tGT1hGMmlaZDhwZ0gxaDRjaU1sZEtuVkc4aHB1OVZHelJuSVE?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Parte da av. Francisco Sales, no Santa Efigênia, será interditada após incêndio no Assaí, em BH",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQUlLeko3b3l0bGNRb1JFTFUwUzVGalI1cmxwRUxMNFh2VXFEX3Z3a05BVUpDRy1NY21OMVByY1g0WW9sMTB5Z2VLWTJDZU5lemhyZ3VDaVNvTWlpYWpSWGJNRWk2QU1pN0V0bjc1bzF2Unlsa2IxZVhkSnB3dDJuaU5HS1ItaFc4VDVEZHBWaFNVTExPT05xcDE2bk5lZXVpYW95TXhYb2xkN2NwbXVEY3dJR3ZQd3QwOXhDYW93?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Defesa Civil interdita prédio do Assaí após incêndio com uma morte em BH",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9INl9nRkpyRWs1ei1Oekp4VHZYa2xlU2xTLWVNU3VFN2ptWWhpbEE0WEVITTdaMXczQTFwRHk3N1FWLUNfUERjU3dVT1hZWHVFNlVfZ3Jpem5VUnZ3d1E0ZkZTSnE5a1pLaHUzbjNmUkxqQjZkQWpCOXZ6S0xHUQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "'Busca desafiadora': bombeiros seguem à procura de possíveis vítimas de incêndio no Assaí, em BH",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMWFNRGNTUy1xYW9Db21uUVh4aWNWengtLU9yRU1CRWo0eU9fSkFiMkRzMktlNDUtWFdYNUdIQ3R4LVBBb0hjS2Q0N2prR0ttS2UzZmVKM0Q4QlhGQzI1a2lsb21DUVBtQ2hVQjRtWjdnemlodHJDdE5tMHJxTFRpcjBkb2RIRnhydnc?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Prédio do Assaí e da Smart Fit é interditado em BH após morte em incêndio",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWloNl82YXVvd0l4dHZITG42YlE2VzZCaEV2c3FUX0Y2cEVERG1TdHVrMDQ4aFRFXzB4SW1aSkdjSWhaeUFxMmE1UmZFdWd6R0NXZXJ2YzVSTjNuNTN5ek5FTm9aRFBRN3puZ1dOREFjTm1yMDM5dFRVZlc2SHdHZGNXUGtaR1ZwMjhFQS1aRHJ2eWlRQVRzelFaZmFmaFNTWnczSDFQeUUzTk0zVWZyV3JQYUVlMzNQM09F?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Academia que pegou fogo em BH ainda não tinha Auto de Vistoria de Bombeiros",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWFTTXNheFRJcTliTEpTczl6eEZlaHh4S1E4Y1lRdjVBWVA2dXNpRnpCS3JWTU81N25KNmFkakxRZ2VibTFIaXIzczBwTFJ1ckxORHgzUmt5c2kyNVhqa3Mxd2xIYmtqeHJKNVVLNFlKOFJHcGtRekNzU29LLWJaMDBkbFh3NmZPLUE5a3NoYXJ2QUtZNHlWcFpkRC13ZkxoMm9oTXJWa3p3YjhHNHZtY3VsZ0F6QQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Defesa Civil de BH identifica danos estruturais em supermercado atingido por incêndio",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRk9XZjkwUExUMjREUGtUek9YR1ZHUTNfNDI5WWtXYW12MnVyLXNtdFFzSl9GTm1Uc3B6QlVYZ3NtNkJfazZheDJhV3dHSG9wT2Vkbk5BSkdaVHRzVllxSEFDclc4LVB5LTZqeHllQU1CcGhtbVdIbXhidzYxdm9JMUpGMkdsenBRQVNHTDFHZnVTRGNDU1VuZGdNdGNsWU5vck52RHJQUzJ4djZKOElvTzlBeExRSDZFdFdtRTA1aDV5YjB5LXUwbHNydlU?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio em supermercado de BH: Bombeiros atualizam trabalhos na tarde desta sexta (4)",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXppa0dURzJhVldtN0owYV9zVzRzVVRQQk5uRGF5ODVWcWFSNUZPTkNid2dsdEJGellUQ3VVTTJ1emIzMldhZkJZMUtNRDZSaTJsb242djZMM296bF9yclRSd01BYjZGYU1GZi0zNmdFc3ptUExkUk5Ea01JSEZpX1dnb3I2YTBWdTU1MWhZU21HYTU1Ul9WVXphV04ycW0zMG82LVRBYWQ4YUF4dW1hRmdsNk1CV1kyRy12VTJYbzdoWVFlb1BuUlhn?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Bombeiros encontram corpo no supermercado que pegou fogo em BH",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVo3d2VIR1hkRFZCbEtwRTFGelA4cXhKdld1WjBNM1gtMHJmMmgzaUNKOVhOQVhTMWRDcmh1akViMmxyTXJyMTdRcmpfUU51Y1BEOFhEOUlZbXVwRVRxdTdDRDdKeERUMmlsZ01jY1FMelI5a3l4aWJGc2RiVjNrTFNDQlNMb0M3VXFXLTNsbmpiRzUxTUVfRGQ0VGx1dVZrdG1JaGdva19xRGpkSnc?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio em loja do Assaí deixa um morto e prédio é interditado em Belo Horizonte",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "FII GARE11 negocia sete lojas do Pão de Açúcar por R$ 490 mi com Lavvi e Ouribank",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXJ6Xy1nYWc5V1NDLVQ3YkVNTFcxa2dSYzJlRU1CeEFyR1RraGNLZ2ZRLXdERFc4XzhxRmhLTHZ5U2Nqb2JUbWJCTUs4VmhKbWpVbEh5OC05eEZ2QTVxbHhKS2JVbUdpcFh3S2hSWmdpbFV3aW9sUjZwVEdCbWlQMUMxak9CVXhDSXdPVG0wZGY3UllNa1hWRWtCRjlTMzFYbk1lYWk5OGsxRTZoUW94QVRtcDVnMlZ3bklB0gHAAUFVX3lxTE1kaEZteUZ3dXRkOWlRMzJ6M3V5RzZSOXhOMDh4Ny10SjYyS29vYUlFZUhGN0RZZWZjS3F0aURsQzd0dGFfRFdGTC1OQjlEZzh1YXRWY1M3R2xSNzlaMXJVcGZZOEFJcEJjVDl4RnNzX0JmMlg4UnZYbHBEazRTYkh1WmhaU3RXU2hid1ZTM09Ga0pfNXJhTHloUWphb1RoR1VZTGhieU1uV1U1a0xLUUwwWU4ybXRyZkpncGdqV2pwNw?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Fundo imobiliário GARE11 negocia sete lojas do Pão de Açúcar por R$ 490 milhões",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Assaí coloca fiscais remotos em 300 lojas",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2ZCV0p3TUotcFc5T0JmYUw4WVN6RE1wUjJyQ3IwWENLYlNiQUFYNUJONl9Hal9pQVVueFNEejM0ckZ2NXJRbmFYR1JjS0tRbzBvUVY4blVRY01WeWdtQzBfN0V1WTBTeVAzdFpYc2lCRFkzcXhSSXlOdldrdmltM1h0TQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Assaí adota sistema de fiscalização remota em rede de 300 lojas",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Troco Solidário: Mart Minas abre seleção para entidades de Lavras receberem doações da loja",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWllCeURwOWhVN3ViWWNMc1B1QXB1LXowVlREbno1UnpzMjVYWWp6UFpJM3lsdC1ob29yQmxBZ3dQY1NKN0VtcDdDR3BwdlV6aWNFWHdoZU50bXZGa3R0RDdZbl8wTWFKcGFZTTRzeERvTFFmUXI5Mng1OHh6WkMwQWpYWjhfOUIxTllLeDZuMl9HLVBjY2xDSG5YcUVPQ3FXc1NiTkFVR055M29tZ0pJNXliNXBuNEh4dTRpQ3FoTHVOdHFDVlpRWjB3MA?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Mart Minas abre inscrições do projeto Troco Solidário para entidades em Lavras",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Margens pressionadas levam o varejo a mirar em IA para reduzir desperdícios e otimizar preços",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYW02dk5iUEszS1pBT0hKZEY4M3ZtNE16WlhtT0ZWVFFTdDRlS1ZVcWREeW14SXYteFRpclFldkZoY19VQkV1VkFEVDBBTjEwUHdNc3VsbWh5Mm1hT2k0SjNHdEhaajdZSGo2WmJIVDRmRS1xX0xiYU12YzJHNlVPZ3dPd2tWTjBZb0tPS0s5RGN5aVFqLUFqb3J0X1ljeXc1M1pGSUxuU0RwT2FTbGl4LTg4Ym5QU3pNb3N1RDlIZzRKZDFYdFBRaXVSbkZ5dERpVWpJMDY4UGNxajc3MElBRFRqTnN1QjR6XzU5ZjhDN1lrTE9nOUFRLUc4d9IBigJBVV95cUxNTFAyMlZkNW5kSTc2Q0FEOWRIUWtqdENQV2J1NUp6akN5bFd5cU11QTlWMG5NSTVteXd0TTlpWERKUEdfeWNpMHNPUUdHSlhKVmJnTDNEY3lEbXVGTXZWaVlvSGZIak9uVi16YTVGUTNOUUh6a21XWElQXzE3b1BpaTRwTVh2cllnN25FdXVKb3BWZmRQNjBJQU1LblZ3RUdYUXZEXzZteThVQ1JpNXdCMHB1OEg2Y2pwTGYtLXluSXhienU3eXpXSmFiNXhkUVltaGowcGxrbTlVQUI2U0hJT2h4NGJfdG1GMlZiMW01c2NPSDVqZW1OZUZRc2dZaXltU0J2UzNvYWMzUQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Varejo aposta em inteligência artificial para otimizar preços e reduzir quebras de estoque",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Índice da FAO de preços de alimentos recua 1,3% em novembro com milho e açúcar",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXJ6SXUtMC0tRFEzRUFGazNKZkd3am9YVjVsWDhoSkEtckw0dUNNeGlYN292OWoyX2h5X29wT3hycFU2amw1NTZlZy1TbjlKazgyNVZhOTl1NF9YYkNzYVRVTC1waWV5emVXVmJLa0s1RDdreXFSTVlvVXlGN01IY3VrNElmVlliQzV0NHhXR3FwVmxzUXJhUTJpWFotTTBtS0JPRi1rd25FS3NxV3NKZVNn?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Índice global de commodities alimentícias recua 1,3% em novembro com queda do açúcar e dos cereais",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWm9xV0ZXUmtsQmZiZTkxR0hlOUpqSkx3X2RnTFR0anJUdG43N0w2NnhiMjYzMWVQX2kzNFVVaV9NVVRTOG1QSzR2VnRyTWRBb0wwMUNTR0NFT3hZVDFZU2hkUmtBZnRjOV9rMmktV3BjMWdJaTQ0UklOazdCVm5xclN5bVV1ejhwdnFqQkxabHNtdUJybzY5OUMtZEZ0NUdpUjlWcXJZNmloX1pRZXlRbXV6dG1wVzhIWGRv?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Índice global de preços de alimentos da FAO recua 1,3% em novembro",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "OCDE prevê desaceleração da economia brasileira e alerta para alta da dívida pública",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTGI4b2ZDb3dGWlc0V3FYNVN4S25zcUNKSlhkTkJMTzJjQUROLTR6YUU3NlpScDBRSjBnNHJXYnFFdWIycVozalNyY1ZFNjF2TTAwZnlYc1FBZ2puY2hxR29mdjUwR2pkZGE5eFQwckVqM1p2amlR?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "OCDE: Brasil resistiu às instabilidades, mas Selic, inflação e dívida pesam no crescimento",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0FaejVodW5PWDlQZ3kxalR3eXNEaS1jTVJwLVpUaEhfNVJEejFUUUZSbE5HelhDSWVSc193Rjk0MHhKU2tqSnFUdFFGUTE5TFhSWG9NanlackFUdlJuNlM1QzZQRUFnRmIxTENfQzQ0aHU3bVlFekFwakozSFhYalN4Mm1WekVHZXppaUZ2Qm1qQlpmWUtSTFJfMWlDMG9WWVA1dG44UUlVVjloaE96bEFPV0Z4Zw?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "OCDE corta crescimento do Brasil para 1,6% em 2027, enquanto eleva o do mundo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbm9PdzMxMHlRNjAwNVF6ekR4UkJ3RnMxX05JUVNrWVNzZnRNcVliOWQxZHZaSFhvZUU0MGdCYUtKU1FlMW5fVC1NeGZoaUZmS1dhR0xiVUU3RDVLTXkwWDdCanMxUXVEaDRucTNqeUdFdUc4QmtnaGNUem01dktaY0Fhak8xQ2Nnc2JhMUVYTDRMZmJTdms1dUI4ZnU4Y2tiV3VtZWlySzRLVkdxWGw0NHpMeVBIN2dwc05vV3ZKdng5czU5VzktR9IBzgFBVV95cUxOa3J1d0tMZFFzYTR3bm81dVFPUWFUTDJjeHNMT1RGanBudGJKcnV5eWNMT3ZuanpaalR2LXhabnNldWJjZThjRTVyTDNTdjloZ3Z5WnFDUXFCSUdmN2ZFNkdBX3U5VU05Z2pBM2ZtNG92MnhtaElkcWxITkI3VzNsQzEtVXJ4ZlAtTW8xR0tlSC1Fdk9KSWV2RDR4cmVLMEo0ME9tT2RmTEltcXB5UUNMVmxzd0p0TkhpTDVQcG5RMmljdENzZnk4My1uYzVkQQ?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "OCDE projeta desaceleração da economia brasileira e alerta para juros e dívida pública",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Cartões equivalem a 35,2% do PIB no 3º tri, aponta Abecs",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDhYbVQxOC1HTXF2SUdQeW5NZ3ZEcFZEUkxQdUV0M2dkU1lUYm9lMnJRYnBlNnZ3M0VTVXVWajhuQXpoelVTMzczdFdjSXVBNVJBeGZfRE5XaXZBblNmQjZZREFmbjJaYmRNYW15cW1rVGtCd1E4c2t6b2VpR3BvY3BUNA?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Transações com cartões correspondem a 35,2% do PIB no terceiro trimestre, informa Abecs",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "13º salário movimenta R$ 37,2 bilhões em Minas Gerais e coloca em pauta o endividamento feminino",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVmJqYWsyY0pkZDBpVHl4cEQwbGdhUmNzcmV2VEpUbVlUOWlseVh1QUVFZThvRVJGOWowRDZlNEh2T1pXQmlOTHV3Y0I3cWpWQUxvTXUzeENoaG5US0d6YzlfeF81cl9jSUNIWVNsRHRhRVozTHZpY2tmaWVqS1VUdHpCc0ZMemduckJQYVhxM19Ld3cyNG9DaEJUUkl2Rm1aS1NQdWgzZUlIaXE2Q1NtZlFQUlpkY204YkZzU3U1UHBMZXhXM291dEpFNWZyZF9wZ3lkYWN6R1dEejhiQzc4QUt2ZHg?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Injeção de R$ 37,2 bilhões do 13º salário movimenta economia e consumo em Minas Gerais",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio dentro de túnel deixa 26 mortos na China",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0NQUlZ5Wmo0dzNBNE5QWnNWNWtrU0paOHlZekdVbEtGTUozbm5oVWFFcF93cUpuRTE0RU1VX0l0dHQySTlzY3JJT0dNTHVaRjJOakIzeE1zV05hdHE4TllGbzFsTnRCdVgtVTZ1R2h4Y0JxeTBQeVNaeDNBYUMtRk9iREF0cG5EQVlfNnJTZ0Y1d0RFeXloNmZpVnBwbW1IWm9n0gGyAUFVX3lxTE10anJHbmZHQjVlZDJRcFpQOVB6amU4eVR3VTJaMFRfOXQxOTAwQmdLTDlDM0ZjN1ZnU2NhQVNfakdQVko4dy1OMGFwTU82WnZQWXJOanJWcDR6NVdqZnN2UVpjVHktZ2h0OGtGY2xoQVFES3ZlNGtVR0dmTXU4cU5JVXJKNnhxcHZmRDU0LWU2VFFmcVdGSm84RHFzb19welRRbjUwbFJyM0xnQWVIQy03T0E?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio em caminhão dentro de túnel deixa 26 mortos na China",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DS2ktdDBHS3doSWpuRWxoVXFSdm1VcVl3SG92a2xYenFGYkVDWkVEOFhDSW5KRUlGQzZYUGQ4YjZTNnJxejlFRGVSc3ZaU094ZWxwV0hhYWg4SmpKNnhIUDRlY9IBaEFVX3lxTE5jR2NtdVNQQWxrOTduMElPZ1NJOUdqUWdYYzBncVNxS1h2emUxX0g3S21Cb0ZBSlVSWFhHbDRkMHdsdkVKSjlBczN0UXc1X3F3SllFTDBNOVFQMzhFMm1ldG9WVUhEaVVr?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Incêndio em centro de armas nucleares na Rússia deixa cinco mortos",
+      "link": "",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Trump confirma queda de avião de combate dos EUA no Estreito de Ormuz e sugere que ele teria sido abatido",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNank2UHdJSy1UZm9vQ1VmRGR0WmtSNlpLX3REMGRhSlVKc3FLU3o5blBJS0FtWDQ2blpMbWx6cVBGUV9abkFuMHJlT3U4WlBuamRSbDZzQWFrMUdXa0FraURoX0FpN2hSdlZxS0V0b1QyV0l3ZHZTRTRoRG5yWHluM09iOE5Zc0NWLUU2bnpPUXpsdWVOamNMOHR2UVZySktpX2MyUGVwekFRWlhkbHVKT0VLZDJjejFLMk1oTzJSYkFjUnAwUFRNTUdpa09wd3hYSHBBSjBoUVU1Nm4zM0xiN1VHR3VocmMxM2RmRzhMZjZOdWvSAYICQVVfeXFMT0RZQzFzN0lQOEw2Y2VzeDlYWHN5SGFqczVJd3hTLUYxY3E3Q25RUll3QnZsWGtQM1c1X25VNlFqTHVEazRSc08yMWFqZ19ZVGhkVTFFSFZGY0xmM2JCYUN4ZnA2TF93d2wzM2JFVjVqaU9BR0JYQ0JZTDBnU0pLZFhrZnNKc05rd3h2RzUyaDZzWDlMZGZxUC1xRW5OdnVXcnJMWnNBUkN2ZUpDWWlvMFlCRnRVYldicTVNQng3ZUhQZERlbFVuWTdudVE0akNWWEtpMFpRS25SaEtmc19fVG5rcU1oa0w3UFRjQTlmLU9OQUpiZGVxT0dSbEJnbW5LT0hB?oc=5",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Donald Trump afirma que caça militar dos EUA caiu no Estreito de Ormuz com suspeita de abate",
+      "link": "",
+      "data": "2026-12-05"
     }
   ],
   "curiosidades": [
@@ -4032,6 +4032,7 @@
     "O truque do spray de água no hortifrúti",
     "O Efeito de Toque Traseiro (Butt-Brush Effect)",
     "A origem dos programas de fidelidade",
-    "O mistério dos tetos altos nos atacarejos"
+    "O mistério dos tetos altos nos atacarejos",
+    "O motivo pelo qual os supermercados guiam os clientes no sentido anti-horário"
   ]
 }
