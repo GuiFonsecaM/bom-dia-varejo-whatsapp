@@ -1,201 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Redes Supernosso, Apoio Mineiro e Mart Minas abrem contratações para o fim de ano em Minas Gerais",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Black Friday deve movimentar R$ 5,5 bilhões em Minas Gerais, alta de 175% em um ano",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVJ2bWlwZTFrREQxMjFtOElJRFVVQnFtek9nemV1akJxVlZVS2pyOEgzRTlLZWpXRWpNdHJGYmpFeFVQTkhzR1B0UUk0N0Y3cW5iaGxpWWc4NlA0S29jT0VJYVFRREVtLXZvdmllVjFnRzlieVhELTFJUlJaMnBrQ2FPWkVZNUNIZjhxVTV0LTBidw?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Black Friday 2026 em Minas: 73,2% pretendem comprar",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3BOOXROZi1XVGZUX0FvejgzUGZfbUdfVjFDbDZwcFZfdGkwZ0NFS3pYdnd6bGV2VnVTa2s1V3pTaWtyU2s4MUwxeExIVHBFNS00NEE3bjNGUDM2dExWUmdiUGJSNHpSUThYWjVNUjA5dHh6VWZQc0V1dF9rWVotaDN3NmU?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Black Friday deve movimentar R$ 5,5 bilhões em Minas Gerais com alta de 175% no faturamento",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Dólar atinge maior valor em 17 meses e pode encarecer alimentos, combustíveis e medicamentos no Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFotWEZMUmt4ZjUtbmt6eDdDYktaM2dETUUzNm9FOG42MmlnLTVlUEZsSmhQOWNhNEpwX0tWN29UY1kzQ0tZNGV2N1N3UTV3WkVMcE1NQmNfOFJ0TGVMWHh3SDFpd1hYZGNQNm1uRFFzUnJBRGZSaVo0dm1pbkJZVEh1MlI5dG1FZ24tY012YXcwSUhGZm9ULTdYV2xxcXJFYXRJOXNPbXduMU1PM3hpNlZTSG9TZ0JTWWJkblIyT1B4c0JHODI4dkdn?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Dólar fecha a R$ 5,77 e atinge maior valor desde abril de 2025; Bolsa cai",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWZDTDZWVThPV2FVM0Y2WDRzU3lzUVpQZ3ltR3pmUTRzN0RMeUlrRVlOVkJ2NnJDQXR1TmozM2MwSEJ1NUktTDlYc0RzTlRReHpLemFWN0J5M0MtNV9qbC1vWlBrOF9DbS1CQWRQTG1pTkRvb01MQjB3YTdQYl9ob3BTaGZIenowRUsxdGJjdGhXbUFBYlJQYldKQl9RdXBubjlxN3cydDNFa0U?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Dólar dispara, fecha a R$ 5,77 e atinge maior valor desde abril de 2025; Bolsa cai",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVl9uRUlqVk9WZGUzdF9FQjNGaVlDeUtfSC1nUGZsUUlVZlYxMzdFTTdMUG84STBndWtNSXZLOTB5TWwxaGFlVjlzMkZqUi1STVZ5ZjdvUHRUX2VyWGt3WEVpd0JIMHFoanNsQUpIZ3NYX1U4QWpqUWlsMUVDajh5LTV5X1FBNjQ3eGxDNXQ0cHpNTDZSNGNYc2oyRXdXQ2x3VXQtaXdPVDREZXM?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Dólar encerra a R$ 5,77 e atinge maior cotação em 17 meses com pressão inflacionária",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Atividade econômica tem queda de 0,9% no terceiro trimestre",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGNLaEpITmMwWFlEY1ZYdC1NTFhzZE9JZFlnTzJNQ2RGVTVndmRuOU5KRVc4cDlqbC1GdTYtMkh4dWhUMi01YjdJeDc4ZzhhZl9qSmY5cnZMU2FvNVlLa3FhaXItVUQxRTNxWmF1MkZmUllKc3ZOQ3I0XzBjdXlDdFFSc2laVXF6bFNHWWdvdzRaTmdISzNHd3dhQTVkOENJTFJCMU90WE9xNzJvZ3fSAbMBQVVfeXFMTWZVUGpuVGNoSjBSZGlDNGs5clMtQmR6MUc2bi1tTnI3VUR2VW43ZnoxalNmblJSNXgzUXBfRmE0RGxHUkNfVDlGWnNnQWJ2TThKdllZRHBYREVkZFNKN2ZHNVpmbDc0UkM5YkxsMXM2cDJvdnBhSzhOWlBib1VtaVZ1WTJNTk5aWTZHdXhGU3Bsc2VCaTlrQktjM2dDb1ZlOExybTlrd1YyeXFtTlpKMDJYcXM?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "IBC-Br recua 0,9% no terceiro trimestre, pior em um ano",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1ljVzdPTnZtSDBDMjMwbVEtS3dvcHlCVG8xeEpITzJiVHEwS245U2luM0dtblhtMFBIVmVUOEVLZkpQVmcyLXd4QWR3dGFfMGZWWjQxQkJPMzZ2UG4wM21vLW01OGtlaGpLc2JtMTRvZWpPRVNiVmtBWWt3YVZwOVlENVg5QzJPX09KWWpWR3hMZ2dkUlpPZDVGZlZsMUlUc0dtQzBhSGE?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "IBC-Br recua 0,2% em setembro e fecha 3º trimestre no vermelho pela 1ª vez em um ano",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMUGxabnl5ZHdZQS1remZUSVdqV2YyQXZJR0VQLWJRRWQ1djdvOUIzalZFZlZkaGU3QjZaVEJQZDBERFJnZWxKYk1SZXczYWxGV2NERGI5UnVjY2pWSGxQNTYzUXVlWmxNOEpTeXZOd1ozT3VYSmpR?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "IBC-Br cai 0,20% em setembro, ante expectativa de queda de 0,30%",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNRLTZFc1V0UzFqWi1MOUdsRU9KY0tnbUFiczNLYUV6OTdFTWZURFg3cmxIbHJFYTVneU9IVU56SG1CaW5xd2QtS0NXcTVQZmtZYTZxRWNHMjVVVmlSQ0tDazZLOGhiaFJ5S3UxazRmbWx4QXJtRjZsN2RseTAzVXFUUDVvVmJ0YXBhTVRuN2V6SWtBc01iRzFn?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "IBC-Br cai 0,2% em setembro e soma 4º recuo no ano",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWpPaWU3MGVYTVdvLWFOeGhVSWtqVjJMMUMwSF9LT0hPNm9KdE82bHZ6bWFocmdHVERSUktyQmlRR0VtVTMxU1AxeDFFT0t4ZWRZdXhwYlVfYzh2eUt3UDJST3A5UWdSaEltc0JkTnFGN2ZHcXkxbkR1WlAyR21SQVBTaU51Y2E1TWdzOWhuMUd4dVpoT2U2cUJn?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "IBC-Br recua 0,9% no terceiro trimestre e aponta pior desempenho econômico em um ano",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Por que o tomate subiu quase 90% em 2026 e quando o preço deve cair",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sb2lDQTBoRld2UlN2TU41WkJBVkRiYkpqNlV2bURpMjRuOTVxVGhQNkV3eVFJNTZWZ0dmWU1ta0c3bzEtN2NwQzYtMmlnVl9IaWFyblJZUkJrYWlwMlpLUG9WSWozTWRMbWVkQl93bjdTT0pP0gF0QVVfeXFMTmxvaUNBMGhGV3ZSU3ZNTjVaQkFWRGJiSmo2VXZtRGkyNG45NXFUaFA2RXd5UUk1NlZnR2ZZTW1rRzdvMS03Y3BDNi0yaWdWX0hpYXJuUllSQmthaXAyWktQb1ZJajNNZExtZWRCX3duN1NPSk8?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Tomate acumula alta de 89,76% no ano e chega a R$ 35 o quilo — entenda por quê e quando pode cair",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHBmR19fRHNWa3NJaU5Cem5hT2dpb1lNSDZqUVNQSUhxS2hFTjUxOFZ3djV5RDVGTW1zZlpPd2FkaDJPSlpTdHdJUG9BUmd2M3pLSVJtMGViaUJjT0dpX2lnclJoWmhDNHNMb08weDB4RGY3WThMekJvWExZQzhBUjFtc3FTYVJrSFRaZ3hCM3E2c0ZFR2lnMzVHakhqaXBKcEF1aXhJa1lvN0ZvN1JNZ0dB?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Batata e tomate ficam mais caros e elevam inflação em Varginha",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVkZVNWEwRHhpNzZQVThPckZHT1RrNGdmUk1pSlJDUm81M25NMmo0R3dKM0tlRWpLMEhzLUFZU0QwNlF5N3pCLWxqdWJ3WUlLZEpJQUFtU2pMU0U4UXdfRWxyRHJSLU80Zm4tTE9pMy01QTJEeUgzcGIzdHJFUlgwcGtWNlBRQQ?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Preço do tomate sobe quase 90% em 2026: entenda os motivos da alta",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRDVqSnY4blRBRlpXRmNQVTNLRlQteWtvaDl6cVpUOWlyeUpfZmRmMFBuMXdhci0yRkxINHBKbHROWlBQQnBMZlpVSWUwWWZUMEY5SGpvT3JaUDYyYzlaTk1VWjVuUF9OeUNQSmxRTW9XdWgtMl9FbDR1S0ZJWHpicXlnQkhVZmZiZWtYMmVBbGhoZ2FhMmFYY2p2TnE5NXBEUUE4Q2FpRHFaQXc0Ry1JU3p2Vlc4VXE1UklXbWtTQ05qLXNUaGUzWXRuTXYtMlJ5M2xraGFiMVh1VXM5?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Tomate acumula valorização de quase 90% em 2026 e chega a R$ 35 o quilo no varejo",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "13º salário deve injetar R$ 399,1 bilhões na economia, mas endividamento limita consumo",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXJXT2g0eWUyQjd4MW5INVZJY2F0VTBxSGFoUjRZS3ZsdjRMVVNWV18zMDJVcHdvWEloRVdURnZDdDRPVUtieGNvMmFaQ01oTmVlb3M1bVpySkN1WGQwVmR3Z09zVHVKMWM4MTRJc2o5YkpPZkNuUTUwZUEwVXRzbjMzSnRpVUgtVXNxLVRrUnZEeFhwVUFLbmZCOExLZlBYR3RQcDNhZGU5Yzd4MWFGcEdhRzUyVnQxeEhpVlFuaw?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Dívidas podem absorver parte dos R$ 399 bi do 13º salário",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFV3QV9WQkZ2UEJ0MDYyVzdFdVdSWTJFMVNFX1BDZmkxTnVDUWpSaTF5RU05VVdodThGLWNrOWN0eXRQRDkxRHE3SXZQQ1JEcm13YW5BZDlwS18zbUwxdTJLNUVVcFdSdFlfU1E3TzhGdUFTcWM4SW5sNHk1ZzVQUndjTXRiUW5yWkJtQlNZcjlGMjgzSVN3aUoyQUkzM0dxUWpCaTBuMWE0djl1MGlQMEw2SVoxRXZZWkg0Nkw0MlY?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Dívida com financeiras supera contas de água e luz; inadimplência atinge 51%",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOXlYaU0xMjJNTHgtMG00MmdSNmxIeXpUZGhHNGdQWTJ1cHkyT3B3b0h4TEtHWm93dlpaN2xIa2xSeDJQWkE3UUJCQnhTNGNfaGUybzRXQVpCNEJfeFFtcVRYb1B0TFZWQTVvS3JZU2FPekpmcFlqdUJ5Q3RzaFBYdHVYSEtDeWpjRTJsczVvNTJzeDNtdjU0N05lTnJxOFBPOUlYMlVEakJLTnU3QzgzVzc3WWtsdjJZZ0lYUWZaSXpxWlk4N0tUbkZtY9IBywFBVV95cUxPOXlYaU0xMjJNTHgtMG00MmdSNmxIeXpUZGhHNGdQWTJ1cHkyT3B3b0h4TEtHWm93dlpaN2xIa2xSeDJQWkE3UUJCQnhTNGNfaGUybzRXQVpCNEJfeFFtcVRYb1B0TFZWQTVvS3JZU2FPekpmcFlqdUJ5Q3RzaFBYdHVYSEtDeWpjRTJsczVvNTJzeDNtdjU0N05lTnJxOFBPOUlYMlVEakJLTnU3QzgzVzc3WWtsdjJZZ0lYUWZaSXpxWlk4N0tUbkZtYw?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Pagamento do 13º salário prevê injetar R$ 399 bilhões, mas endividamento limita consumo no varejo",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Ucrânia atacou Moscou com mais de 160 drones, diz prefeito da capital",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGp6M2pTUEZGZkRjTmxKUXVsamE4dGlJcFRCUzYtUVpndElHOUpwRkthZUloQ2RIWnhzWGlzaU9mRlNzWUxHQWtjUHYxalZ1cFpLMjBBbktaTXZtUlBHQUhUZkhrckZ1dW5RamY2cU1ZbFh1LWdnX05nM2swV3N4S09senBwelh6bXNXTzNtY1BnX0plMDdLTmNxaTVTcmR0TDhsZEFnVURWcDhRYkVTV19R?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Ucrânia realiza ataque com mais de 160 drones contra Moscou e infraestrutura estratégica",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Países da Europa negociam criação de centro de deportação de imigrantes ilegais em Ruanda",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU095emc3M3U4ZlY4SVFjaDRpbHBVVDY0ZG9zUGlZU3lSdEFJZ1JGa3I2R3dPdzNfS2ZEdUpuX0JObUZ4Zmt1TFNwLWIxZWVNTWZCdkFOeUVTUGN1RXRxSTQtcjY1X2tObkNqUHJXTmttekJ1UzBOWklKZ2xFUGJ4dzZUX2F4U3BmaXFkNWh1SXhKeXhtb3F5S1pGOGQ2bFI5ekQ3S0RKWk42OVp2NGhPZ2VmbGtRX3NzNFJmcFcwYUlISkRqTmQ5OTRqbjd6T24yWVAxSGRzYnBtbThxVERPUm15UmRxZ9IB9AFBVV95cUxPSV9Od0huMUJISGpNdmREamMzZW5DbjJZRmk5bVlzcGlsNlRYQk90bWR3ZkUtUllkS1d6VTljRW92RFRfSFFkMkZyQS1tUGw3aGRwNjViaU01UWRQN0ZQME9uNzJIRGszVUVHMkN6WlJFSHRXWFhKXzJEX09mckdMYVQtZmRURkc2WkVnaW1UQnlsQ091bG91SHVLYkZZd0JOeFRuOHhZRDR0d1VpNXFOUTZjUGQzUE5IR0taTkpPZENJVG4wcFFSUUEtODQ0OFZKX1VVOTY2NE40ZlQ1QmdpQ093T2J4akhITUxINHdFa1ZNTXlH?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Governos da Europa negociam transferência de imigrantes para centro de deportação em Ruanda",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Coreia do Sul envia caças após incursão de aviões russos em sua zona de defesa aérea; Japão relata violação",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQakNxMUtZaEJsbWE3YnlsbU5sYU5md1ZlUTNsOXIzaV9veVFhVG45NnZySTE3M1dyT1BFMHphTU9EVkNCM1hqZlpMWV9vYllVR2UtWE9uekpCdjlma2NUMGc0UUlrcHNoVGhHVEJ5Q09vR0hfQWktZ0hqbTh4N1lDeldyYlZKZlRXRmE5Zy1RcmgtdlRpUFMzUGJqcTVIVzhEX2diaFFzZWRUR3FzTU1saDRHNlBSenBjQmRJMVBZQ1FrQXc4aXJidko2UU5FM0lUMDF2NWlCSFBicU41amRQSnZDZXN3eGs2NGo1R2Jqc9IB_gFBVV95cUxPZ0Zkem8xNkRJbE84cTlXQlhqbU1lSUZicjVQQ1dxMmEwblgzSGl5MVlJTWxKVmNoVkk5eVhWei0xVElFUC1SNlhHSERFcGc4cklHdjFWMVZaLUtMbVlhUUVzODIxbUJYNERPNlZFakhsM1lTRWp2RHR0RWM3d1NoN1FRd3FrdHo1WnhWcXl3OGs2RGVnTWpzZ2JKaTFTV1ZHQ19oUmtFUldMN1dhSTQwSXVha0NoUnVHdWp2RjNKYzJoaVd0dzNnclZoNXZtYXRub1kzbjNUMkVDNVhtM0JDM3N0ZV9TT1hHQjdGMjFLeFZPczVVdjFkRVlDVnl0UQ?oc=5",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Coreia do Sul e Japão interceptam aeronaves militares da Rússia após incursões aéreas",
-      "link": "",
-      "data": "2026-11-17"
-    },
-    {
-      "titulo": "Contrato assinado: rede de SC assumirá dois grandes supermercados do Nacional fechados em Porto Alegre",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPN2VIUmphRFQtVWd1c2tJTk1lMGNETU1YZDlKS0N6RGRIZERFM3l3bnktV1FXVjFhdWNkVmwxTUtrQUlpblNGdUY3clV4NTRpZjhUUndsU0FnS2N2ak9BX1VmQjJjVVhjS1ZRWWlQczlUdzlZNTFqSllQX2J2THdKRlFOZkozYmJMS19DNFdQeHVzZlljQkJFcFUwNlI1SnZwSjFIZWptc1JPU04tY284c29KWkJ1Y3dQM1A5QmNZaE54dXhXOGhEdVR1WHdZd3JXVnd3UXNHcG8ySmpPSnMwMUp2T1VQcEFVemZPb1g0Q1QzSXl3QzB4Q09qb1lubDBKWTRmLVVxbThXUHhiQy01akY0YUZXQnhqdG1LenVoeTNBNzVGdk0ydU5pdy11UWc?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Bistek vai assumir duas lojas do Nacional em Porto Alegre",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTlpBSV9CcmdMeVpUeGZaZi1mX3NvbmdabnN6Si1Wd2FrSTU4YmhrUUxLbExQcVQ1eE1RUmRqU3VEYW15UC1Cc2hKeG1fUmloRGJHZmg5MEg1SjhNZkYxVk80S3RkSnNqbjVIS0Z2THNyUzVGZU4yd3pxQnJtVkJULUg4YkVxSVZ2UzJmdFM3QUpZRjFtZFZPaVV1b180Q2ExVU5KVWpjX09ZTXdOWTkzVXhGRUNNTmY4SUtUcXZhNWg4dWZTZkFmcnNYanJZaDVIdWpvSGtIV2xDQU9QcWc?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Rede catarinense Bistek assume unidades do Nacional em Porto Alegre",
-      "link": "",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "EXCLUSIVO: GRUPO CARREFOUR CONFIRMA VENDA DE TERRENO NA AVENIDA ACM",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa2JpR3ltNWRzWkRodUVDajd3MXFyVDhmd3pwQVNRUnhvYTB0MFNJQ19aRWN5bWlVeFhSMFptUEM2T1FtSURrWEU5ZEUtM3ZsQVltR0tvdVVucVlhUVNYYWlLd296T3JmN2NkNFNXa1RnTmMzeElnMU1fUDNBcXZDZnRKY2E2cDNIdk1vUEk5VDlBUUNmdFBqdE1ZMENtTzhHdkZEVEY2QjFxR1Z0X1RoU1FFR1JSYjhVV0U1aGxIS0Q?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Banco Carrefour investiga possível vazamento de dados",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVpiWk1YZVU3UmxNdXRMd2xDNFlRTWdmV2M5ci02cGNLNVpSZ1VxcTZ5SFlaem5fREQxOGlyemh1N1NMQnpBRnNCd0txSUVha2hGanFWQnpzM0c3M01EeEVkUmQ4bHdWd2Y2NDF0UERiVXB5Wk81SEgtamRJS2RSNGZ4ZVpOU0V4TlUzTGRYek9IVTg?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Carrefour Santo André recebe Festival Gastronômico Medieval | Diário do Grande ABC - Notícias e informações",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVhTQXpMMTRZamw3ZkZ1eWJWWlVQa2o0ZGtDemlPUFBFcWo5bENRS1RCSlk5QlNjeWdZeVk2RHplMElWT2paQ1daOXhFSFM5RW4tSEZtdGVwVXliUmZUVi1JY1I5QUREN3JETURIQ2dkWVlSQzRwOVdTZHIxcWg4OFRmSW02OTF4RmdxSE5nMG9HUW5NeFB4clludmlSX2d4YzNV?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "A Carrefour vai somar 600 produtos de marca própria em 2026 e atingir 8.500 referências",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHlWVXVjSEF1LXhyb2hVYy1yaF9aMkFLT05UckczVm5JSEdLR1ppUUI5Y0ZSVnRuLWxVTDdnWWlDQ0lqY3pHNTNnaTYwUFFDTFl6TDVXSTFCenZpYjV1czRET3QzTjZSOFBRcGRkU3hidmRORTlfaFlBZl9UVGQ0TGFOUVJTSlBlNWVXMXQyaUNwMUhWR2FzNHhtcU1CYzdrZnp6YlBENmdxQXBsS1BTdjkyTHpTc09scGk0Q2pLanF2U3NsRmVGampPYk1IYzVtUnZRNk43c9IB3AFBVV95cUxOVXpjby1rM1BQOGVwUmo3elRVTkZoYlRGVVJ0Tjk3SUZQTm5jVDFGOW56RmY5MF9WajJKR0NDNjJ0cHZEMXdSdUlJVmhoXzlJQ0VHWnA1SnRnV0RFenZPS2MwUFUzcWlZUDk5R3R4QkI1LWNqRGtXYXU2dmlJdU1rVE4zbXFZVWFXRFFMODNZSVg0cExOR2U2OEFMTTNtU05pMkpJRFVSM2kxXzBhWUFnbDAxRFR4RTJ4dXVFMU56U29fM0hoYnJoYmtSQkNSM3lEbzBERzRQTVBaTlVN?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Carrefour expande marcas próprias e vende ativos imobiliários na Bahia",
-      "link": "",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Já é Natal no Mart Minas ofertas, prêmios e programação especial para celebrar a data em família",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNTZOaUgwTUNyQWViQVVpT09ublhEQXAwV01DemxXenZ2d1NuS0dmT1Y2UEJ0REg1SUI5RGNxNk44TDVYNndhYVZnbW4yT2pBbDBqdE1pZjJsLWpFTDRDTV95SlU2RHkweWJwTFBjaEg4ZDhVMjFqZDFrUmdyYWVHV05zVmlCeFA0SC0tdUpreDA2ZUVjUVNqTk5Zd3FVSGZIMlpHS2hNdDZuYk5uSmF5N2pyRlRacDFJMy1ZMGFCR1QwMDMzcXhvM1VONXNfUzFVMDJHaGVR?oc=5",
-      "data": "2026-11-18"
-    },
-    {
-      "titulo": "Papai Noel chega a Pedro Leopoldo com carreata e distribuição de presentes no Mart Minas",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX3NLeHdLcGVwTjNvUzVMUTl5MnRWOXBBRktrMHlOV1hPcndrYXNwYWt1QzRFdDhSaTF5ZEkwM29rWnV3Qkw0MFIyTEpnbDU2VlN2STgzY25MRFNQRi1EZHRVQUd3VmhRaFc4VzhyMDNRdjRUTW91ZGlFZTV0Z0pMd0dnLUZ3R2VaWDV6ZHFDazAwc2l4cHhES3p3UHNEMmVHNWhnQ0F5WUJwbGdOaF9nMk5pc2kzNlRvRlgxMg?oc=5",
-      "data": "2026-11-18"
-    },
-    {
       "titulo": "👉🏻👎🏻🫵🏻🛒🚰👹💀MART MINAS 🐭😤✍🏻🛒Reclamaçõessss…Portilho… Sexta feira é feriado dia da consciência negra, e Vários funcionários já me falaram que são obrigados a trabalhar",
       "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNZ0E0MzdQQ0dTU09UZWxGOThhRkhrQjNXREotY0dTajdieEpWa2JlU1U1RVFONDh1bUR1QllsVHFaRXM2cXpkaGdpbG1iWHQyblFoZWFOckthMlJYSm1LZTRhanBMeUpRS0I5d1liaWhVb2UzOWk4UTFxMEJRR3dMVEZBUTdYUlBjY08taXB5emlxZ3RQV0dIb0hYNVhaRDZIX1hmN3lScTNOMEJYZnAzeWExUkdFcEstVS1RTTAxV3hPaXdEd085cGNvU1d3TnBWanJ6N3lObzFxTUN5NmpVSWt3eDJYM01VMDVVNzUxSEVDamp4V3hLRThXNTczSHVWQ0lmeEhGSWJUYVg1ell5Qk0xYk1uR2hlc1B4ZkxGNmxTaU9tSUoza0dSREdZcnV0cHFEWXc5dUpCRHNsYlNLc0lFUHFKeG1J?oc=5",
       "data": "2026-11-18"
@@ -3999,6 +3804,201 @@
       "titulo": "Ataque de drone russo atinge civis próximo a árvore de Natal na Ucrânia",
       "link": "",
       "data": "2026-12-07"
+    },
+    {
+      "titulo": "Corpo é encontrado carbonizado após incêndio que atingiu supermercado Assaí e Smart Fit em BH",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQlJGNjU4WE5tOXUxZEItX0tSTXZGbHIwQTdZdE05Rk80TDh5cTlRMVFoYTBZTVl2bnZJSjNuc0MycmpTQUpmM0Z0ZWNFS0pseXl1bVlSaTI0YVdlNlF3Q19kYXJnSkItbzFyUjZqdTF6SldlTGlld0Ntck9URGZOazdNekxPY2lXRE9uXzV1NDV5RVFNU3ZmUzVoM3F1OUFyTEZud2Z2bEhpOXc3VVA2VXEtaElJY0tqVkRxQ3BhcmlnaHB0b0VhNlNwVDFSYjVXSk9r?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Após incêndio, Assaí começa limpeza de imóvel destruído pelo fogo e transfere funcionários",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVVyNHg2S1kyYUVPeGRrN1JVaHVIZkdFQS1lTWNabVM0SFBZX0Y5TUpiZzBTMDhLRlhWTFgzanR5eWFxbzVTR0FPYVJSSnZ2V0lhbm9lcWN4ay0wV0lhVEFYVTJiVTBIUmprZFVDY3Vlbm95SlhvdlpQZnZldUVQellyYkJzNkFQM3laR1Y5SmdRVlhFa2t3?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Supermercado Assaí realoca funcionários de unidade destruída pelo fogo m Belo Horizonte",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTmVhUDVvUTdKa245dDh4WDJXOVpPZHg5UmtKZVFqSzBjcll4aEFlNVNFUzBzQlR3ZTF2TkpRenByUTd0dE1WNUJGY3RaMHJud1lYT0s3NVEtdzN6WWgxajZUR0plNDQyZ01aWWFZemREamtKdi0yM3lWQlJkbFRSejRCcmVkUmQtN21kUWVYS1piQjZZS3BRWlpDV1NBTDBTSDlZRnNoOXhCVjZ0S3Q4MmZMazEtdGFlYlVja3VxRUNPeHYxY0ZYQg?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Corpo é encontrado em escombros de supermercado incendiado em Belo Horizonte",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Supermercados BH avança em nacionalização, mas encara riscos da expansão",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUG5TQm94TkkzTkNkVzMwRThEZEJndHRGc3phZjZNTnIwd0RISFZGel9wRnhWcDNYNTVhRG9iMEs4S3Z0ZnIxZDhfS0lzNFBOTEFMLUNuR0gtRWhxd3hGWG5VUkdTU0RiRE9TRGxabDllVTZGak9UUl84enBUOG1iUUdrUWtyRHZNY0M1cFZJdkYzd3M4SzJDa2JEQ2s4azZqUVRjemxvOUEzdw?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Supermercados BH vai fechar 11 lojas em MG no feriado desta terça (8); veja os endereços",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWtuckJzLVgwTjVBQU4zSC1LTW1PTTJEUDBlOEJxWk1teUxfR09wTUplYmJwd29scmE4Y1JRcExQVEktRm00Rkt2VGp5ZDdnbWlLZDc2S3NMZDRoaE5udXplaWowMURtTWtjcXpNLVRaS1ZXSnZINGtXMVAwd3pFUEpqdzZLdElEMmxLMHZHT05ZREJCR2Zoa2pSUXpIWVZFaUJNclg5cXFnVkVYNkJra0ZEUjVCNzdwcVZnZHlEU0c5THVwekEzN3ZkTW9ZLW4zSmYteW5KSExwQQ?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Dono do Cruzeiro, após faturamento de R$ 25,7 bilhões, decide fechar 28 lojas do Supermercados BH aos domingos",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVBfTms2U0l4NVJyZ2VCN3ZkRUNYazJyYnhka1BqUFdveTVUalZfdTJyTGtFR1V4WS01emx5X2xPeDFGRDZZcWljZWlWS3RaVGJVVXBmcmNVVVl6bWJUaUQzRFgtQ0FKRFRLNHRGRnFkMUVDcHVOQV9MYUplSkZNbE1mNmFPV19sWHk1V0tXbGFWNWpOb05sQlB5cXZSRTItbTh2U1d1Rjg0TkRlbFp0ZDM1dFZCU3Js?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Supermercados BH fecha unidades aos domingos e feriados em Minas Gerais",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Depois do Carrefour, fundo imobiliário negocia venda de imóveis do GPA (PCAR3) por R$ 490 milhões",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNjlhUGlSTDJOMTg0V0RwT1ZkSmdMRmpuT01rNHplV21Cd1lQZE1mTUNlQmRDd3VPTFU3bXNVd0xnYU96TF84YlgwZGtPUHMwVmU2d2ZqQTFJN1JZaXktYnk1TEF5OHhneXYyZlRqTlRZVUtISGlqYjIyVURMbk9uSnFGdTRoNWZOb2xlaXY0ZWZIZXlILWlfTUxycmtYY2V6MDR2YVozdlQ2MXlfbl9iQlZXQTIxWkI4QnYzUFllVGpyLVE5MHFWSS11UE9zYlFKcWlZYQ?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Fundo imobiliário negocia venda de imóveis do GPA por R$ 490 milhões",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Restrição na oferta faz beterraba subir 52,3% e liderar alta dos hortifrútis na Grande BH",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzA3ZlNOWXJfX2VYMlk2OXpFOW1mMnlZUHBkZFpuVnViTWxRN2lDbmNiU0d3M0xWSzhDMnA0enkwZWVrMTN4bWFlZVlvd1g3RTNyRVY1OWFFMkZMRC1PZ2VaYTFCUkFEUEtkYjVGaVdqYlJsN05MM3hieXVBQWhWRG1Eem1oUjU4czdWbUxtOFI?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Feijão acumula alta de 53% no ano em Minas Gerais; milho e soja recuam no Triângulo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQU1XelNIN3BpZkppUUl2NG56OGRoanRhRU1mNmJDM0ZvY004ZWJLWmsxcWJNakNwT1E5bWtjbjZQOVJNZ0c1ZzczNkFrMVVUZW02dEE2SEpsbVB6Zk9yeWoyRld5WVNKWmdraDFZOUI3azdjcFdxUWZ0dk1jWGV5bnlXeEJNLUxmb1dRX19IcFo2dC14UkRzb2Y0TGFYcW9fUHNQM1Zn?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Preços do feijão e da beterraba disparam em Minas Gerais",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Assaí mais que triplica as vendas do e-commerce no terceiro trimestre e chega a 4 milhões de pedidos no acumulado de 2026",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVRqVmxwWXZTdjR3RlJweU93VDVDNEl0QkxJa0dIbDgzR1dWX0pDX0Z4U2g1OTFPcWM4eVBxMkxDZlV6a0ZmR0xQOGZHYWRfTFVqeDVvM25GT3hNUUlzVW5WQUdlekpmZER3QlR1TVJtZ183dEk3T3E4NTl4RGdYR2REaDJ5VnAwcjJLX3Z3cnp3OWxnaDNWZ1ZyUXBEUTI3OFVTRmN5RkhEUHdyTUZvTjBhZ2NXRTA?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Assaí triplica vendas no e-commerce e atinge 4 milhões de pedidos",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Varejo farmacêutico movimenta R$ 269,6 bilhões em 12 meses",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZOVMwQzBNNDJoZ19McmM0V1N2a0ZqSlphUDFTaTA2Q3ZkSUxwTVMwOWRNSXFGbUhMYVVmRF9UdDFyOFJVZ3NzZGFlaUdkdndobVgyZQ?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Varejo farmacêutico movimenta R$ 269,6 bilhões em doze meses",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Mercado financeiro eleva projeções de inflação para 2026, 2027 e 2028",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmZyR0h2QU5HQy1CZ0Rra0xLYlFKZFFEM0N6ZEtDbVI5RXZ6aDRhc3gzVDN2RnRnWF9uTUo1cm5OM3cwbXRlQkNHY0lnbVMtVFpUeXlObTFrMkQza1FXbUp6S011blVyT2VkWEZpMEh2eFRHaVE4eURidzlwQTg3bGFiOXJtZzU5elVlNjdVUjB4NXpo?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE5mZW5HSFFRbW53X2FucElfWnBwaTZZWkdQdkJXaFRJaHZ2TjN5T1dhTm9waDdjdWNLRXdhWTVGaWNhZHpxQTI2Wl95Q1FxbGd6SE5YOW5BMk4zREdIbGhINUZTZmFIbnhDeElFbDhhN2pfODNIdGpDR3otb3N4ZVpJUURTdFo2R011SW1LbkQwMTBkZVNjSDg0cGY?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HY1ZIRUtBbEpkekkwcDVoR2Z3TWhoV3VJeURzMnMwQVNLOFBrMkNOUnFQNFVDeHJlblFoRWRMTmNhTHM1dl9OSkdBYi1PZWo3cmVyTThqdW4yTGZtaFE4SjI0b195cWNFNjBETDg0bHZnRC03ZE1ScUh5YlU?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Mercado eleva previsão de inflação para 5,18% em 2026 e vê economia perder força em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DU3RsYWJiSEwtY1AwaGlZaDA0SEVIQm1RRDhOZ19nZVFzUDZXTFFKb29nN1ZzbnB1azlwNTFWYzFsT25PbzQtN1BzM0o0UlZDWFFEaHUtNEdwckk?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Mercado financeiro eleva projeção da inflação para 5,18% em 2026",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "IGP-DI avança 1,70% em novembro e supera projeção com pressão dos alimentos",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2a0FfWHpSMTR6TGEyVm5PTUlHNGZ0Vkc0UWdJVzFDNTRHTlpwR2dZbE5uY29FUFpoLTNteDMxUmtSUGZQMHJ5MkNpd3ZRNUpCcHpBSHV0VmpoeXI3VWlqQmRzenlnZGJMaGJadnNxZDJBWW16WmJlSHZCQQ?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "IGP-DI acelera para 1,70% em novembro com pressão dos alimentos",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1MwRXE2bFFEd0htdEdwOW9JYmYyVHpqZFNsQ3Ewa0lBUkZVa3Q3dTZnZWxnYjFyd2dSYThRUXpOTzZtYWgyS1RTQlJoY184aFptTlNwNFhjTkJ4YUtzQ0NhRUdqWWxnLVE5NWYxVldMTG5EcEZqWEdkelBFT0t2MFljSklOMFVETGNnNVM4UWNOR2pWZ1lpdmJ3?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "IGP-DI sobe 1,70% em novembro com pressão dos preços de alimentos",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Copom deve manter Selic em 13,75% e Fed pode subir juros nos EUA",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZyLTk5N3l1cl9jZmI1b2NJOGpwQmU2WW04dkFtOU56UHdLWmh4WjBPeVhlVzJGYjVqRWpfU29xUjFFa1hucWNrZXBXeWhXX1lUVGpMRkwteERXRktPUWR0N1ROaXZXZ1dzcVFmNzEwOHdxekJoQlBwbVZpUkFYc1M3TG1DRzFvekNXcDJOX1haODdHY2dtYWlWZw?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Superquarta: juros no Brasil e nos EUA em foco",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jSlYtSmpybVhnMW9pN0hDcXVhVERxVDI3WnFxaWprcDBoXy1JRVNLSG1tcV9QOHpjWGk2TGxYSjZSTGxlVjhzOGxyMHRwdi1Pclg3Q1BVeFB3bElSaUJfOGs0eGY5ZFBiYUVnVURVWS1YYzRKMklOYQ?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Copom deve manter Selic em 13,75% na última reunião de 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHRzY0VrWjNVejQ5TE5ZLWtMZUJ4Zkk4THZQNmpueEp5SzROcl9TYVBhS2VaNlpPeFFtSjJCMGxFVHdxelcwWTNQUUZGbi01NEFBNzJfYnhWUkFzamtSVG1oYmhFR1ByNDNsaVdNZjg4cE91LWtRc25DVzdpZjB1WW5UMHc?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Fed e Copom decidem juros antes de novos dados de inflação",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmh2N1l0ZnVaNG9oTkRIckN6OGZxeTRMbjlsdi1Dc0ZINGctUWZfZWllVmVrV0xSRFVQclhiZTFCUlR3MkwxMnFoQk4wcjZzeC1pR05ITXl1TTIyWnliN2NkV0g0OFdtZ0gyNUdwQjljZGRpR1ptMFNGZWNxbzFHR1JtUWN3d3ZSZnJwZWlyNE10ME9Oc1E?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Expectativa de manutenção da Selic marca véspera da Super Quarta",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Natal 2026: CNC projeta alta de 0,4% nas vendas do varejo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczduQlh4SWVmSFJOLTdJWnRveGRSN1N5S3F3Ukl0VHV3TEs3ZG9WYUNheS1mZHJ3MzBZUXpDRGRxTlhLdWNhVDhJdWxTVjUtVVdRVTFINHBmZGh2MzZXWkJLZWNmN0hrS0xqUngyb1FtRmpIX1hjV3NoSThCVjlTMXRMR0FlMGdkdF9IUjlxTUtmaXBxQ240?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "CNC projeta R$ 103,7 bilhões em vendas no comércio no Natal de 2026",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFctSmJUQXJqLTRlTFVZNlNYSkltTUl1MWEyOVIyU0R0N3d5a2JtbHFVbllnbXZiS2hWSGtfNDNTOVlGYXhOV29fYW43YzRjRFIxNDY2RE9UUXNWQmxDdldHNVlqRFRmbTZFWHRBb3d0Z0l0ZG85N3FiYzNPUkNqTkRNQXdsNVg3?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "CNC projeta movimentação de R$ 103,7 bilhões nas vendas de Natal",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1MteDdSZ1M2NldpeHVLUU5MTUJ6b1A4UWdmUzREMHRGc1VpVF95UFRiZVRnczVNOS02Q1k5UlZQX3VXXzlfa1plZlVXMFdTTzFJVVE2SUhrSUplTlBYLVBaSlV5N3NBLWxhNmJDS3FnTTk5R0s3alNNT05wOW5waWxpTjE2RklKbHhzNUZ2VU9TeElhcTdWRTVsakRfS0VUeTdadVhDREZ1bk51UmJYaXVDZG9zRW9tUjNOTndDT0s3UjlYbDR3LUZKQXF1Tm1PUHlwOWxfSkVkYUhlZ2tNb3Vxek1HbUdiMEFZ0gH6AUFVX3lxTFA0SnNNanpZZWFfUTZiZ0JmM1VWUFFfcDlhTjBuejF4cnZQV1lQalhsVmZHSzVVRzJfRjlpZTRFUEIzQXJHbFhrY2FMQ3V1RTFFbDJVMzdHcFk1QTBKZmRraVhldThWWm5sSnE1dnktaUp6SUVhTjY2R0JrVFUzWUlZc0plaXhkNFZTazZJbUMxOXJqS05meG5vUWYwX0I3R2JiUDNJVlVsUHVLU0VDWXBOUHlwWDhyOVN4VkpPWE1uTDVET0wtaXN2Q2hGVWo5OE5RSFZwRGpRb2JOcDl3NE9rcDJ2eF91NnlvTWZ4aEtwWEdzVElkYXhqaWc?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Risco de shutdown nos EUA ameaça ajuda militar à Ucrânia",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Chuvas e ventos fortes atingem e danificam mais de 100 mil tendas em Gaza",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUnNTT25NRTdjLXVEdjBYSDJ5cWlEWDZjQW8wazFQdWlFUHVDa0J3aDZURHd2S05BaDdvVzA2T1RmVTNLVGhfNVdwT2I2NF92WDFsbzhsLVJIVXhsRjB4dHBKWGprdXhVQWZCanpnRkRIWG5qZVp0cFZac0pvUDE2SjZ3aU5MX3hkaGJxd1kyWC1UQnZoMXBIMFNwUGRZY1pWVmY3WlhUTFlfa2F3Rl95eTdNczN6cVNjMElwQzB2NXVqb3BXM1BXVTl3Z1I5c1FWdkE?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Tempestades em Gaza danificam mais de 100 mil tendas de desabrigados",
+      "link": "",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Saiba por que foram retomadas as buscas pelo avião desaparecido em 2014 com 239 a bordo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZkk0MERadFdZRDcxSUk0TDFLMWkya1hnQWFjUWpjRHFENWpLeWdSckhhbDc0VXZjNnFRVElLNWdZWk8wVFlqTWR5S3YxQzY3Q2FMcW04aV9pNmtBcjRVSUtIUUNCY0J2dDlHRUxCQUd6aDJJenNCSGpUZDN6NkNDb0JtaWhWR3p3TGdUQVQ4QnhGZ3lTZ0Z2Sld0bnZQR2dSZEdiWkcySXN2NjVOdkNTSWxPdWJyTlduX2NrWUhxUjVLekMwNUE?oc=5",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Malásia retoma buscas por avião do voo MH370 após dez anos",
+      "link": "",
+      "data": "2026-12-08"
     }
   ],
   "curiosidades": [
@@ -4035,6 +4035,7 @@
     "O mistério dos tetos altos nos atacarejos",
     "O motivo pelo qual os supermercados guiam os clientes no sentido anti-horário",
     "A luz rosa nos balcões de carnes",
-    "A origem do nome Atacadão"
+    "A origem do nome Atacadão",
+    "A origem das etiquetas de preço"
   ]
 }
