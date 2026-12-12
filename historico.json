@@ -1,246 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Nayib Bukele registra candidatura para terceiro mandato em El Salvador",
-      "link": "",
-      "data": "2026-11-20"
-    },
-    {
-      "titulo": "Operação policial no Haiti mata 34 supostos integrantes de gangues",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWRmazdYQXlWZnoxbjNSbHFNYnBLa001ZTJibmFjN3VXM3ZiTzUwYXlkaURQTXg5TWJaSjdDRTBxTnV4Wkl6b3pUbWl2bTdjUXI4MjR4SENPaWNvWlZEVzdVUzJkSElqMFVJTXZEbjBuZVBFUkR4a3NZR1hTSTBjOEEzUDJxNVc1UWlwYzgtZXp0TXd3Nmp3bS1LaVlBTEZ5OXpJQzBQMGdsZk0?oc=5",
-      "data": "2026-11-20"
-    },
-    {
-      "titulo": "Operação policial no Haiti deixa 34 mortos em combate contra gangues",
-      "link": "",
-      "data": "2026-11-20"
-    },
-    {
-      "titulo": "'Gangue da marcha ré' é suspeita de usar carro para arrombar supermercado e furtar alimentos em BH",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVU1vdmNLb2xRT3Mxbko2ZlhKcDJWWngzaUk0MXhVeDFJb1dzYVh2X0R2ZWFRWVFoX3l3cnhJWC1ZeEpBdGlTMnluRUo2dExvTHU0aWtjMWloaEJnVlRBQ2xVWW1SMGNRY1NsRERjLXpSYWNDUk9ZUjR4aXdhSTRsREdjNWE0VWltaUhkTnhGaEU0RFh6MWtwYVVzbUNXQ2xEYl94dlpmVU9xRXNXYlQ2dlRCbFhibGRkYnNPWHFXNzYxX0pSWnptMHNnSzNuU3hvazlRcGhhZVhGLUxSd2JUb1RSdVRVTDVWMjJiVnYzUdIB_gFBVV95cUxPa0hMU1RMNTFwZ1hXdDgzRHJlU1ZOVS1ySXJDNmhQZDkwcFdzSE56cG9YTGEtMFN0cFJGa3o2Ylp6WWVNWnVERElWNEdGYnRhYWVjLWtPYXZxeE81UWdjakxobFJ5dmtqUmdRVzlobWhKZzAxZ05TcndhSVFvOEo5VE1JVGdfa2hhZGxrUllXS3NFQTZuZEsyRVk1eldkMnlRTkpMWVN3YnNGYkVCMDlIWlU1ZjZCc3RENDYtMi1RRGhwNWtfZmZCb1hSeDZQNmN2QWVGNVZKU1EwaG5sTTBsSEU4YmhiVWhnaFdVVFBXQnhONzhkS05OYVJERTRLUQ?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "'Gangue da marcha ré' é suspeita de arrombar Supermercados BH e furtar alimentos no feriado",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUjNPQThNb2JuNHZ6ZWpzVVkwaEhOTGFfMFpuOFB2UTJENF9VX3RWd28xVjRZSjdQbWt4emlRREdLcWlFbXJ5ZVRzU3RtNzFZVTYzdlVEaUlXdkN3UlBZOW9GTVJra1BVNnQwMUdGSGRkVWtMaXMzXy10WEZOdFJSa0Zqa0VmM0kyMndHZHVCQkl2aVRyMmJRSmp4Z1dZcDAtalNDYkp0Zk5kZUtleEE3RFYzZzAwbXRpRUJKVTVrZGVYdDVCSFVPSzZNNlNYU3M?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Suspeitos de integrar 'gangue da marcha ré' invadem Supermercados BH e tentam fugir com 35 pacotes de carne",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTWMyeXplQUwyWlZJVnpJY2dkbTZiYWVxMXRVcU1CZ0FzN1hCaWI5ck0xS3djNU11aXcydzhnYlk1djE3ZTFnNTJMNU42dWg3QVUyNjBQT0Z2dURGU3BTaTZDN2hDMGJuY0pnU2lzUTBvSzhsclRYbDYwc0prNE5mbWYzeHRVUll4WDBGRW9JNDl1Vk1KSXMwajQ0djB0aUJHZnZxa0F1a0pTNVNmSFdoYjM2NklaS19KdUJYcHktLTJZUlRtOUxTeTZnaU9hZmZLY0RLNg?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Supermercados BH anuncia conversão de mais cinco lojas do Epa em Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHEzdDZMcFdUN3A0Qi1tNmVUZUR3bGhhZ0xvd1NSVE1pRHhVWE53SG9uQkItVXN2Q01BaFE5eEk0U29rUDAzMFBMcmYtU0ZPcmEzT25KazJoZmtoTjRobG5ZNU9lLS1wR2dJbUZneFlFSGRCODFJdFk5V0xqd0Z1SGlRLXNZN2lXLXg0dk5WSDB3WENZQU1hMlF1LXZ3SFRBNzlvR3Z5REotZmFWS1psUllnUkdJdw?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Supermercados BH assume quatro lojas do Epa em Belo Horizonte; veja endereços",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcUZBYlA2eENsd2Frc29sQWtfY2Jua1Z6SVZNMVFiV09OZGZNSjhpOS1vRGlVQUhDT3hNbHQxakFSOWFJNks2UEtkQXdXM0hzYlBiNkFoSkFfeDdoelJLLUpCcmtva0JrQUc3NkNmMzhINlhUdnlhRDNPdGt0V0JkQm1fWkF0d1NDTlNUSUQtVDhoZFh4VjVTMHFyeFU5WGFtbWxRUzFrbS15a0FYOHdPOTZtVG52eFd2bGc1OEVkdVlnZ25jOGVFcW4wUjNaUQ?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Supermercados BH assume lojas do Epa e enfrenta onda de furtos em Minas Gerais",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Varejo paulista deve gerar 20,5 mil novas vagas em outubro e novembro",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHhkTVJSSXppSkJrOXBzQm9vZWphSDFEaXd5QXhoeHlDNXJvc1VBemVWYVdTcTdzcmhIYUpLT0xaMEFyb0RlUDRxZGRUdGpWSHVVWkhEQmIxc25Xd3ZvUllkUzZ4QVBaMnpKLUZYVUM5YlVvb3hlNGZsVEpEcnRZOVd2ckttNlpHNDFtcENzeWVFQ1I2N05UdDE2VDFXVmZMaC01X2FR?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Escala 5x2 leva varejo a pedir um ano de adaptação e construção a defender até seis meses",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzVfRWk5YWdyTTExYl9rdnMwdnE2ZWRaWUhXMTdSRXFNXy1aeENRNC1Scjk0cFlHc3k1TFhhbTdiRlBEc3JFdHlpTUdKOG5DSEZDa2xEb3VYWmg0NlNpY21vblN0MUdpOFkzdXZsSWFQSDg0MTV5VkgzSHJyTGdIbjZiU3VZaUI5SmRzc1B4Qjg0ZTlyb29DV1dCSHVGeHh4QXByREc3Y25haGdpMGdXMnZ4dmhLZkVRczlVMnNXLV8xQdIBxwFBVV95cUxNa2RNVmoxTFh1SEtaNkY5Q1Z4V2hRSURqYzhaa3BqTko0ZUNfQVB6QUdzN3hYX1dFYXF3dkFjSFVvOUc0RFRJWGR5aVFybV93X1pELUF3c0dmTkNGRXhFTG0xdnRtcnVUSU5CYTZ6ZU9iNHp6NTBGb0ZhSWU2SFZLX3VhT3BpR0IyVXVkWVZpU2hnQ3ZJVXdRN0hMM2N1SW40b0E1SlhJNW1SeXJUcThSREt5QlR5VUNPOXZkX1NpcllIZXIwNldR?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Menos horas, mesma operação: como as maiores varejistas da bolsa se preparam para a chegada da escala 5×2",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRHBqeklYZkM2ZU9KTGtEeG5fQm4zazFvS1o1eEM3VXhVcjlJaFBaNE1EZFlLQUwySUhoZV9EYnYweFpxMU9wYzk4ZmMxRl9uN3lNY0h6eGxhcnhOWVJVbGZuOThFTXFVQzB4VHlNakZrTUtZS3d1U3U0QVlGSUx5WGpwTVNDeEs1ckhLemhUZFoySFdZMTJtbXEtZDlHVEt0MkFLbGh5OUcyc3RQbzQ0bWI0WEE5cUNBS2I1blBzeklTUndZbWRPVWZhNnF4a0tBLUNGUWl3?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Varejo paulista projeta 20,5 mil vagas e setor negocia prazos para escala 5x2",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Atriz denuncia abordagem com suspeita de racismo em supermercado de São Paulo no Dia da Consciência Negra",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcG9aeDNfdlVLYWVWeUF1RlhZV0ZaVHl3ZUo3YnI3d3g2NGdSVF9Hd3ptT0lLNEFMeEVxZWNVNTJuTnhYSTJIY2N0ZDRuT1pwRkVTN0VfQV9NRXNPY090S3F6MDJkUEFfZWo4YzBYWWVKaE83U29UTDhDQnQ0R01yUVpVcFR5QUJUaTVYNE9QVWxEbTl3aFRTM2djUGtqdGFBLW4xaWJyTzItMmtTcGQ0M3dqRXVkNnk0TXNBbWw3Z2NDQV9nQjE0ajNyTmpOSml6X25xWklZNnlUVmJ2ZDBGVlZB?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Promotor de vendas é indenizado após racismo de fiscal de mercado por cabelo crespo: 'Problema estrutural'",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTXozN19YdzlmZ1d6NnlWMmdNa1JfbVMtdk1nVThsMGw5RUVsNHJ0SWJGUUFoWGlWS1lPLXA5RnlMejlnazNhWnlHeW16OW9GRDB1Z0k2T2hHbW1uQ3hmdEp3aFNSZFo0VE5UZTNYT01XVnVEQTNWSlZ6VnhOTXpHNFVGdmh2Y2IxM1Vqa0V0TzM5RW8yeGhSb01aYTNXdEMtYTg1UkhnNTZ1akNfaUVtMlRScG81Qm9fNUpCOTZGTkM3ajRKLVlUWnNXSlMwZ3EzRVlGTVExclBZbWdUU2hvS1R0QkxjQmdkeWh2ZFdXX1JaSFp5RzgzNTllcWw3SFlVZVJiaWh0RHUyLWxiTThjLUhB0gGgAkFVX3lxTE5LOEZCemxoRjlCcWFLRXRpMXEyRDBKZFhFZEFyc2JYUEgtMWpVUVVrTzlLdm5KdEs1anB2Mnp1QnNxUzhCajcwbVhrd1FlcmpFUmRfNm9zaE5RMFRIeERiT2NPdjhoTWtzV01hTXhUUmowUHJGV1JOaXcwNU5TZy0wSDJ2V3RwdjVoQ01ZWjU5MnN1QjI4S016VkFNUTRTYXUzY3JSWEU4M0tXT1ZQT3oxaFJHRDVlYWwzNVZEc0lma0RsdkRtYlRhZFhvSTFlcVU5OTFvMGpXN3Z3NWZJWGxXWDllc3ozMGZFYU5iWWU3dXVyNFFvNUNVT2p1WTNNSWkzUUF5RGZHYjZCYnJlQTM1eEtMcHdsdFUzM1pFQnh5Xw?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Jovem negra é perseguida e acusada de furto no Dia da Consciência Negra",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGtYblRWeG1XelN0X3d4MkhwckdIR3dUZjd0dEVfS0o0MDNqRGtBMDJvWUJRMk53R3pqTDIwNFVDNWVIakhhTkFpOUVsTFRsZExkanowXzlqMWgtU3ZoTWdTck9nMVA1Rml5N01BbldRYVdabE50T2lxMS1YdlBBdUZ0OE5zQkhhYW9DcTJHVTVsWks2b2dVcno3ZzdTX25kYkludFVueWIwZ2I3?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Atriz negra denuncia abordagem racista de funcionários do Pão de Açúcar em SP",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjRSeTh1cXNINFRGNkVOQ3M1WFRkV1VuTEc1V3diMm5qdFB2QXc2aF9ZWWFSQ0hJTFU5aFd2eUctVE82azBNQ3p2SkFSRGlkdlhtUTd0LXBVcEV4QWh4eDR2d2hqdkdYbldpalg3RVZIYTRtSkNoRk9OM2hJc1EwTUdGNW1uVVdjLVg4S2JFTXQ3SGxlTm1GM25qMFhSVmc?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Denúncias de racismo em supermercados de São Paulo geram condenações e protestos",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Fiscalização apreende alimentos impróprios para consumo em supermercado de Pomerode",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSG1uX3JOQnEyV2VWWUNNTXF5Qmw5NXBpbV80SVE0bEt3bmlLUFVweUtYbXFVcU5FYmtQRG9mS2s5ZkcxOG5PenhwX3FUMUJWTy1oU25qaFRtT2JiMnJiRzVHRmI0OTlvU1llQldqWlZkcjh0Z0VQOUkxaXJrS0QxVm9sRjlWR1hCNDlfSmJfdDlybS0xaXhkb0JkWmNJOHlSMS11Ry1Ob0xSRFZvZ1p6eDR6ZnpMNVRJZmVxVGh0WDctR1cxcURDZC1VMG8wbnVT?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Fiscalização flagra produtos vencidos e carnes impróprias, e gerente de supermercado acaba preso",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUmQ3dnRzeTlHUnhHTWlWbnExVzVfM1E0VjJqR3l2anhJaTIxX1JIVjNidnpPc1BaMzNFZlpydVNJVmdQUWxKUEtZYVB0b2NVZkt3Z2xldHZmenJHc05ZUm14cDg4bWVoWjJYM21SdWp1bHVsVGMtYlI2Rm1OcVQyWmVpNXhIRXVxdmdoZjd5dHZuYnpQNGtCVWVBdVAzRFphdVoxMzhhb2p3MklXbkxmNHRiRzBVeVlPdGZOMQ?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Ação integrada resulta na apreensão de alimentos impróprios para consumo em supermercado em Pomerode e em prisão em flagrante",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZkFNZklBeW9VNndQdnBaSWdCVnkxRWNGZlJjeEdLSHZaY1I1X293d3dsczhxWnFrMThzbTRvUWQ0bWNFXzRseXFPVGYyYjJRa3FfOHNISG4talp2am1LYkZEdFV5WGhDWVpxNWxmbTY1Y19sZEN1SktBdHhyYXRUTkVSY1BvTDZlZXRWM1prdGR1MmlRb3c5dkJaT2JlZHo3Z1hSbE9Zbi1sLXRQNklHUTRPRExrNGp4blFvR1IyWEJDWFhWU1lhYVpVX1NMQkNnVm5jZjJCeG1idzIycHdPdUxCS0pKc0ZUZU5yc21IZ0xqV1NWNDZ0WA?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Fiscalização apreende carnes impróprias e prende gerente em Santa Catarina",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Giga Atacado apresenta novo posicionamento e identidade de marca",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkxqUE5ILUZVajlTbldaekhMX1M5eGQ0LU1mQkJCYkw2ODlqbklIUGtnM1FRN3VBTGhwcE82dGJpVkdTUC1oellEcng2eUt1ZXlXQjJNbFhtdzJGbTZ6MTYtMTBiZlZtTHZCaTg1UlNZcGl4amdXZm1yckpVS3R4dGVWWDFyQ2tRVlJFczRUTjJwZGxUUkQ1M0dNY1R2cDhUZHlnTg?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Giga Atacado renova identidade visual para fortalecer presença no atacarejo",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Já é Natal no Mart Minas: ofertas, prêmios e programação especial para toda a família",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORF9vd1JIbUtiLTVrNXZTbHFLZVN5YnpnbWRTTGFQVGxYREhVWUFkZGlxTlhqQmIwTUF2UFRQeXE4b0x6NEdhWXFmWTJqR1J6VmtrQzNPOF9kYVh5bnc4WHJ1QVNxY20tcUxMREhrQnBaRnR5VEVqdWFLTmtrTWV3ZE85SXdoVHJ0TkZYZUFJZFRrSlFpaUREdG15TVM4QTlLV05GQVdYRGl1a1V1b1liLWE1NS1MZw?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Mart Minas inicia campanha de Natal com foco em ofertas e prêmios",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Lula 4 terá, de saída, escalada de alimentos e queda na renda disponível das famílias",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWElBOGR5OUh4ZHdkZ0NrVTdHN3g5YTduRVYzTC1uejJ1Ry1hcUUxbUV2Q1lDeE0zaDNZR1JNQ3c0UFRFQXN3Nlc1S1ZuWk9BQzZoU2R1NTFLclNEVUxWTUVmbFMyVUFwbVpBb1pCMVN2Q21nTEJoV3hCWGcwc2FoaWU5eFFWQ0dDWTZBdVlPaE1Mck4tTWVuYjFPVmdjbmYybTcyTFRVakhqckVoWm56aDFyWlVabkQ5Y1RJSTZ1bGc2U3M0V0NoLWJkaDdNUTdo?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Especialista alerta que alta de 9,4% na luz vai pesar nos preços de alimentos e serviços",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjFqM1o5aXBrU2l3UDlOblljY29DWDY5cEVZdkk1UGJaRVB5V2RPa3dyOFk4c243MU9oeVV3WW5pVnBubGZQNkkwcDNxQXJNNjE5WGZoc0VsR3RnZF9tSkNRUTByOU9oYTZLZ3ZkNlNzbDRqY2d1NkkxSzJWdHAxS3pNZllUd25zV1FaQVNLNkdyeXAtLWo5VlNUQlpkZVpZanNCZlFyWU1WOGRmbE91VjlQaGpBWE4yZW41YVhwWVh6U2vSAcgBQVVfeXFMTldNZzJ1MVFrZDhMWEU5azlQUVNMTlF4MU1zRVI4Sk9BYWdaeFFTX0J3WUV2ckdxU21ZWUl0YjNXU1V0OFFzN2tDWE1KMXRCSTV1S2pKVFNzZXlxa0U4R2lCMTRaekVIVFRLWTcwb3NOZXI2SHVfVU0zLURUbFVpQ2VpWS04bGJjWXVZM1oyNmFSbGJXa3hDc2NHNmhON2t1ajFQR2g4SzFNWXlBbEQ4YnRjckdaVkludy1ka19OenBKbDZ4aGlUY2I?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Boi gordo: exportações e consumo doméstico dão suporte à arroba",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUThHaUJwaUw0VHpycnlmWXhNUk4wX3I0R09ITjBmSXNCMVhCTGJlY05pSEx5cUt0eFR0MUlvUDdmeDF3SG9uZ1ZsczdSM2ZncVVwTGtOR1Z1TTRJM3hqSEJpVmVLaDEtQ2VUSl85S1ZsUXExMG1KVzNPMVlYQXIxNE9jNlM0d1I5a2xzN21lMWNhNGFzZkhWeHJxa1dCZi1qTWE4TjVvMUp2dTg?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Alta na energia e nos alimentos pressiona renda das famílias brasileiras",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Trump diz que Filipinas deixarão de comprar produtos agrícolas do Brasil",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeFRKTEJVSFFfalhTQV9lSXcwV19DanRodGVhN1Z6WmlGeWxUYUdQempfbTJ0ZzRRQ3d0TDNwUDlNV2dkSEd5VTRMMEJYU2hBdnlEcEFsNHlEUG0yd2VtOGJvRXU5NzllX3Uwa1JjeW9LTkxmc2t6dVNNOG5oTUdDbXdQaFlsSFUwdmlXWGdmbVF2ZHBabmotUkVGQW1ZMkV3d1hoVkNuSjFhQUpFNEM0aW4wNGd3d1FBY0l3WDFR?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Trump afirma que Filipinas substituirão produtos agrícolas do Brasil pelos dos EUA",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Rússia ataca Kiev após Putin prometer retaliação; 6 morrem, há apagões e pontes são atingidas",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlhVdUFzdHZjV1ROTXFuWVZnUkNMUUpnNkpuYjM0dzBsVmRXWTNzMlFZQVZmVHktSW9zaW1FVkhFelFhSVZiOHF4VHRIcmQwM0FNaEhleTZ6anJYTDV2bUVUYXI1dzQ3aUxWTm5lejBaaWdnbmRvT29nbXctZmNIaXZtM3Q3eDVIT0Y0MWxMdlFpMWtMYldsX1R2dWZiZ1MyTkHSAbABQVVfeXFMTndYU3E3c196eFhsaWtOVUNzV2IwQU50NUlrZTJOYll5bGNzNk1tVmZCc3U4cTNWek9ERzV2dG1FYXpLZ192X3pLbVY3Q1lXUDdWV1NuRHVIYTZOOTl2dnRMbTZrc3IxalNvOUpxbXVrWF9zWldaQWNQVXhQc0N2a2Q0aDd1MEZTajJJaS1RY2tMaC1PNE16MUIwcEZyeGp1Z2pBSG9Ga05NdnFRQ0JNNkw?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Míssil russo atinge a Polônia e primeiro-ministro fala em 'provocação'",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JRjlnOFFYRXFUSGoyRG1EWVN4blVVenhaOFYzZmRCUFBJb0VNQmFtXzRaOEdjanExQkVfRmc4dE5XaktaTnBfcE84U2ZZTGlHUzhKWkRwNlJfT1QtS0tYdmp2Z9IBaEFVX3lxTE1sOEh5Q29OVUxHOER3Z3UxSjhhQ2NoMWlLcXo2U0ZVRU1UeERwQXI1QmtvQjJXeFRoUDNYVDFjZk5zSGFFaWhOcDhwTlFZdnNLNVM0ajItUDZvRTIzQ0tzQTZVR2t4QUVX?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Míssil russo atinge Polônia e Rússia intensifica ataques contra Kiev",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Jovens vão às ruas em pelo menos 25 países da Europa contra alta no custo de vida",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcndpcEJpaFQ0c0FZQTRaVXU2VzRCS1ZmVHduN2FrVDJxVEdQRnZxLUhKV182NWpnWmRiWFdSdWFNVTZuVGY4MVZzVkFiZE9OaTU2QmkyQkFWb1FxWElyWTU1a3ZBSEFpQThGNDRUNVBWTThPeGo3YXBtWEdOUlNRZFJ5OU9rYVNOX2hRTDQxQUFYTkQ1M1JmYjNHM1pwYkNkWEx6b3doNnRkZENKbEZMWkVuR2J6ZGwxak5DRk5FX21BNnBOdFg1ckxUczlqTTB2cWN5WjVWWUxlWjjSAeoBQVVfeXFMT3Y2cVY5ZG1UVnRrQmJZUFhFanVzRk02VTVCbkxoMnBDYkFMTE96RnlTVDByb1pWbjNGczlQbnB6bmZod2lpMHFiajRGRXBhTnNjc0puRXpGSWlYUkpwbC1jVnFMbHJ6N3V4Mzc3Y3pBVmVlYVpEME1vNkJnWGRaREQ5SG4yTVNndVNHdFg2T1BxRndraFlleVlvaU54dEJhSFFrRVVtaTJ4bk1XS1lObnVJRlVyLW9LZmYtR3ZmTzRraXVYemlxVmVHNFRTb3BudTBmTWU3VklPeXhTQXA0dnNrUmxiZC1JM053?oc=5",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Protestos contra alta no custo de vida mobilizam jovens em 25 países da Europa",
-      "link": "",
-      "data": "2026-11-21"
-    },
-    {
-      "titulo": "Bistek vai assumir três pontos que antes eram do Carrefour no RS",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONzd2bG1DNjBCNHNGQjVmZ2V1anYxeURzM2ZDM25ZU0g5eklHclcyVm9YTkNQeVZPN3U1T0pTRHkyVEpuRC12SXF1LW1YSjdsMzN3bGl1Z1pyd29UQk1zeTlrNUIzTkFnRXVJOGxUSDZEWHhmQ3RpZlRFN1poVVhHNUVxY0NINnpCNkZjUlBJb3ZIbFQ2Uk1LSjMtbEJYMWtnczF5RHlDQk1DMUJOSGtWelNTZHNlMk9hdmNFYlR0Yk5FQ3JPSzdjMTdn?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Bistek Supermercados assume três supermercados do Grupo Carrefour no Rio Grande do Sul",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaDRRZV9KRmR6VnNhQWJsRC1FVHRwbXZ0UU5udHNVNFA1dXF6cUJ5eFp4UDB1bGtBT0ZZSGh2ZllKdVZyTWxpNmNPTzJhYm5MQ2JMSkRsR1hPSUQ2d0NQSzBwRzdLcEdYMHlHcDZRNjhBLUFYMUxvdE9iRmdLTDJfVXRTLUdyNnlYZXdNc0pGUlJBLS1NeG9JNE4wV2RPaXVrSWZzRTlaWmNZZFFGbTJwOU9oa0huZXVheVJmQmh1WlBpdw?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Bistek assume três supermercados do Grupo Carrefour no Rio Grande do Sul",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFdENmlyZU9qR20xbHA1MVRCRUxiUm1Sa2RaTzFVWXh4T2ZUODlJWGpRQ1hhMkFpNU83bjdDc1lxOTVORmlEWXJyZmNRdnh5ZXJPSVh5aFdRRUdSLXpCb3V1N3NGb21ZLUNoeWo1TDVUejY0bHVhTVpkaFJjY0tfa05HbVoxcl9uOHdHQ2FpUGxtRXRKMlBGZGlvN055eEZOeVM1ZUNwOExTcTVHQ3c?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Bistek assumirá duas lojas do Nacional e uma do Carrefour no RS",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFJmS1ZEd0hsQkpIT1c2aXJydlpvSXBlWUNzNDRCUEgxVEtPVTlUSllkNGluTjZnOTI2WVpwZUF3ZnJHMV8yS290VS1xTWFMbHhYM3VabUZ3LTcwYU9PYVhXMDlyNHJSMXIzN0ZqajVlbVVaTnZ3OTRzNFY2SWdjOERiSm80eGxkdHVDbVl1VmU?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "O Bistek vai ampliar sua presença no Rio Grande do Sul com três novas lojas em pontos antes ocupados pelo Grupo Carrefour. O acordo foi fechado com o grupo gaúcho Josapar e assinado na quarta-feira (18), segundo comunicado da própria empresa. Em",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11QWpHRVhDLWJaV3R0RXNYcm8xSWJyLVZhNFJaSlpTSjlfeHc4d0FTSGZSckFlNnFPajhzUmpSZHRCRzlhOFlhcV9MbzhTWHRqWWc?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Bistek assume três unidades do Grupo Carrefour no Rio Grande do Sul",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Grupo Mateus estuda mudar horários com fim escala 6×1 e vendas em queda",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkk0endXUDdBVFpEMFN2ak9oa2VIOWx0LWN2cFoyZFhBbXQ0Q01KTUYyZXZWTS1EUndEaXZoZl95cTd6cjlfU2xPTmpMN252c3A1UHI2UC1Rc3ZlV1pXeEFPZEJOdE5PTXViRHI2UG03Qmp1Sy11R0hHSjJMZWNPZGRB?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Grupo Mateus avalia mudar horários de funcionamento com o fim da escala 6x1",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUdVNG9NNEpFemRPa21XUkxBLVh5LTlzNWh1eVdhcTRRMDBDcnQzck0yd3dmWnFvVlNjMEJYY3ZhTG9yaVRMSXZvOE9xWlB5VHFGRnd5YW40VHBZZnpEaWVkZlh2blNPMVFIYkFjVGZQQ3B3dzJQZ0xTRWdvMjltdXJCMmUtYlYtc1RKNEpYcVd0WTdPTDBaZkRrSGV5Q2E1N2hxb1BhM05WTnF2d2tr?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Ilson Mateus reforça estratégia de aprimorar as lojas já existentes e reduzir a expansão no Grupo Mateus",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmpnSVlCdzZLRk80STlJeEhqeG91dGxQY0wwazUxYm5zYzFCOHZzQ0Y2MExvZVFybjZVVFZ3MlpxOXI3X094MWtuSGdrRjR0aXdtX1NwcU9RMTQwa2d5blhzNUM4S1NpUmpvX2twMmJGSEZUZWpwcFVNVjNmZzdWcnh5TjZEWEVmc3JCb21tUnhLOG5hOWRBNFpNZmpkanVQWFdHYnZQWk1aUnhjYUZJeC1BamUyMXpqckZDR3R4UXBVS3M?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Grupo Mateus reduz ritmo de expansão e avalia impactos da escala 6x1",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Black Friday transforma novembro em um dos principais meses de vendas do varejo paulista",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGJ4MHJJejBhS1ZhZFgwT3pvY1pvZ2dUa0cyWm9zNVFxODFJT1pfWE1wOFVNZDk3di1DY0g5MFRDMEpldlVxb1gwOUt5N2V5UEU2dGFJMzFxT1gwS2ZWMkdYcXhxQUxTdGZBcENOejZVdXdUQzR4V1BCOGppTlc2LVZBeHo1SU9KcFZNcHRVUlNTTTBOLWoxTjl5U3ZxUGpvQUc4MW9jUUNMT21iY1VZamxPeUV6UUl4OUc5T0wyVm1xWENxQkZiU205R1NiZw?oc=5",
-      "data": "2026-11-22"
-    },
-    {
       "titulo": "Black Friday: 80% já decidiram ir às compras e shopping centers são o destino de 58% para aproveitar a promoção",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRHRYVkFPaEtqMDU3NENFMWJ4QU02d0VlSVpMTDB0Q1h3Q3k3MXh3bHNZS015ZUx2blJXTHdGd0lEXy1yODVxY0VBMXYyeUg2eTJBbmkzTTFLTm9JdjlyeGZwWmJsZTRVbUlfWmRWT3pqcHpCNEtBeWlseENmdFphX0dGV2ZUeHM4YWo0N05Dd1lIclBSR29WaTRSclFlYWRIZTdQZmx1eFlkN3BwRGRWb3dUd3YzWUhwanl6VXgxNWdpTVVHWk9mZmhZbjFUTEtBaE1GMXc4MjlVQnJmLWJ5ZGJWMjZJbEJ0Y2lFcUF6dkdTaFFtMXRqdjloaXhXV2pL?oc=5",
       "data": "2026-11-22"
@@ -3999,6 +3759,246 @@
       "titulo": "Novo premiê de Israel criará comissão para investigar ataques do Hamas",
       "link": "",
       "data": "2026-12-11"
+    },
+    {
+      "titulo": "Pão de Açúcar aprova emissão de debêntures de até R$ 2,63 bilhões",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjNNUVNxZWdvM245TFByU1RkZFFubU9nSTdrQnhOY2x0RWNGYlFZVTRPT3hvUnl2T0xkSFRULXFwR1k1S1U3bUkxakt4S1FvRWYxN0owaE9wN3dPUXdUWGZxYTNRaTJqS0FhUGwzeG1kWE1VZkIxdW1JRUtiOWltcWVkVEtmME0yU0VFMUZoUGp0YjVySXBqN1dYMU1BTjRrR2owWko2MXNoOWVXWXBnQUg4VFVDR25SVUVqVG5JbXdtQQ?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Pão de Açúcar aprova emissão de debêntures de até R$ 2,63 bilhões",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Grupo Mateus (GMAT3) inaugura Atacarejo em Fortaleza e chega a 316 lojas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmk4RTlRdVNHcnk3aS1aeDhEcFdTbTl6TWJOZTVOMExOX2hkRGFXeHN6emJlaE9RcExrRmUtMVVfTmU5Snp2QnZveUlTUzlhSENheUt2OUR4NVhPcG1CWGQtamZLUFFyRlZiRFNpLTlEUTNielFEd0YycHhqUmx0Z3BZNzV2Mm1WTnpVSE9TWWd4U2F0ZzdOeldNekNRR2F6M0ZxZGVxaWRsaXpY?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Grupo Mateus tem lucro de R$ 322 milhões no 3º tri, queda de 36%",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUFFS2JKZkhJamZyMFVseVd1VGxZakJwNjZIOGxFRFlEOW1qN2g5UFhGbXdqczNaTkhoREU0NjhKeGdOQ3NDZTNuNzI2X3p0MHNiYWtscXZuN0VFQWZ0akp4Vjc5a2p1UGZzS3FBVjNCeTRuRVVKZG5BY3htTWlCd2FBeUhvamgybUo2WkRIeEVYVjVWSDFVS0dSZHhidjh5VDVmZy1xVTE5STI3OE9GNllsbHBMdw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Grupo Mateus atinge 316 lojas com unidade em Fortaleza após balanço trimestral",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Integração com Supermercados BH pode levar ao fechamento de CD do Epa",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNBRGFtS1ZTeW5OdlVsd0w2WlZCd3lhei1YYmtYWWFqUHkzTHNCSFA0a3IycVp3aU0zOVc3Z09NaHhyWGNRdmg0MFRQd3IzOXJGMmdkdDNPNFU5X1FGQUFreXZvTXNILUlNcHlQRTBVX09vbFJIMm1tYkFsRWFqb2RhWFVBdVZCZTdnMEdMWTAxTHJRSTJna3hibW9EZi1aVUZsVi1Sbw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Em vez de Supermercados BH, Epa fechado no bairro Floresta se tornará academia de rede",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOem9BVTlueDB3VmZnemY5OUw2ODlodlFCUGp1bWp4ZFE1dHhsWEJ4WUFRaFJ6VUFNejBmYXpwdFRxbGw5Wm1tNlM5MmZxLUpPNl9xdzUwM1FnckFBclN4NzlQckZoMWFvYU9ZQ3FPRXRNLURoQmlLVjlmZFptWXhNSVAtNHl3ZDVnUDViOGFsbDFyMFFJdmNJZVl1ZHp0ZElIZ3N6Y3kyZ3FWLUdQVGp3QWZzV3YxLWJDVGZMWFEwS1k0NFZScy1RZE1oQQ?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Integração entre redes em Minas Gerais pode levar a fechamento de centro de distribuição",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Carrefour troca loja e depósito por Ironberg e já tem 63 academias nas galerias",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2lOd0ZuRE51NlYwVVlpMjhDZDZzTmNpdVhBR3V4QWczd0Y4U0R3MWQ3a0luVGJmZ2tUSTNsYWtQZVRNdkFISjlXNWpBbmRteEU2WU05ZFlDeERTLTBGQzA3dWpZWjNrZnY0TEJlVmlubFlLVEZ1a1p1ckdZRDNqMVpwbmdnLTJDeWd2LUUwYXdvZXZNTGo4eTY4TlNxR20wTWNfUmk3SlJQY0xoX1V1eEtwUWxsRkljcGc?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Carrefour converte espaços de lojas em academias e alcança 63 unidades parceiras",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Sem bets, consumo nos supermercados de Minas Gerais cresce 3,39% até outubro",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlJhbDNfeFVWb2NnUGFfOFhHXzB0M255dXZfTk5fMmV4TVJjT2NpbVNTenA3a3VuUFRxbmRUTzZVM0hHd1pad0hjcW92emdubFd6cy1TaGhzZlg0bzdRSnB1NUc5U3oxVjJtOHpQX2ZHM0JjaE1MYldlZG5BcU1MRF9aRQ?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Comércio de Minas cresce acima da média nacional, aponta Fecomércio MG",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2RmYXZES0lYVEZLc2JnZ2FTWFhwMUdBc2l1YzZTMEdFOEw1eVlQWm1BSGx4VTRqWlFZaXBHNnZGR2JqbmRncmdHTVNGdngxSmRkMGdyRW5NMDRycE95T3otT1VURXIyMXpFWW9oR04zS2U5Xy1OZWpxVU9qdWtUcmE3b3NLM2NKeDBnbDFDNXBlZ0p5ZTZIX0xVYWZpS3hWd3BpNjF6ek42bjg?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Comércio de Minas cresce 3,7% em outubro e supera média nacional, mas recuperação ainda é desigual",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVdSajdqZXh2a3hDZ2FEWFNtNFNpRU1NZXRKMXJnM3ZoWnhOSlBRdk5hVEUxMm5ZalZ2Um9vOGk1Q0JRd2xWMUE3MVdRdXhTZE9scUZZbHFDNUU1T1JfalBPanZkYXFzaUtOcGw3WVNua3dUS0w4NFhtVl80QzVjVTBJT3JIdG9nYTF6cklQVEdWQWdWZW1MUkZmWGs3SElweDhTSmRUOHQ2WExDQUMwYjRXbkpmQ1dkT3BmSXhSMGlFQUhjRmc?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Consumo em supermercados mineiros avança 3,39% até outubro",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Teto de supermercado desaba durante chuva e deixa feridos em Goiânia; vídeo",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQW5zZFN6YjBRUWFPcE55bGFFcmYwXzFZd2J4NUEzWU05UVRmMzJ2NHlEbXZ1WmN1M3k4V281bTRXZWU1TWFNcXJuMk9UMl9TX21XQjR5VXI5TENUd2xMb1VGQmJFSEc2LUxvc0JsdXJ5WmROMy1HUmNhd3kxUEZ1RFllMVJaZnQ0UFRzN05fcTEyNDZiY3lRUFVMMHM5TDFS0gGvAUFVX3lxTFBiNXVvUVByNzBRSDRTTVQxcnpsMzYybnhZLUJJa01hM19lQ3BqQXY0bTZ1d19ybE56UEQ1enZZTnJPOWk0b0dwVzYzNlFYdlR2Yk9aR1FTczNmNzYycVcwOVVFXzZsUmo0VDhuWTY5bzJoQ1NaOWhpa0tYNlhSZWxWYklfczRuRVQ5X3RDM0YtNmxQZEF0SUtJWGRDQ2FrbkR5cVRLQXFlVzdLcllUS1k?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Teto de supermercado desaba e deixa feridos em Goiânia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3Eyc0FaaVYtTXc1bHNFcDNMeU0wTk1lcHFnRkNpN2dFbTM0Rnd0N2t4WnkxQVIwZ3dfalJubl81YTJ6RUxrTnBkRmx2b3dlT3hzWjZUNTZLQkRtaHd1UURrR0xZVXNDbml1UUJnVldLTFdwTE9jVVM3dTZjOWVRRE9lQ3Q5dWU1YUJCQl9xZTl1VDd0cm1aNjZlVGRtRnBtOUdIZFFhRTJ6X2xqdW4ydERjVk9VUWNIU1h0Rkl5Rmo4MkE?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Tetos de supermercado e escola desabam durante chuva em Goiânia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJnUkRfdDZFLWZ2V3hKbDdrVVgwTE0tZjdDYmg0RkF2ZFQ5NHpYaEVFd3MxM0Q5T2ttaGY3X2hPcktsUENiMUNBSTRNbzQ3R0NEOHM5X1QxVjQtaFRFaEcyeU9HSmgwOWdPQlhKSzZDTHVSRjZzZDd6RzRfVk1vUTZhWVBBbDlCYU9xUVl1M2QyeVNjcVVSMHVqdlRLSzVFckpjLXdBZjFqRC1DcmtTMnA2R2w5QjZaQk8xczVzdy0wWG5QMjUydWtqckZ4UdIB3AFBVV95cUxPYXB4YXVKT0VraERuekdjN3ZqLTZDdkZmSmpVZ18xTGU3S0RuQW40UHU0UlpKR2xfck9RMmJHTWRBMmtfOHlJb2RLZE00WWpDZHdLRGpHQTVrdzNmbnlQWHEzVWFVZVJpR1BNS01WYzh1M3lHVUpRc2xxQnlybGxOajlTemRSMzBZY0dLQWN4Tk1DTVNweTN3QVR4LW9hZDFSM3VpZ1BaVGw1MXc4cVpwNlFabzE2STg0M25Cam8wTUh5aGNTQ0JFakxKWHUxQTBKU2tSRU1EZWwxV1JV?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Teto de supermercado desaba em Goiás e deixa quatro feridos",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0lNMTJUWURaM2VJSlFtN3pUckxvWHg3NVRKYkdKVEd3d05hbVBDTXVkWi1PbHRjNHpXTUdfdG04VHJnX1dja1JpWHZjalpwVjdSdkI1WEhVWjZPVTdDR084OXJYazBLVjJYY3JpdVhmaHRlaFdmRVJNejh4SlQ0bmtEZUJyc2JiYzU5ZnFB?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Teto de supermercado desaba durante temporal e deixa feridos em Goiânia",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2hmUElVZG9idGdxeEpWRmZrTnhFX05IOG9EU0dILUZ6d1RnaV9JQ1FmOXJpek1XcHZ6bmxTNllja18wSHpIc20ydkpxNG5ZN3lHLUpkakY0Z1ZUd3ZzTmVfb1o4d0pFNUxGQ3VGZ2dpZTVnMDc3NDh1eUl5RDlua3UwOHBuVFJXMzlBWVZ5bGdxNjFWX191blJwUWEtSGZfbXg2cGpJTHlIUm5JX2EyaVNJTXp6NnhEdEdn?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFhubERDS2RjaVNPV0x4RHdSYWhCVjU0US1oUmdsX0lZRXhjTE9Ka01uODFrcWZ3c0JNSkVCQkt1SjNEVEVCckt5WEx6UWg3QjVxckNnMlhTalBOcURkbVNWTTFHUUlUcjU3VU1fM3FrdmNWQUtwSFNwVmhMVGxudHZLZ3dfeFY4NjZRa0pqVXVqeU85cmFtLUFtclpyTVpVNTV4RS1pSjFnNGNGZllPbUlmRFhBcWI4aWg0R2xUZ3A0a0Z4bWNpRzFWS3BNZmxRcjZyVU9GRWdpbXd4US0xVmpTbkRpRVJXb0ZYLVF1dTd0LURIbnJwZURVNA?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFNONjZWbzRSdDM1b18yWHFwR0hic2RGcWF5ZkNia045b2FyTjRHeERQTTc2Ry1jSE83T2U0dUhRM1hxRklzajlKMnRERXhzWk9jN1hITzkzdm82dC1LN3NlUy1uSEF3LW9hVklINHVXakZ5UWVqM3BNa2NhVmxIMHUwTdIBkgFBVV95cUxPOU8tU2tVMkVvdzBZaTFTR2tpUFJIcV9VU2FCSEJvLUdCdXpja2l6S1VhYkdmbHRPbC1IdTFvRU5VRjBMS2JXX3RaWTdlTkdndlZ4TlR4emtndnk5TmRfVVk1aHAxVjJ6aWNLNV9JZ0V6THBQR1c2QnBnNkR5dUlKaS1fU2JidjdJMnJnMVRrNklrUQ?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inflação ganha força em novembro com maior alta dos alimentos desde 2022",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUNaZzJUQTh1YkxEQ0g4TG0zWndYQVY1RkNOT1hURVowc0h6aktQeGFkaXR2UE1pRmtuNGlGS1hhODQxTXhQQlZLUERMMTJlbURHZmpmOVVEcjJPLWxNTUlDb29ZU2xoaGVzNjVkb3ZhaUlwaVU0dEViQ04taVd6TEI1VDNudw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Alimentos Pressionam Inflação e Levam IPCA a 4,82% em 12 Meses, Acima do Teto da Meta",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJPbDYxZk01OWw5VThDR3JtMllvamJSZ2hfQnNISnlYQ3BLYjRjSHRJMjVJWWo3LTBKZk9mRkJWakRvODE5WWdTckd2ZXF6ZFhYaGxLNUdvQWxXUUd2aG9JSUZYTTNoUUpyMms4V3hEYm00X2xIbUtxSnlIdUwtRWVteTBEdDJHYU9hN25hUHprdjFTa3lNUlVjWW9uTnZWYjVOWDhRNkY5d25LSGlBM3ZEMUp0U3BGcUdWOFEwdWJDYng1?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 sob efeito do El Niño",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzBFN3RPTVhHMms5ZmlTUHFFandYcC1tREdXWm5hMml0aWlwRExYM242cl9lcFUySXpMX1ZQLXJBN0JwR1FfRHRDaHFTMG5RWGR1OGZFQkgtNDFvT3k2XzhIdXRzQUgySTFmYWxyTDBjT1lLWXJ2bi1uVmhGYk5TSnYzbnlpYUE0cHpjYTJpc0VPRTJ2T3QtN244WldlMkdBOG9pYjdqVnZSU2c5?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Alimentos têm maior alta em quatro anos e elevam inflação para 0,36%",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzBwNTFkTDctVmZHZ0RXYmJZUEhLX3dNTjM1U0tMb1hISmlwQ2E2VU1KdUpRYzV5blNTX3J5T0xvN0RMeHYwVERsV29XLUVFTnZsNDdMcGM2ZlJjU2N5enR6WXZDeTNWMHR1OUNrdERyV0xORWhMVXpyMW5MUTJBYzV4VlZUaXQzdmxSTS1EeG5HRTkzVUVsQS12T2FPOFJfbF9J?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBGE registra IPCA de 0,36% com alta de alimentos e acumulado de 4,82% em 12 meses",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlN2RHBZR244M0hTMjl0V3hKaURwOVZ2c2g3QzJkeVdOTkRTVWpEZVlvaXp4NGxma0lPTWk4RTV3UjFfajFTVmUyQWZ1V3VQdkhkTHU4Z2FPcG9YLVpLUVNZNnFrVUU1c1BoYkFYZGh4MTZ6LU1mc2VrR3p4YUN6eG9pWWl4NExkUF9EaTA0bG5sMllJTi1OOFdtUzc1LTVfTEZfZGN6cHZ0MUxCYWc?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inflação em 12 meses vai a 4,82% e supera teto da meta",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcXExUFFGZmV4bDlLSGRXYVhEZGJ0NGREZkNjM2xoaHVQb3llS3dnNEFoZzdpNzQtbFQzY1JTSk0xdVRNeWZmMVlmNm02M2lpZ19xbHdsLXpZTjQtemVNUDR4Y0poaTdkTk5yMjRjYjRtQnM0SERjb0hrNEtVSV9RdjE5RFA3cFlIMHZMdlVJXzBZSHR6Qjc0eEdPQWJiRGpsWGFVM1o2ZUdmSXJWN0RfLQ?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IPCA acelera para 0,36% em novembro e taxa em 12 meses supera o teto da meta",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inadimplência atinge 75,93 milhões de brasileiros e chega a 45,13% da população adulta em novembro",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ3prbTJqT3puTlVNMjBhWEQzZ3U0VDNhQVNKUWhnZWhib3Aya3ZDS0VsY25aX1V5RzRpRXMzcG1QdjExVkxCOERzeVBjVnlJc2daY1VvOHhjYUNmOVRpdlNaQzBqdGtQbW04RWx1Tk1nS1BFRHF0dHE4TXgxMjVZV25BMC0wNllaMmxtZXRUbGt1UWZhYjFDTW9mSDNEWjBWNnN2UW5hUURKRERaVG1qR21xZXJjcjJHRTk1cExrLXZOMXhHMXM4Ympkc3ZZZw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Brasil tem 75,93 milhões de inadimplentes, 45% da população adulta, diz pesquisa da SPC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1F1WEE2VGV6am9xc2dsSWhVWEhNTW9qLUJFOHlabEttM0wwOWZiMTU3cnpwR3JIejdPNXNhZTZON1dkcDB2MkJOdUpnbmpuNXJFQTRmSS0yYUFyQ1hNbUNRaEVNX1NUSjhRQmtqSlJJQ3RhMENHSlVZXzJ2OWhrbmVKd1dNRFpPc1ZfYjRmTzVFcVdKUi13emJNVWNoMjFuaW5seFNFRUd3TjRYRkh30gGvAUFVX3lxTE1fUXVYQTZUZXpqb3FzZ2xJaFVYSE1Nb2otQkU4eVpsS20zTDA5ZmIxNTdyenBHckh6N081c2FlNk43V2RwMHYyQk51Smduam41ckVBNGZJLTJhQXJDWE1tQ1FoRU1fU1RKOFFCa2pKUklDdGEwQ0dKVVlfMnY5aGtuZUp3V01EWk9zVl9iNGZPNUVxV0pSLXd6Yk1VY2gyMW5pbmx4U0VFR3dONFhGSHc?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Brasil tem quase metade da população adulta inadimplente, diz pesquisa",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWXJXMXZXVGRxS1hLQ0M1S2d0UGY5WlNhMFZfUU95aFdaT0FzSkhUVU9oUk9lSVdoMDVNT3ppdUZ3ZUVUb0t3Z3ZKWmNuLWdIdEJ2dHNLLTlDYlNCVFJQMWpqQTBWbm92bk5MRjVFQ01oRHRMZlI1bHhvY1Qxb0NKSDlQN0xtYXhKYlZId2VfMzBHUXJT0gGaAUFVX3lxTFBBZ2tia3NyNFVRWXBuUXNVem9qX2MzUDl2emJJMEwwck9VOHdhOF9JZmRqTVFHZlVuWkJjeEpJaXNKelhlRG1KZEl4QjU0N09IMnBWRFB2Nk91Q2xoZWFPMTgzcl8zbWMxT3dkb1hkVW16THlRQlBwQnBMTkFobkxWN19DR09XYm1tbDh1OGdKOUtCb2RxZVdZV2c?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inadimplência atinge 45,13% da população adulta no Brasil, com 75,93 milhões de negativados e dívida média de R$ 5.404,94 em novembro.",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcVVZQ0haOEpOM2JrbnRqaXRfTzBMb0J1NGdyUGU1aXlPYkFxMWlhOTFQYW5Uc1hOcWl4Wm9Scl9pUkJlbzBmN1lOa0p3cXBuemFCbEg3cUFMcW5WcGxEZ2lXd1FYbzd0X21lN291QkNYelVVNXFyUUx0dmVvdy1IbWZHMmxwc3pJUy1pblI3a21qcGY5eHl4dzlxcWRVWTNVbWh2U05GblVoenN3N0treU1kY0YtSGRWbDJZM3FYY1hkUFlrd3RmeGRmNkFuei15em45Y0s4d09RTHpQR2VHbkNjWHVISjhLdkF5TGJmbw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inadimplência avança e atinge 75,93 milhões de brasileiros sob pressão dos juros e da inflação",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95N3J6d05HdUh5WmpOT2xoMnVhem1ZTG8tRmJ6ekdnQ3A4bmNBeGJET090ZUh1MUc2SEd6OW0tdkMtN1BPMUVfYnNaMms0M0lqMHNPSkw5dXJmVGdRODFrYmdfZlZid2FuX3BkcjNhMA?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Inadimplência atinge 75,9 milhões de pessoas e alcança 45,1% dos adultos no país",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBC-Br sobe 0,12% em outubro, mas economia brasileira mantém trajetória de desaceleração",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5naXV2UUxQT2I5eEp2RzFjSnROWFV3aGp0cTFGbnB5Vk9qRXR5SDFVYUhYTEtMUGpjNmFaWTh2Um5FUmxmVno1QU01dGJ1Y1YyQ3plT3dMYnlfOHJHdi1FMlo1VGZVSk5QQ2c?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBC-Br sobe 0,1% em outubro, mas atividade perde fôlego",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2VxLXk5V1pVUDM0ZFFHcXhSWWJFSld2ajhyaXVudUJQZFRMMWpidWgySnk4TGI5Y1paRF9sWlpVSXVKQXNkbk1HcHFoRnJkXy1jRmZQZW12dS1PWUEzNUpIczA2R1Rla0d4LWhmb3BkLVZPemN2VWJPQWEtNUdzVE56RGR5UGRWSkpHMDJyUGhLRFRXSmc?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBC-Br cresce 0,12% em outubro com apoio dos impostos",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNlRIbm5XdUZhOTBxcXZrRXdEQWhrRmczSGtRSm11cGswU2pqN1Z2cElhb1hIbk5vT0N3TERpVy1tX3B4NzdBM2FjWlVrX3FyT3Qxa3FQNDREeVlzTm5uOERrTkZuRklMUmJEN2x0UGhoa2JCUEpsbmZTRzRkUVZvMlpvSlQtZ3R5ZEtlbDhB?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBC-Br: “prévia do PIB” sobe 0,1% em outubro, um pouco abaixo do esperado",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWkx1cGlEc0tnUDU4YmFVbWhxcDFyQUNsb2ZuUWh5Rk5QZG9kRGctS0pCWEVIODAtcDZ3MkpQSWZId0NUNGpMQWpXY0R1Qjk0d0I5VHFLOG5TS2pQYXhlcTFOZVpqdmRPZWJvaFB0RDI1ZmRiY2l3clVIWDjSAYIBQVVfeXFMUEpQN2ZuXzBHTC1MTDJtZWJnSkltakxKQTdmcU5vTE9rQV84TElDbFB1a0p3Q0dJRnFDSVN3UjJhenFVbzkzNUFSNk56dkZUUFVWb3lsUXc3bzZLVzZkZ1VCZkRWekdQX0dTQlVYRl8wNEFocmFQOURMc1hQaWJIbjg2Zw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "“Prévia do PIB”: IBC-Br fica abaixo do esperado e sobe 0,1% em outubro",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGxVMTN0SVdmNklGMzNqWnpIQ283Zm9sTGdUZnctclV2WUJBNTFpZzEzVXFOVGFXYS1YUUpSVUhESDU3QlVLQ1AzWG5OcmdTT0puMDVBclRudVZCeHgwaGpsNTU0RUFZbW1oMENTcm1VblJDMEpNVkF6Uk9zdTROd3BuUHdMUzd3czdDTkN3cw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBC-Br sobe 0,1% em outubro e fica abaixo do esperado",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak5zZ3o1ZWdnd2NCcFJjY1I3M2NLQkVwUDB1cGJGaW91NnNtSDRCb1lYRmY0TjZYeGR0SC14MWhDU2diaGZWS2ZlTjlSRnVialdYM3pPYUJPc2pyRkUwT0VvTE5nT2Znc19YMlNVeXBvLUM0dVZJVzluaTN3VnRxM3FMWEQyalRwTEMxLTdieUE?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "IBC-Br sobe 0,1% em outubro e indica perda de fôlego da atividade econômica",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Trump, Putin e Zelensky concordam com cessar-fogo na Ucrânia para as festas de fim de ano",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTTduQUo3NkxxdUo5VmJHVnhtdUdobTJaRTN5RHJpdHNPRVBfd2dCMW5vbncyTzYzV1ZhNFFHWk1xbU05N1c3OUtHUU5VaFdhYkwxWGk1VzVZV1UxMXBvOER6ZTJ6S245RDBxN184NnlINzhCRkN1TE5YUlJpN3U5QTZ0TC1EcTUtcTRzN1F6eDU3ekQzOC16V1NwOWR4TXc5dHlHYVI3bm5kd1FVaW9ZVW84cEZranBVX29TTmJjV1hjZk9vZWdkMDFJNTZmTzgtZENV0gHiAUFVX3lxTE9BR1Y4QzAyeVNwXzU3Nmd3bkFhaXl0YkdKRHNSQ05WaGxZSWVxWTVOSkhpMGlIbnZ3MllyMWtiMVpDS1JYTXkySXcxZU9rQk1BWEhHblFab29HajVWNWFVc2R1Y1VYb1ZvV2Eycmk1RXB3OUo2UFJMdFhKVEl0aWRSa3RJMXN6NVhqd3k4ZkpmM3c2NWF3WVlaZUZsQ09wdUd5d210RVI0akNRb1MzMHdpSEFfQ1I5VFhLV3F0YXpNOVVaVGszVkE2eENFZ1RiM1lwQU5wX2o1SWFHQ3dsS0JMMUE?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Trump, Putin e Zelensky articulam trégua temporária na Ucrânia para o fim de ano",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Explosões em complexo industrial na Sérvia deixam 700 feridos; moradores foram evacuados",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHJweTFfNXV3dUZoMDBCT1lWZ2tCcTJlR3Z5ckh4NGhtdHhpeTJDenUxWGFQbDBwcXVBZUxJTDdpXzh4bUR3cXZHMmwtNkJxZlZUYjg2VEo2RGFTV3RjQ0trVEV2ZFctbVhUQnNMcGdUY3dBWk5rUjFwdGJXa01KTjU5V2c4VHNobEZrYWZhRFFYRzZwNHV0MVBn0gGoAUFVX3lxTFBuSjA0V3NkaW1FUVoxTll5eWwtV2NGQmlaMnNfY3MyVVJubjFpZjd5UnNSNXZ3eUdTQmRwUmR1Sk42d3RXYlZ5R0N4MlRDOGhGUk5wVGJQSk9Kam1ScVhzVlVGRTc1MnlKQ000QnVEZU9pZmZkazduRE1QUlVOR3g0Vmpua01ETjJfWEpZOUZrQVhVakt2Z1dmM3hNZ1FkUkFwTTNWRkx4bw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Explosões em complexo industrial deixam cerca de 700 feridos na Sérvia",
+      "link": "",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "Novas sanções da UE contra Rússia atingem bancos, energia e esporte",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFR4MGFsQXJYVlZjYU5vN0d2X21JR0V6MVJEaVptcHZ2eFhxNHpWYUp0VjBsZjJxM1lWeDh1OUpwX2RkaUF6U0FnVm8zdWlLSnJyNGNoYVpmT3hrMGZyV2JOTEV5QzJrUEpvRlEzVEVWd19OcG9tdXdhMjZrM3RXTEpuV3JmNWRTdTg4QWFKaUVnbHdzejkxYUgxelUzXzliNFFSSElwbi1Uc3kxbTRQdlFZcUNuTDhLZHhlSlZqQUVSa0lyZDlwN3p4UGpqUUdKTGwtdEpVZw?oc=5",
+      "data": "2026-12-12"
+    },
+    {
+      "titulo": "União Europeia aprova novas sanções contra setores bancário e de energia da Rússia",
+      "link": "",
+      "data": "2026-12-12"
     }
   ],
   "curiosidades": [
@@ -4039,6 +4039,7 @@
     "A origem das etiquetas de preço",
     "A criação do código PLU nos supermercados",
     "A origem do carrinho de compras",
-    "O código de cores nas presilhas do pão de forma"
+    "O código de cores nas presilhas do pão de forma",
+    "A invenção do pacote 'six-pack' de bebidas"
   ]
 }
