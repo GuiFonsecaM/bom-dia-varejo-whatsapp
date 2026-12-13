@@ -1,196 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Black Friday: 80% já decidiram ir às compras e shopping centers são o destino de 58% para aproveitar a promoção",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRHRYVkFPaEtqMDU3NENFMWJ4QU02d0VlSVpMTDB0Q1h3Q3k3MXh3bHNZS015ZUx2blJXTHdGd0lEXy1yODVxY0VBMXYyeUg2eTJBbmkzTTFLTm9JdjlyeGZwWmJsZTRVbUlfWmRWT3pqcHpCNEtBeWlseENmdFphX0dGV2ZUeHM4YWo0N05Dd1lIclBSR29WaTRSclFlYWRIZTdQZmx1eFlkN3BwRGRWb3dUd3YzWUhwanl6VXgxNWdpTVVHWk9mZmhZbjFUTEtBaE1GMXc4MjlVQnJmLWJ5ZGJWMjZJbEJ0Y2lFcUF6dkdTaFFtMXRqdjloaXhXV2pL?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Black Friday: consumidores poderão aproveitar ofertas de até 70% em Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRy1VVlJmdkt0ZWZwNmFmTlpfSnlTWTM1cVpTWjlsVzNxOC11N1M0TnRQOVJ3VDhyZWtqeFVjcDZ4bGVIdFpjbG5zRnZaMUMtVk55eXFQVUFaZ1pzSThtZmxRbmpodVBjdk5pTTdTc2x0VHJHLXEwUzB3b0VkbUxtaU1PLVRKTkM4VzN4VkVsRWE1TjdwMTUtdnZBcXl2RXVXSTZHTlJZMllyQmpUZDFPcjBPS25rNkk?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Black Friday transforma calendário do varejo e atrai 80% dos consumidores",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Varejo puxa crescimento da XP no trimestre",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYmRzUi1fTzVOSmR1T3dPTFpqWGJ1Nmt1WmtrNzNmUVdZOWRfQU1CeGJfOUNCZXd5dWxzbmFXdVJZTWp2RFR6RGgtSDdqTW5vaUdydXFvWFdhbndOUGdJc0ktT0hEWWc4c0pVYl8ySjlCd2tBbmVka1NXWnp0bTFRbQ?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Varejo impulsiona crescimento dos resultados da XP no trimestre",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Procon de Bayeux apreende alimentos impróprios para consumo em supermercado durante fiscalização",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWnNGS2dwVk1mai1MM2lFTmlobnhPWDkyVG5fdTExSkFPeC1qUncwQnF1TXZxak5kMEQ0SER0OHNBM1NLajhFcF9ya2hUODV2anpUR1BLTjVSck1pbUFBbURZUjdoTDk1SEpQREgxTVdld2xrTHh2S2J6S1had1VhNk4tS0dWTFBXRTU0R05RZzVMUUhHRkM0d3RKbGtDbzV0cFduNXAwOFZwT2hYT1A1cEJDUWRLQktWa3paVDhkdTVQWC1OQVZ4RDJ3?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Agefis apreende 156 kg de alimentos irregulares em supermercado no Henrique Jorge",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlA2dG13TzBiZTJQUVF6dzU4VmxfbmxmX1VleHFxMDE3aFJRcGYtbnVUQ0kwT1o4d3ZaYkJWQlNDbkZVRlZaeGNMVHlCUXNkejFEWUNRUU1xYmJ4bUdObHd2SVRDOHpkSDZ2aDNsQjBDQVdueDYzLTVUZ3pjV093NEtlLV9iQUlhYzFJcENUY21CRGdTdTVSN3JNeVpfMXA0ZTNPNVVYb08zdlM4azRaTU9NZnpwamUtbVNoMHVMZw?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Fiscalização apreende alimentos estragados em supermercados da Paraíba e Ceará",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Natal Tiradentes 2026 valoriza gastronomia local com Circuito Gastronômico e Cozinha da Mamãe Noel Mart Minas",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcEFUVWt3Z3ZkWVVEWjNrMUNpRFJYRnF2QkRya2Vqb1dSX1dETkdlU1FRaDNZZVdCM3JKZERFdkVKLS1aUGZDZ3ZpaThKclVyMVEyTHJyMEJpRmVYd0Z3RUJqemJzbVpKRzJYdVdkem5XaDkzcnJCVTlSRUxrbjVjQlhwQVhpTHRLU2EwVkNFb3NtSnhsSUVDNVpVWkt0SXlwLU45dmV2VW4ySTRVUGd4NENwWXFjRE55aEptdkItbHhMQVJjbUpZS1NhU3NlZEtDZ29nSkV4T0FuVmpiZDdydzVDc3ZzNFN5eUE?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "O Supermercado Central inaugurou na última sexta-feira (13), o primeiro supermercado com funcionamento 24 horas em Pouso Alegre, Sul de Minas. 📍 Confira a matéria completa no link nos stories. #SupermercadoCentral #PousoAlegre #VarejoAlimentar #",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWV2RPS01DNzVDbVZGdUR5aVlhbHl5bW0xcVFaVHk3QTJWOWJQRHh6NXVwcVJZWFE0VlE4NUhnckg2TW9MVHVDNWM3N2RNcE9aY1E?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Varejo mineiro aposta em lojas 24 horas e eventos gastronômicos de Natal",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Comércio varejista fica estável em setembro, com alta de 0,2%, aponta IBGE",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDVYX3hBeGxidkhmR2ZRY0hHMUFkZ3dHTTgyb3o4ZnJBbEZTS21fWXpBNHZKUUp0STZJbWlpZmp4OXlxSXRZeXZNNWtsc1JrOU5PZkltbDVxRjNoNWpBU3VVbnYxc1hQQjlYbVBVdVNva1UwakVkRWxTRGJ2Q3Q2RDR5U1hua2lPRkd6UEJWb1VfUWs5S1RtTUZ4cVpwOWNQVEdMQWtfVThTLUI4?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Varejo em setembro repete taxa de crescimento de agosto e reforça quadro de estabilidade do setor",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa09OYVRQWDVkM1poZkJsUUhmSDhXOUdKRXdxYXZVejZFdkFCLWdoaE9WOGoyUjJrN3YxV0VfdXhqTnNGSnN5Y2pOVldDN3pZRHVmdkR3U3kydWlxRGNqb3gwYWNNUnF4T3ctX19MYzZzemFvdkRVV0hWaGlRZG1hOW9oVkd1UUNHQXBBdnNVNVJBRkVGM1JaTkgzMXRnMzhBMHI5SXdDbEJqUzl2eEdtUw?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Vendas no varejo do Brasil surpreendem com alta de 0,2% em setembro",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajFpVC1Kc01GazYycTNEei1CS2J1ZVpLdWRPRElQWUhrdVJFeVZoMV9iY1FZYmd2VXhyc0g2alowWGg0SkRHMmZ1UGlFQ1lmREpETk1wUFVLMmRLaW1jUzk4QXBuSDlCVzNRUGlPc0dXaDFrMFd0NmNWR0lUY2lMTDdlaW5aNE5Hc0Y5X3oyazZkTXl5MmpuUGJtbDFXa25lT0dVRHlya2xRUlVYcm5nMm5YWFdZb1FCUHFkVW93RWZYbXNSWWxhVUJGUGJrT2RxWkxaWlRfRWpla0NROWc?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Comércio brasileiro cresce só 0,2% em setembro e fecha trimestre em queda, aponta IBGE",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaEF5YktFNDhGd2NfWWRQS3NIZ0syWklrMTB2R3RHUER5WFlNek1HVEdfdEFETzB2dVBxalRfTHVlbmhtN3czRTd4bGRZOGEzeXJUeUxvS3JSQWtmVVVIb1dXSG5vVVBvampfa2p2UkdzY2p5Z093TjVBV2lGLW5jYVlKb3pka0s3VDEtdEFB?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Vendas no varejo brasileiro registram estabilidade com alta de 0,2% em setembro",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Chuvas e redução do plantio fazem preço do tomate disparar em Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMy1tb3p2Qmxhb2VlMDhmU09Pak9MYTVYekJqTVBhYU9IZnp0bHBCTnA0eEhEQ2pyaUJ4ZXhibDRpXzdwdk5mSXNJSXBZSXZmNXdESU9nbnpOQndjS2dXM056QkY1ZWRJNTZEdEUteXNNTzdxbG9KeEVUSQ?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Tomate deve seguir caro e pressionar a inflação dos alimentos, aponta Cepea",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQVNpeTNxb3QtRGdPcGhVTDZIMEVfdUNDQXJaVDBFVDhHSFRUVlhaTERpeTVSdWR6QnlJM3dJYWdROFZKSjd3Vk1zbDE3S05ndVdGU2lDczluVE9FUWMyZGxTdGllWGhidnhZenZNOU42ek9wWUU2YUk5eXpiWlNDcDByU2gwdEpCREtqSzRLNG1XYWRXZ3RtU3J6eGNNdWNyZnlVeVNzWmhuOTQwMWlJckxUaHJMd0l5bzNDbE5idEpkUTByMjZ2QnZVRUtOY1E?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Tomate sobe quase 90% em 2026 e pode continuar caro; entenda os motivos",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sVzYyd0RxMnVRVHpYMWhOOGlzMjBkS2dFSGtwNjQ5dVNhOEFYNUIzTDVGTWJIUy1DTFpTZGw1TXAyX1pPZnN6bHFwODE3QkRBZy1nS2Z2ejdqZnRzb0xBQ2tpMG9abGVjU3ZtWTlEUzVDdmhWZC1EUzB3?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Preço do tomate dispara 90% em 2026 e pressiona inflação de alimentos",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Impacto do El Niño na inflação deve ficar mais forte em 2027, apontam analistas",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONFE3eVVIQllzSXRrRTNQeXBIblhUZUJ4U2VjZ1JQMXF6b1NEVHRKYlRSTHJtcm9uTDh3aFUtUHVZMXU5OXA5VHRVVHJMQnpYU2NDUk44Wi1iTHFrWUVrOVNmUU1JRk9lMVhnVnBDQjB1VnBuSGNKVjFIa0doaU9ZU2RLZFRTOTJTU1dz?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Inflação: efeitos do El Niño nos preços devem se intensificar em 2027, com impacto nos juros",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcVY5dVRIS0ROelJ5UlBkNUJNZXU2M2VuNnFRWktRZUFHUEJpNHY2eFJrTm5EOVJYOTlOZzZyak9hTUJLaE9iM3hWZFR3WkZjZU5mUHcyQmE3RGRhZUhMSTVJaUtaWEZSVjhpejU2dmhLdFNnYnFIaVJtYmNjeUFuTTRoTmU1WDU3bzdKSmppdHFtZV94eF9ScVQwOVdlekxmTW1hczBaN2lxOEVuYzlVS3djSkF0SURBNEE0ZWIyMjN2cWNsaVHSAcsBQVVfeXFMTl9zNDBFa1lCUzUxZmVlb0J5QTN3UG9tTWxWemdaU0lBaEZ3UkxGMjJCYkctelBPVFZiRG40aHZ4ejhwTkZiZWdiMWlLa3d2ZVIyTERPVEl1V21uU3ZtTWJoRnlBeVA3NFJUdVViZURpSVEtZWtMSHFxSDQ3WW5VV2F1blVRWFp3V3ZuTUNvcENzV1ExMmFvYnQ5MWlreWJUMGFseDAtT1dvb0hOMHA3c0RCRWd0QnVZc0oyNk95NjdZZm95NXA1QVhfN1U?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Efeito El Niño na inflação deve se intensificar já no começo de 2027",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkZZeFBVSHRpQTVodjdMYk85UFBPREJjem9zdHJiNzdoUXJNdlVUY2lZYWVMRFVQTkpSZV9TSW02RWF2MEUzVFhwVGpEaXc4bkUyeVF5Mngyb1FrbUFOOHVPbXVLbUU3MnpBZzhGUXRsVmcwMld3bkFBQWpiWm9vZ01vbWkxcjFUVVpDXzBxd2JIRkVHNm90Y1JGeXc?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "El Niño pode encarecer alimentos e energia e pressionar inflação no Brasil em 2027",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUTRRZXk3RFpNc3I0NWh3bjdzMFM5VF9mdU9wRHlNaHZXdHJBb3lMQndiX2lsTE5xU2JsbEZkbEZCN0dKMExLYnZicmpydVBZMXNzYXFCT2Fpd2lkNFJxVm1PZGFSeWxQYjBvRF9BczhwRm5hWlJZVzA1ckxFdWRDNDg1QzBqWGRyZkwyTFE0WHJqVWRtN1RHaDR6UHBOVFhnUHBNdDM3Rl90M0luZUdhZU9pc2x3d0o0U0hfSXEzWFFRS1ps?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Mercado desloca para 2027 pico do efeito do El Niño sobre o IPCA",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON3VRX2JSUk9Za3g1MF85SWxoQXhEMFRkRXc3YlVXOFJoenhaY2dZX1pISDc0MEVzWFp0eDF6dWhlSjlwejZrWkNDdzZFVVpKa29maWtpOV9Gb1hxd01JcHdiWmlkd3pQQ0dXR2k5VTdkMVlRbThBSTFRcXl4Y19BR0pKc0Zna2NUVzdGX24yM2d0RFJNOVNfWVYxNDdJRDROWG1xWVZ3?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Economistas deslocam para 2027 o pico do efeito do El Niño sobre alimentos e conta de luz",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTMwSnhzWjBja3F2djRxZU41dmZXVHBSQVZjWWFnbEZyMjYwTDdhRXE5SFkzN3VPcnZjVGF4bFM2SXVobVlFZ2JlY1hRRDRmMnFHdnJ6U3BqRG84QTFsSjREWS0xbmg0TExrRWRCZHU4VXZzT1NxT043M2x5cThZZXhPRF9lNzMyVGFMbVQ2SXlnUQ?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Mercado projeta pico do impacto do El Niño na inflação para 2027",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Mercado eleva projeção da inflação e prevê corte menor dos juros em 2027",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDF1WFc4ZjlIWXg4YTYwVlNrOEtWZFc2Q29wODd0ZlNfT1IwQW1xbkc1Tm5HTzFBUy0xUUZ0Tk1qLXh4SDNJcGtMa0dUV241VGc4TnVjZ2RrQjE0R0JFcGY4ZWk4X0ZMNWd3UlR2aG85cllwMGpBOXVkejhjUDlPZkQ5RTZyOWxvakotU1U4R2dUODhJWmRrMXZwb3c?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Selic a 13,75%: quem ganha com os juros altos no Brasil?",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXZscGVOYkdYN1BKOW9hbmxiVHZSMFRVUENiTnlYXzJ2b1lhZlJxNFkyZ0NadjZpWXc5Y1FIeFN3bEgzSG9mNThSN0p1Z19SMm1MMmstNHAyclJwTDJSeHRLZDVqeVI5a0dtWmdhRFJYV1Q2Y2lNeXgzWTRCaUM4SXlqT20wbTRpcjVxcHZfOEQ?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Selic em 13,75% mantém Brasil no topo dos juros reais",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSjBCekdiMEVJRTBFLXJ1bFFGaVFlQmt4a0ZXU1ZDR0o1TklLOVBjbXRUYWVyVm1vSkRPZTR4U1FHMW41aHJxRFpjY2pndU1peDJnbWxUVEYzNC1ZMFEyOEZRcHl2Y1hRYlRiQ0JTejVuWU5scHpGalE3NTV4TUxQUkNvd0RndVI5Qms4OXhCSmhVNnVZ0gGaAUFVX3lxTE9FOW94VHNkRnh2X2hDNkhmNzJKdjNoQjdQMEhKbFJ1Mlk0d0ZUVnh4NnJiRTdmemFwcXlCcjh3cy1oWXRtYktwaVliTW1FdG9HZUhfaUtsLTFGaDJxUWdzT3VQRmkydDZTcTMzdHpvdFQ0cjY5MDFYOURTeDVlSjFBVDZmNGthSzQwNkxDVmxlSzFkSG9VaVdMc3c?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Juros altos devem continuar em 2027 e podem encarecer financiamentos e compras parceladas",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MlFpZjRDNGJRSDV5SnRkVU1WUXA3SXNmVGNrTEdmQWxPSGZLMndTQXZzSUplT1ZySW1WWGR0enpTUGNQdG1DZVljdjRiR2NXVXFQRjZSMHBJeHVIdUNIRWRXNWo?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Dívida das famílias pode frear consumo em 2027",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEZMaU1YQnZPMmV5Z2RZakhMb1ZyaTNnbjB3dHBweXpSUmZ0TjhTS1ZIR3pWczdTMHBMbG9PdXJSRWVyRDQtakFTWFZUZGUtZ0cwdUlucV9sVXdjRFFZaVBtZkY0ZGJwTEo3ZnZmOWNHVkF0TEhaNWtWS2k3NGJjZlFmaUV2amItTFJ2ZExuSTNUNnRXZlN2UFhGelktSG9G0gGmAUFVX3lxTFBsSk0wYjB3bzVaQmtLS2tfZzVMZ1lTY3RGcHJjSHE0SFY1c25HXzY1NEt0NHNwSjV2Y2Jnekg2Ni1SUEE4U1EtZWwyaFlsd2dwZW5ONF9fa0FxTGYtMjRpQkwwVkQyQUZpNHdyLUFGNERjUnNqX3EzbjduNUxtSVBlckx2eGVEd3RWaldsaEtiOFdzLXRGMkYyYVRKeDZxNHVLblZwUEE?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Juros altos e endividamento familiar ameaçam consumo em 2027",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Tiroteio, bloqueio em estradas e incêndios: captura de 'El Chapo Isidro' pelo Exército mexicano causa caos no estado de Sinaloa",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQUpBclZRMnlXdUdzXzk4Z0tYOGdTaTZONU1XX1B2NDN4by1kVmlqWjhWUDZpNUlDSnN2aFc1c29aRk92VGtvbU9MWFVQT3FmUHFWQXJNalk2WHJKY1QyVlNWdXlCZFhfV2Z0WENEcmxSWTVOei0xbng2M29EcEJGMU85SlQtXzQyR0h3amVZaTY1S0x4YlNfYWRHMjNha2JhQWphQ0lZMGM3MEEzZWd5OEZwOXk5RUtQNGhuX29iUDdUNm9iMW1zeFNQcm1zZm9vekNKc2ZvVy1iOVN0ZEJJOGlsS05xa2hMaW9kNHl5VktiM2lLenp5UXo1b3p1LVpWWjk0ZHc4Ui0zZFnSAZoCQVVfeXFMTU9OZEZPV2l4Ml9kUUFpSmdXdF9lZU0zQWNkWkI3VTlKa2JqZGx4QjdkekxGN0pwWmRReW5oaXNqcFFpbEJfQmRvOGUxYkh3NDFTbXU0eE1SbzF0UTlfdmhlX3dqeW5oWTcxU25tSnppX0pyRjJTWHVjRlI3WHByY2pkSFIxaHhmVjU2cG4xckNzV184QmE4Ny1vN0x6LVZCR1drQ0c5S1ZndENtNGI1U1N5SzFrdmZmNDIxQ3BMRkN6cTRvNXNkUXUyQlpCdUI1X1NiREQyLUJVN2JTdE5SZ2JiVHRXTHoxRGdTZ3V2XzZGNVg2SEZTQXRNNWYyMXJuOEhsQmpQZ1pzbHhRTGJKZ0kzcF9pTkxUMS1B?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Captura de líder do narcotráfico gera onda de violência e bloqueios no México",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "UE propõe imposto de 3% sobre faturamento das big techs",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3lnMlVPaXhhMDNHNDBjTTFXOXRHZVZCdDkteG93cWNWbkZRb0Z6MkpNcnRpN19QVGZfQVVLZnkyQV9NQmllOFZLQy1yUWxMZlRNTzlDYXgzZUtOWDhwdUhfUTZPNFpkb29vTk9rNTJnU3B4MXdsODZqS0RoNFJnVXRVZWhMd1lrVHpBeWJUMWJFZFlxN0FDcTlIMFJSbXUzamtjX2Vab21hWWQybXZRN0JYVQ?oc=5",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "União Europeia propõe imposto de 3% sobre faturamento de Big Techs",
-      "link": "",
-      "data": "2026-11-22"
-    },
-    {
-      "titulo": "Embaixada do Brasil em Kiev é atingida por destroços de drones após ataques russos",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORm9KaDdVX2VuUFBDcC1HZ296Q09QUC1jRWFUN0hIVHVhRVhRSmwtd01HOUZRRW1JcG01RFdzd2VrUkZlOTFDOFNINEM5N1lKVXdjVVAtamVJVnpPdENLMFZ6RU0xR0NPR0tCYTU1bnh4YzhweGxGSlRhaGoyZEVjcEtBeDZIVGR2RUhkTnpXQzJKZVFFRkduYVpUOU9kbFB6MzE2bm1MUzdpVUYwRHBPd0NpZUdOUFVEUGxuM0VwYjcxU1BOUGlMRUxtaVdrb3Q3TGd4OHUteE5PN1d5VkhRMVZTNUlvVERObzZFcmZUMDNEWGJXNGRkeEJJdDg?oc=5",
-      "data": "2026-11-22"
-    },
-    {
       "titulo": "Embaixada do Brasil em Kiev é atingida por destroços de drones russos",
       "link": "",
       "data": "2026-11-22"
@@ -3999,6 +3809,196 @@
       "titulo": "União Europeia aprova novas sanções contra setores bancário e de energia da Rússia",
       "link": "",
       "data": "2026-12-12"
+    },
+    {
+      "titulo": "Villefort Atacadista pode ser vendido para empresários do varejo mineiro, afirma Diário do Comércio",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWkF2aXQ3QUxma0xaQmxYUmlTQjNPXzJCOWVFTnpXc1YtUzBfVUpTNW5EOGd0YXlzZVJGa3ZQcVQ5SlRTdTJxSUZlS3FwT2xBYjJNeUpsQ0RQOFFIMU1JMnhDNV9MRUJIVlk0OXF1SFNZcnBUeTltU09udVVmYXU0WWxDS29vVmxVYzRLcGxLX3FpUS1pLWVKTm4yQVg0ZHFoTWEyWjRrQnlmWXBkQ3JSWDl6RkI5dERnY3RCalBLNlZoQlkzWWNuZS1Pb0RrandJRWoxc3Bn?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Villefort Atacadista negocia venda para grupo de empresários do comércio de Minas Gerais",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Dono do Cruzeiro inaugura mais duas lojas e Supermercados BH eleva potencial de R$ 35 bilhões após definir fechamentos pontuais aos domingos",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMlRvUm5WRjI2SG9MREJYaENFeFYxVjFIWXI1cXExTmpENzYzNWI5WWRONXJUVTZJQTM4emZKWGdmaWt1cWM0ak8yLUV6T1lrWnYwNjBjMjlRVEVjVnZXR0prY3lTSnVZcGVVMm9pQUpuX1U2UTFjZUl4dzcxX3h1aTRUZk51UDhXTllVUXdyWEQ5LTNVR3pqR1gwc1JLdnYycDVvRTF3ZHVINUJ1VXZwM3N0di14cDYzOUlLUmJzRkhfamNjYVE?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Maior rede de supermercados de Minas Gerais troca a fachada de dezenas de lojas compradas de uma concorrente e caminha para formar um grupo de R$ 35 bilhões",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQblh6M2twbV9ySG9pOVpSWDJBclhZckxPX1Y5S29YVGNyajVFVEYtcllrTDNzdmlkS0tjb3A0R3pIbW1xQlNSNGZEbzNsdVlkOGMySFloczNpSHFjZDIwazMxWVlEOUFoNnlXR3V3YUwzaFgwZXpZRHpRWmVzQUI4S0ZiSHYtSWxSVV94Mi1lQXJWeF9YUHltVmtJVjZOTVotcVV0aHh3R3FTV19relFxQ01VYk1TY2dNaVZQdDlxdFJTWEQzaHZKeWRBandCMHJrZlBnSklkNWlGOFpHYUhDTDZicGJKeTZxbFhzcmNUNExnLXM3dlFCb2NkVlpHbDRyVDFRX3VsVkFnYVh5NWNHUTJOME9QVEdpV2syQUZMZWoxeFlZcEZjLXFyUUN6a0k?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Pedro Lourenço abre duas lojas e Supermercados BH mira R$ 35 bilhões",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wc3Vhb1dvSDZ0Zmo5MmpocTNTT0RpRWRfdm5aR2NaazBXd0t3N3E1S2I3THl0M1lTZHEwWVlobmw3RGI1OFZGQ3BSZXJIZWM5Um43THc1ZHd1aU5kdDVSeUwweUZvNm1aZzZydDA4YXlaOWtxZlR3LVVYLVFvUQ?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Supermercados BH converte lojas adquiridas e consolida expansão rumo a R$ 35 bilhões em faturamento",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Assaí deve abrir mais tarde ou fechar mais cedo em 2027 com nova escala 5x2",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmZnMTFKVXZrcDc2aVJORFRjTFdKNXg2OWFTeUFTZmJxZ2tycW55S01RRk03VEFZVGphZm1JWjdGTkxIWVM4VHhxekUzWDlrbm80SnF4dUZ3LU04c1FWY0k0WmZmZjloUWIzeHpQTmItZ3FPMXFFcEpBTnl4NFozUDVKUXlEWlNlOFliY1hraDBHdFF5RW5CMmhiZHhRcm5tN1AzS2FxWTdSYV9TX2ZwU3k3Y08zUmM?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Assaí estuda ajustar horários de abertura e fechamento de lojas diante de debate sobre escala de trabalho",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEhaZU5raTh2aUFzN3lWWVhYVDJQb3hVd0luTGlxc192b0hDQTZEZmtoN2E5VDllb3ViMldoR2NVRmxCSWVoMXV0bHRWNTJVeVk1QlhoZm5ydzlXZDIxMzlFWGJ1dzVVeTkwVk9HWGRsQnNsQmJJTnJNcF9qUExUSU1KeWtINVZNckhVVi1NbUVOeFd5Q0VCdDhEc0VSa01TVm51UTEyREI0cFRvZEN6eEEweC1lVm9oY1o1Mm41ank?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "O Atacadão inaugurou na última quinta-feira (3), sua segunda unidade em Suzano, na região do Alto Tietê. 📍 Confira a matéria completa no link nos stories. #Atacadao #Suzano #AltoTiete #Inauguracao #Expansao #Atacarejo #SAMais #NewsSAMais",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CYklIaTM2YVVxeDNtbHJSQXJ4ZVFEcDltU2liUi1OT2dtR0o1dEI0SEd2ZkFNelo3RXFrOHpwX3VrYjJ0WXB3TGZUV0FMcmtLcHc?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Atacadão reforça presença na Grande São Paulo com aberturas de lojas no Alto Tietê",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "O adeus da Nutrien ao varejo de insumos no Brasil: últimas lojas podem fechar nesta quarta",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVF9FeldKdEUyRXdxWkdiTm0yeFdCM3ZhS18wZGZGbFpnMGM1dlFvNDNwYWZweDVkd29OMmMwQnkxOEZCeTlCQ3g2RmwwdmJaNUFnVUpndm8zYnl3cUFReEUzdEo5THk4U3ZmMnpoa3BnYTM1cV9ueEhmQzhCdll2aG5jaFI5Tk9YOTRVOGdZb3UzZlZYdnhNSmllQmpweTVJZGJIM1k4YjlidUFxTWRQeG5seUJtMlc5UkpEeXVR?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Nutrien anuncia encerramento das operações de varejo no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlNwemZ2MUhtcmQ2SWpmek1Kc0g1djFncjdqdHlCVnd5WlVyUEViSjJaVHo5V253aHEyS1lmb2lzZmdhSEx6MW1uYmtTZy15RFBONDFnRFVHc1R1OGVDY09PcXpzS1V1WHdvZEg0NTFtaUlycU45MHEteGFzYzhKblFBODBOTWNxRTE1QTh6WlJsNjlweWh2T2RxYjBKRmxORDJlazRYSmhJUQ?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Nutrien encerra atuação em lojas físicas de varejo de insumos no mercado brasileiro",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Marcas próprias crescem no varejo brasileiro",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52c245cDQ4SGg5X3pMOTJZYkhtclgyNG1mbE5naWRSR2p6V05lQXNzUUJrcklJX1NPUVVuYXNqdGNOck5Vb2pJTE9mUDV0YjJYbVRBendIbzN5ZTAwc2tfY2h1eWJPRXhzMXBV?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Por que o supermercado virou concorrente de quem abastece suas gôndolas",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXNPdjRuNXdaYnI0Y0oxM3VhaVpTYmhXWVZjOUlKcmc4WmN0eXJ6cDhKemJWRGdEUndxMlRkQ1hRQy0yWDJtTzVEeEVzdGk1WlgwUHRFRDFVMEhxY3c0MlpVSTZNbXNSd3FyX1Q0TERScDduTFRmbnB1bC1NdjI1b2JpQ2N2d1BUWUNmX01ZaUY4UFRTSVpiY1oxUzNvb3pLTHFtQ25STHU4ZVpaYnZTcDBZZllsWnZGd210NHdYZXRweWRm?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Marcas próprias ganham espaço nas prateleiras e acirram concorrência com grandes fornecedores",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Banco Central mantém taxa básica de juros da economia em 13,75% ao ano | Radioagência Nacional",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXZzU2hVWksxSVlsbkFwNXlKVXdTUGhPa0RrOU9TUjVfYVZhSDdwOFdZdHBNODJUMURSdjZtSnl3VU9vb3pZYUZObUpVX0libVV2YlJiZ2xjZGlxbEI3R1ppNDRLTDBLRW0ySTl1NGlnY3lkcGcxdWNjM1c3X25KWTRqOUVzV3pfNEppZmZYOEE1TWtVc1pJOHg5M21FZEZIWGlBX0lRWlVFbFk3VndIZHROTWNLcWpZNjFncS0xUzgzbDNza2swblFSc2hibzJUNGZHcWpXeUFfZHU1SC0w?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Copom mantém Selic e prolonga crédito caro",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXBXalBDUktsV2xGWTNHOVFzQ2xwcG9fRTNnWnlsekN4SEt4Rm0xOElXMEx2eXcta3lLQWF5SnVZUzVfTWZfZDBqQXlGU21QZGxUbjdpVE1pbERaM3FiVFkzTWpUZFI0bDlwajAxN1REWm1CTm1IRll4TjkzRWJTandzYURWclhYX3FEZzdtaUNOeDBmUlJlOA?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Copom mantém Selic em 13,75% ao ano pela segunda vez consecutiva diante de pressão cambial, guerra no Oriente Médio e riscos inflacionários",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSHlXMFd6c2xXSWVpTkcwS1pOX0daWE1CaUY4djJZS3R2bHhQYk9DWXVSQlNqTTN3SDJVVzVQUkxweHplSGw3OUFoNXFETlhFVS1rWkxpc1AzamhrUEwtSXNPSmxWY0I3WTdsUWV6aXFzSWdTY3lyZ0lwWU1pZFRaa3FWazBJNXFCV25zeExWTjZFR09oMkE5eVpULVdDX25waFVfWDB1QXRvWHV1UWx1ak9IMWJCcHdPZkxiWFBtSy14ejhjUU9kUEMxNlJISFl6eVpZbmVLbnRmUE8xMDdkSE5TSkdqN2VLSjUwRFJqUFY5MFphUThKV2dWX2dMSTczSlJjLWIxQktadw?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Copom mantém taxa Selic em 13,75% ao ano e cita riscos fiscais e externos para a inflação",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Vendas no varejo ficam praticamente estagnadas em outubro, aponta IBGE",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnRMR1lob0hIUTNxWmRTWHgyNTc3Tk5NdXctS1ZTalJ1d3JLMnVJczlRWkhSTTJFakZXVHVUTnNDMTE4YnFYN3hwLUhQUFlqZWpwVFFWU3BnNjlJUFdGTTZMVm54ZFFjRnVDREtKbmhmV2pXWkJWMmJoMGpvcUVmdEgtN09ROWRYVWtwd3U5VjRha2YwNE1sWjRlZ1hkT2RUTjhuLWZtU2c?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Vendas no varejo sobem 0,1% em outubro e 1,7% em 12 meses, diz IBGE",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWc1SEo5bk9mUjh4X2t4a2xqN1hYOTR4Z1I2VVY1c3NBaWM0SERzSndvVmV2aDNJNFBrd2VrZlJfU2RGU3lkT2dzdFBCV2phVFJ1aVE4S1RFQ25XLURsN3RqdFVuNWJEMU92YWgydHFzMEtqZWQ5SUpaSHJpQXlKSXNIVFR6WmVnWVlKdElwamxzcVdOU0VLYm1vMzcyZw?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdGJERXFWVFRDeEY4VTRKTUtyWXZnR0Z4TEREak5TLTk1SzdmTTVPbTdObGhYN1RkRXFwZUhCU2l1bWRUam5XamprZUJ3UnA1djFFTlY0c0UtZEMyWGV5U2xBcGdRWUdzVmp3NlR2SjlEOFZRX1ZGQ2N4eUNMUTF1Wk5EeGhaZFR4enp5TkwyckQtNHFaU3dUQXNrNC1ORktzS3Z2ZjBpMTFaaGw2bnlycjhiUllFNzFtTktEcDg5dnQtTG83bF9zRkluRE1FWXJTTDg0R0FJaUZQVmxMaFZNVkFzZkFQX1pPV1B0dC1EV1A?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Vendas do comércio variam 0,1% em outubro e registram perda de dinamismo no fim do ano",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Endividamento das famílias volta a subir após 2 meses e atinge 81,8% em novembro",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1hZaXkzM19IaFQ2UDdlN0NsVzNSMDBULWNIamNmYndFT3BlN2YxODBaZXJsYTc3V2dpZnpBOEJWeENIN2JtS1VfX3NWMzcwZnctbU91SHRCMDRMZ3NaWnZTaS13ZGkxeVgtQlpReEhjNU5RWkt4U2prWlhJT3FBeGRmYl8tem0xQjBkNThvTGRubEdwbTRoRFNGX183aWFwS3l3QUg3UGRxckgyWTJQN3p2T1BqRzc50gG-AUFVX3lxTE5mb2UtYkp5a3B6Y25UYV8za1BrdXU4aVFubUlrdnhXME1tNnNYUGhRT1Y1VFZoSFkwY1dDTjB6WXZvcjhnSWhQUjFFMG8zVDBNdDVNZGdTZ2R5WHA3N1h2V0V6aS1nanIzZ3Q4T3dJeWJwTzFRc3d2NTJWdF9BZmJkSUVnTW9rUEgwM0lRbVRCc3JzaVlvZU95MFIxVGJ4dkIwWXRiMlFfUVZCWlI4a0plTkxfaXNraW5GdlZ6eVE?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Endividamento das famílias sobe para 81,8% em novembro, mas inadimplência cai pelo 3º mês, diz CNC",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOG90Y1JwemVZV0E4NVdHazdaR1ZVTXMzX0FjUmp5MVFjOWFMdkRSMWZ4Qk92NDE4X0JjLUVfNDlObFBFaU52Tm5pZVJ4bDRObkRTSTJPc19OMTJ5OGo1N08yNUU0UmNPcWFvdHFxam00M1duODVwc0ZPakNxTDFSZzFIQWZwMTBxZ21hQmEtaXk2MVlqZlM0MWN3?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Endividamento sobe para 81,8% das famílias em novembro, mas atrasos recuam pelo terceiro mês seguido",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1dmSm1pdi1tQ1FpRElNZ29pTUhoU3hZR0VsX2IwMzk2ZllzZTJDdS1HdWxMbGZPZmRsbVpQd0xBeDVGcURpeTVnMUV4a09WWEVLMzEzVUF2N2FpUmdpTHM2YUwxRE91TV9tY3NoX1A1VE9PVnNPa0ROLXVLWEVXNjFQbEFyMlRXOUp0aTZfRTM0Z0VZOU9nWkFyNmZia0R6U1RUQ3d2S2Z0aFROa0R1ZExBTFNHNzB4U01ZeTZIR205TnZVRlRjanlMdEQ3Zw?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Endividamento atinge 81,8% das famílias brasileiras em novembro, aponta levantamento da CNC",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Ajuste fiscal taxa big techs, mas reduz imposto para varejo on-line",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRm1LQ2cwRkFZMmR2VlRRRzJiSExoemIwTllHa1phVkFKZjVxUXFHYl9WN0w3X250YkVGUlk4anY3YmpKLTJYZTJDUVlGUUs0SWZxMkVoZ0dDWFBYVk5iSkJMLUVhZkNnakNhcWtobFRNdlB6dk5MQ1R5TmhNQnlGd2ZtLTkzYWVZN1owNEwwb1J5cklWR1NHMXlQV01reE5xN3lXQnJ4N2hKcFExWDc4?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Relator na Câmara deve excluir empresas de varejo digital da taxação das big techs",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFZuQ2RGRHh2TnZYWjg0cHowWU9fRHhwOUZCUnZIc21HNWt1Q3JlTFYyYU1QNUNzMEZ2blBleVhvUFk3eFpjdDM4RmZja3d6QVQycDVyWklCdFJsbFNDZjg5ZVZEbFE3QlpnQ0FqMWhZR2paY19vTDNJNkNtUDM3dVVnMS1Fd3k5Z1VJNTF5WW1TSnhwNmFiUTBnQm4xNllERUg4VFhNZW5oYXNjUDhkRkxmQzNTZUJqTndhZ0p6Slp0bmFIb2puVS1B0gHYAUFVX3lxTE9xYlFobW9hVmQwUzB3U0hyZmdPVkFIenVqSWZTLWFBclhLUkxENnJBb1VFR3ZCZXprWHRXa3hRbU4yNzdhUmIxOFJweTlkODRZeF84NE1zNjk3akxrc0RTN0QtTXM2T2lhclNiaEZEdmJ3ejNDUWVlY3ViQy1GcjhqQzJiZ0QxaW1yX3A2NHJ3SkxzYW51RkdrbHllcC1hUmV6d3k3cWNyQlZKTzhnNDFTdFRsb1c4OTNXWVRoSE1EdUFuZmtReWJKYkM4SzVvVmF3SWp3N3hBdw?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Relatório na Câmara exclui empresas de comércio eletrônico de nova taxação de big techs",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Shutdown: Trump vence disputa no Senado e evita paralisação do governo",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1daWTVrMnZnQWlrdDIwaVJPTGw3QlF1V3VIZ1R1cWZUSHlyLUJPWE5tRkdxdVdnbVB2STEwN3JEcHBSVUZ0SU1NLXVPSFRqNUo3bWNwZmtESXBQUWQyMFRPblZTWFBBdTh2TGxkQUZULUNzdTZqY3BHa3VETjZ1ZFZLSDl1T0VtSDVXUTZDc3ZnSUE0Q1ZaREU3MHlPVVk5RnhCMnFyTVREcWRzOTZRQmRNZ2o3MXRKMDFkTg?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Senado dos Estados Unidos aprova plano de financiamento e impede paralisação do governo",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbllaTHdKbk9jcWgtV1VJR1U3V25HX2tVTXp3MkxtREZGWEozeXo5QVVaNlY4bnc2dEJibFhTbmktZ3RUWkU5aTJjUFZ5b0ZxeHhIQmdUcWg1RlhIZFpsYU1aRFlNYjRydlQwOWQzRWdqT0xMd01pcnBKWmp2U2cxeFFuSjYxVXFicjNVbVJpTnM3cWR2Z3dJVFpodzlvaF9EdVNERGlMdDdwVkZEZk1GREdwaVhVamlmdC1kNHJJUV9Hdi11ZnpJR3BKbUxkOGx0eTN2cFlZY9IB5gFBVV95cUxNTG1CdVFNS3RqZ0RKMnlRbjVFTEl6bkp2ZDNUblo3WDRIQlU0Mmx4R3htdTJzXzFsZFpKNVF0ck0xZW05NWVnQ1hOSEFRUHVKdG5NQlZqWGtWTmFZNnNDS2lRam5zYjhfOVBoY0oxc1V6TnBYZTNNMl9QWDNYSlNLMnVLeXdnVWJXcUdYdEVBTkRhVDZjOHBjMFFaLThzek5Wd1FmMGVQUEFFeHpwNmkwSEdrMXRkMHBtcmtwTjdQQWZFRDgxMU9FNHBmcGowUTBkT09kaHJzUi16OFdHNGxoaTRZcGkyUQ?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Donald Trump e Xi Jinping agendam jantar de trabalho para discutir relações comerciais entre Estados Unidos e China",
+      "link": "",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Canadá e Índia fecham negociação para cortar tarifas sobre 95% do comércio",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRzhaUzdhRkp0eEVQS25Dd1NEdEpuTV82OUlxUmNiYXhzNVVZRnNSTXVDY3pRMEcwYjhRMUJTS19wb1M2VVJUZHd0ZXZfbTZYV0Vock1XS1pqb2VrV2dRUjRtV0pBbGlRdlNSWkZFS3hkM2ttdG50Q2JvV1ZZX0F1cWk4OERXOVdTeVd3MVRBeGVWcXlTLUVLZTJQUjlZUGZmZDFzeUNtU2FwYk9EczJ5cVpmRE83R05mblRfZ2lISUZqcGRKbzM2WjRYTDl3R00?oc=5",
+      "data": "2026-12-13"
+    },
+    {
+      "titulo": "Canadá e Índia avançam em negociação bilateral para zerar tarifas sobre quase todo o intercâmbio de mercadorias",
+      "link": "",
+      "data": "2026-12-13"
     }
   ],
   "curiosidades": [
@@ -4040,6 +4040,7 @@
     "A criação do código PLU nos supermercados",
     "A origem do carrinho de compras",
     "O código de cores nas presilhas do pão de forma",
-    "A invenção do pacote 'six-pack' de bebidas"
+    "A invenção do pacote 'six-pack' de bebidas",
+    "A padronização do Palete PBR na cadeia do varejo"
   ]
 }
