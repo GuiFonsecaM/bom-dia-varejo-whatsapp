@@ -1,236 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Democratas conquistam maior bancada na Câmara dos EUA desde os anos 1990",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeUFxWmZNMXF0bDlZUHRhS1A3REdjSm1rQm51VTdSbGZOTU80TTlXbWpuaVVKd2t1YlVDSTJhUmpRQk5jQVFza0gtcy1faEhfV0RaTXhHbmlkUGVERG1Hck02Q1JqX0xxV2dzcnFzQml0YkZzbUR5cllSaXIzc3hrVnVfT244SGVlRUtxOTVpQm8yamxKRzJBNFVXTlVkeVN5NS1fdG1aRk5HQnNka0ZYVHlmM1NmZ0E?oc=5",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Democratas conquistam maior bancada na Câmara dos EUA desde 1992",
-      "link": "",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Fraude com IA e esquema rígido de segurança no vestibular derrubam ministro da Educação na Coreia do Sul",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeXc5MkExZFhmZk8zM1lEcGhTYnV6LUlyTU9NTHNkNkQ0cDlHT25kRGlOTlkxbGNJV19xQ2tvTkt1ZmF6NlNJbldyMEMzbXVNbkFjSFdzcEhrMUhmVjRsTTJtY0VPRndlT1NyMVViNlVUVXBnV1p4NUJSaWJmQmhxVGVlZ3JqRnh0U2lzM0ZIdWFKemNyMWpFbndnLWdRUnVWQjRMdFJKN3A2ZFUzSlBUVUxmWWxVNldNREhvZ1U3N2pqNURqejBoSTcxMXFsaDdWQWVrMGp0cC16U1JYZGhxai1LTGpmMnFPSmRvbXVZdDFOMU3SAYICQVVfeXFMTUcxdkdNek91TUpab3ZXUWk4T2lFU3BfUDRCYVVPSDRuRk0yeUlhM1R6RjNsUjVCUkF5X2NhQ09WVXFKaTNoc2xud0Z0T0tvZmVpWml3OUtnMGFmXzRoNGRNdC1WOE81eDhNYUhscTcyR0ZGTkdReUhrSUFrc3VDN2ZLam85YTE2YU5qYlpDZjBaWGU4ZHNDZTgtTlAzalNmdDN6OVQ3akphazlfRFZRY3U1WnV5RlBVaVkydlJoeDM5UzhEaXFROThrdWdHSFliNUprZ1U3Mmp0UFJKY2g0dzlJZlZxVUV0ZUVGcXp4MHRyTVJEb2pTQnczeDh4UHZ1U2Z3?oc=5",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Ministro da Educação da Coreia do Sul renuncia após fraude com IA",
-      "link": "",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Ataques iranianos no Estreito de Ormuz atingem maior nível da guerra",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnNxY1djWGlLb3VFcVpLcUt1YlB4bXNrMEQtQVY4azFiWWpPWDRrOHcxN3hVUUhtSC1WRHhSdUN2cm9Sam44eUh0ZzhLaDVld3ZWMUNldGt2TTEtclJnb3FVRVczbTJiYUZGUXRYS3VwRmJDYzVoVVdVX2dUckFyN3VVVUhhSTF3bTlIOHpPUnlWTFBCd1FmdUZoakpYYkFQXzlpdTUyNkJkWHB3WTRmM1pn?oc=5",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Trump diz que cogita retomar ataques ao Irã no próximo ano",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0tDcEE4TzY5MElkTVlQaTJKdTJnZXU3djJ4OWZHWG9Tc0xLdTlrcUZxUzZGUjVqeWI0VW9JNWlaOU1ZRlBBRWdiSThSNHRIaHhZSWo1MHlrRThldXQyaFlIaGNnMS1vbmRtdzNxcERMZW9Pbkp1NTZNSVZOTmdlNktWQVhxSXZrdG5FUlpzMG04YW12VFB6em42eFMyb1lXb3N6cw?oc=5",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Ataque do Irã deixa feridos no Bahrein; Riad denuncia ações 'criminosas'",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ0RpcWZxbGFEb0t2djB6S2gyZFRNeXgzaGN6SnVVZGoyaTQ2MndFZFNTWHlfbjdCSVE3OXJaTkx1MjgxT2JuZXpob3QxSy1Tbko3S3NTRl9uc0J0RXhYbDhXVkw3X2JQd3NfQlcyb0pKMkRKQ1djV1JuSzBfeWZ0Y3lJQmRuV1NKS2F0V19Bc1NuRmV1aTBMbjRfS0cxSGtmR2hyamFSZnFwRlhlQTVqaFUxM1czVERmOHBxWVFfTDVnTU5WUEJFNnVXcE5rTVVOcERXOGxCZHpIUU1JUnR0SE03S3MtOFVhVjc0?oc=5",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Tensões no Oriente Médio atingem rotas comerciais e elevam alerta global",
-      "link": "",
-      "data": "2026-11-23"
-    },
-    {
-      "titulo": "Assaí Atacadista anuncia a terceira unidade em Osasco (SP)",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX21xRnIwLThvTHc0T3I5ZUZ3Y05FdlJSejdPSlFJdFA3NEI0MTVJVzZ2QnN5ZDFyQUI3Q1kxTGc1OXVRcUdFUUpsNUpxWjd1MnlOYU4tRzZyMTBYMGNrMmV6dEp6Z2pIQm5UVHIxSWd6c0ZuX1F6MEI1MHRrQlprYjdWb3lRSWZMM2Z3aktWWGREclVkbUpDMU9B?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Assaí confirma abertura de sua terceira unidade em Osasco (SP)",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVdLZHlvaks3X3Z6M1VmZkhKN0lKcXFubXBkNm1vQmZfX21rR1RNOXdKTHZ1S1d3bEF1b3dqSl9JMjVOVHhuQWpBaEZ6MTJqdXZBLTNWSTNDM2tCRFdjUlhDb2dkMHJwNl9waXpUWDhhMDdWWUFfUzRFdWRPbjllSmJEd21nc1hMcW9FTVYtM2YwemF1alE?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Assaí Atacadista anuncia terceira loja em Osasco (SP)",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0pOc3lIaHk2b3NPVmY3anJDWDBaUXo2RnJEcUhyX3lwMS1oZjhEckVIRHQ5OVhMRk9MOUdxS0V5cFpSRmw1VXpRMG1QNjlBT2d1VVdlQlVka3BvY1lBVExGaC1OdVlNVDRNMjMzMElWLVFlcGRZaGdDTHdQZks0NHQ4T3pEcG1j?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Assaí inaugura terceira loja em Osasco no dia 1º de dezembro com farmácia e mais de 300 vagas de estacionamento",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTHJsWllnR1MzVUowVmtHTGlxbEFtbHlYNVpZd2Z0bld3eGVIQlNSZE1xQjNXeUJKN3BJMFMyRUJYbGF1UjUtNGp4NTA0RmhCbHFCMTZfTmZDekRFZXl0TEpBcUtDUG5hY3VVaVlWNkZtdk53YTZUQnFpbUVrMmJLcnRtYkd4THdHLXJSOW84bjQwX1UydG1MRGt6X2h4VC1yaUlFUjJwNnNBYnEyWjlzT05BUjRITkdaejFyMmlkbUpCemtseDJ4TXdPeFdxbEo2bVFpUkxNbw?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Aves natalinas por menos de R$ 40 e lojas abertas mais cedo: veja o que o Assaí prepara para a Black Friday",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbUdDVzhLcm9GV0l6aFQxa2p2VFlJc2VOemxwc19SRHh1UDF2dkVkZkRxZnRMaXRyVGcyNXVmU193NHdfNVF2dEZFc3JhM1NEakNrVU4tVHpseU5OYjctVUFYd3Z5cXhZR1VDOHlhLThtVmFoMTh3dnR2S0oyTHBrbURBYmZ2N0U2OFZKU2ZTbTdZZklOSjdlcF9xSWl1R1p6NWVQckdhWDBjSVl3VXl2YVhjT2haRTZfV2FhTGxNNENTNFY1ZDVTOE1jTDhBNUxLbThiR2xHMVVNX0V2ZGR5OElUNTZFcnJzV1E4cQ?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Assaí confirma terceira loja em Osasco e antecipa ofertas de Black Friday",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "JPMorgan vê alívio no caixa do GPA (PCAR3) após renegociação de dívida trabalhista",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMkNYZHNkMVB3X3FrSTdieHdtTkZleEpXdDRFcEhHazY4ZGxnTmhMQzZPWkl5N3JiSVJQS1RLRHBSYkNfX1NFRzhMQjlxOUwySWhsYTJPeFFiMHZic0xqa1EyX3FpRkJzdmpfeDB2NmlzSTV6eVNRcy1MMXAtWlBYQUttSTBLdERjMkp1QVlhbTVWTU5MUnc0RFVCY3FmR1ZHMkM4Q0pkenlvUG5LLVlrazV5YVhSSkFMUXBV0gHAAUFVX3lxTFBCNlRtWDVkejRhVkFkM1JGLTl1MENGYkp2QnM2ek1MZF9VYWJOU1kyYmNVNGF4VFRrWFQwSXZGdU9UN2VSVjBwRVRBQUYwZlM5U3M2QVNHWkp4bnFQdUc4U1BvejNRUi1oSkNXbW8tZ3ZnTlB0ZFhWUG5sQTVwUkdSZlZjeUNmX2g2bEZWTGdkeFVBQ2NOTmtwVjRaSnBSeGRScnI2LXJ1MlF6dEtMWnBXX0JsV25qRHZZZUJMSXFacg?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "GPA: Justiça autoriza parcelamento de R$ 140 milhões em dívidas trabalhistas em até 72 vezes",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaGVSaUlKdjFSTjBaX19DN01NVUdMZkw2QUp1eFRzUWU5ODlzN3I1VDVDazU1WmZSUmoxWFhyMThCUGN4dUUwTVI0YU1VVW5KZEhQdkR5Q0dfdUxYYVlGdVBTWWk0RzRBcF8zczVjYmRCR0tDMERZRVBncHVlYVJnZHU3T1FfQmUwY29qTVFuTlExekxoMkVONGdXeWFvWXYyMlRDSFIwN1VUbXhSd0paOVJQdGhPTlIxQnBxQXZHejFaLVo0?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Justiça autoriza GPA a parcelar R$ 140 milhões em dívidas trabalhistas",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Supermercados BH inaugura novas lojas em Betim, Nova Lima e Varginha nesta segunda-feira (23)",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX0dzZC1lanhUc3ZyQ3BKY2U1NllURzFuZm9aMnJrc0o4SUxYQXNjMUxmbDhPSjgwZlRlNFZEcThMcEQxNnBJbmh5MUtQUVlDbjNVSV9qY1FDb1JHM1NpeFppNlJjT0lBOWRWUFJjUzZackhfTzNicGkwbW4yenVFaFJTMUFId2E1SlVZRmx0OVkzdjEzRzZ4QnY2TGVBNHdfbzZxMTAzTDlfLUEwY1RTMGRua1FQb0Fmekt4dnNtZnJQZ2YycloxV05fNWFvaWRtVWt1MVBFZ9IB3AFBVV95cUxNdVd4b25GNU1TeW8yZUIxV2ZSMEx2VWxDaEd1ZXRQU1hrVTNVRDZfNDU5THcySEJFZURzdTVhY3NWTkNPSGFJZFlyOVlmbUxVSGotemc3OUhCUXhPYlp2RWN4aW1PNExtVDJSQmNXd2o3bXliXzczeTFDbTR3SWdVWnVYaDhvTk1CdUVkcGItN1BZZlNYY3BYcUhmVFNlNnBLSjIyU19oNkNWRDY5S1NPeUJ6eXR3d1FhcHl1SXljbklkbTNuV05tZTg2Tkpjbnh3TkpMVThnMWdWVEst?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Betim, Nova Lima e Varginha ganham novos Supermercados BH nesta segunda; confira endereços",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQy1TcWJDMjVTZm1YLTJXbUtGZVJDRWZVNnhxQlp4M1Jwa0x5QTZWM01PV2hzOFViSFZ2aERueTZxcTBOd0x5aEJCWFdKWVJ5TlZNbndhT1RiYWZaeW43X1JjRVdYVDVWSnlYSHFLS3M5ZTU2SXVvOFhmYXFWM204RkFIRERmZHMxR09CVkExNmtELUo0NXU5NFpFZjRoaGdkcDdSSndTUGpBN3pvUlZLeG1FWkVIcXJzaHMwVHp3c2Ezd0FRRE0ta2VDUDVjZFE?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Loja do EPA no Centro de Sete Lagoas começa a passar por mudança para Supermercados BH",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFZZZ21NZ0tjekxBSk01Z0l6cFdSakVfbWxQeFJiMlhyckx2WVlRZXV5Y1BMc085SUF6VzlBT2V3aE1PRnZlWndPZ3A2XzFtam5KY0lRdzdTeEJ2U0JxYUdubUloSHFzdTZSZlNwbFpxX3I3TXJLQWNLcGlNUHE3VmVfellDMk9OZFBlckdjRXV0OUpJZl9DeGhWUW56MXdmNUVKVmxSVkpTT2k3Sk1RWTlTWnlLWUc5VHFrNWIyUnJZUkVQa1E?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Supermercados BH inaugura três unidades em Minas Gerais e converte loja do EPA",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Molina, da MBRF, Prevê um dos Melhores Natais para o Varejo com Recuo das Bets",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0l3ZjdBclp3alZsRElwVzNnR2pfR0MtUk5GYnowTXlaa3Z2WFZFbEtCOUlaZ1I1SWItdmN2SzFWUUg4NUxNWnhkUGJuNjVpZ2x6cmJmanlVbzZBY1hTcFN5N2lzVXBXTUh0bTd5VkU4OVllT04yM2Y4Njd1WktyM0dHZ0VoMU90aTBkbndySU9kd3hDaWV6b3RPOTVyN3dlMUtOWjA5R0lnMGZhRjZZZ0NxRmY0NDd5cWFv?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "O Natal é um grande motor do varejo alimentar brasileiro e traz para dezembro um dos maiores picos de consumo do ano. Tanto é que esse é o mês com maior média de faturamento do setor¹, e a categoria de comemorativos é responsável por puxar 44% do",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tWHM0Z1BzcHprWTRLTHJNWmUwQVFwRFl1WFpvVnFhOUlfd19kMDJQV1ZjbnRZa29iMXc0TnJDMG9hYmJKd1JLbmE3d25CRF8ySnc?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Fim das bets pode trazer surpresa positiva para o Natal da dona da Sadia",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnBzLThwMHZwWkc0WVRxMm9BNzU1Q3FleTFxWDFFSFM2Q3BUZXVrbWUwVkVtQ1RrejcydlFZU0NzTS05MHpVb2xpNkhVVWt6NFZzMTlXeDdSeU0tWWp6NlBIYTQxVExSem9JQ1JGOTF2TEY0RjFDOVM3NEhhNnhhNFJrM3E5bGRneV9Lb3JjOHgwVVl0ZDExOC1oSmpKQ2NKeTJfak9aeG4yNlBneDZqZkkyOWJ4QWVLWDlNaTZaM0RwS2VHVk9XQUpzUHVsc1BROWpTaW5QOHXSAdgBQVVfeXFMTkZwcy04cDB2cFpHNFlUcTJvQTc1NUNxZXkxcVgxRUhTNkNwVGV1a21lMFZFbUNUa3o3MnZRWVNDc00tOTB6VW9saTZIVVVrejRWczE5V3g3UnlNLVlqejZQSGE0MVRMUnpvSUNSRjkxdkxGNEYxQzlTNzRIYTZ4YTRSazNxOWxkZ3lfS29yYzh4MFVZdGQxMTgtaEpqSkNjSnkyX2pPWnhuMjZQZ3g2amZJMjlieEFlS1g5TWk2WjNEcEtlR1ZPV0FKc1B1bHNQUTlqU2luUDh1?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Recuo das apostas online deve impulsionar vendas de Natal no varejo alimentar",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Collabs invadem as gôndolas e viram aposta do varejo para fugir da guerra de preço",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVJvUVJuYk1iMHNmY3kxU19CcGNHbldWcVRTU1lmZmtYbUwyQnJqXzJ5Q2RpbUlEWFJieHQzZ1VZWjc1bnZXSk1kRjIwbXExSUNLanN2M0p5em5SNTFuVUJPNGtlMlJLcTM2TjJSNjQzX3QyYUdwSDVxdFEwZ0lSLVlQaXZvbVFSYWQ2T0pWS19TcnZmdnc5WHJxcHpCOHJaMnpvXzl6RTlfeC1NQzBXOVN0RU1QNEE?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Marcas apostam em parcerias e collabs para evitar guerra de preços nas gôndolas",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Comida mais cara faz Fazenda elevar inflação de 2026 e cortar previsão do PIB",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVGVDNGNtamhLQ0NZa3pyMk5yak4xWTliM3RpMHR0d1hiTHN0YmZXVUZjQkRtSjE3bFp3ZmF4Z3lQUV9mSVFIa0NwVTE3dnJuYUFPcFlUSmhYbnBiZ2xENEJORVVKRzlONzhLZE8wTWR6V0pNYWxwaHhMTnNMMEM0WmFDWHI4clVocUJxSl9wYW4xYmxGQ3U5Q2pIeDJKNXdCM1FXTnprM2ZsMjR4dVpFZThEaUloSzR3aVVDQUh1M2xxcjhLVXZfa3Fsc9IB2gFBVV95cUxPNzBLck1PWlhBUGpCc0VTV21IdkQ0ejFVWWdPcFp0b1NGejIyeUVhM01CblNSTTNGbTZ0WklCUm45LTlYSjREa1ZZM0VlWmRGZFpmVDdRNmJ6eXE0ck5USHFvUU5sR1J4SEZfX05KWVI3TkJYcWJLUzhqb1RHanljOWRBbm41UWZaX2tmSjREbjZ5WXlOMkpxVS1vVGZ1a3JMeGE2SFJFYVVSdi1uam4wcDk4UlE3Q0I3SU1YQ1dqemxzWTRaZkYtcnR3b3RaNmNxOG91TEx4RnIwdw?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Fazenda alerta para forte alta dos alimentos em 2027",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzQtLWRnaEQ1azZMRnRKZXcyU3pZYnZzcktpS3RqN3dUNWV6N3dLN0w4RzVJbFllVXFGc2RCSnBuUDg1cEM3eXdyYWRiOG1UTWNCbzdKM0dDR2t6MVNNaWI4dzBIaU1HWEVCT3BncUNEc2hucm01Sks0S0lfWHNGZnZMamNPRU1jamVLQW5aWXh6dFk5M3NaYmF5Q3I?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Governo prevê aumento da inflação e redução do PIB para 2026",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ29UZWxRWVRHVGhxMmp2VmZOUkJCSXBKWmViMUhLcUd3cGFMeFVKZi0zUXkzR1poUU5PY2NQYm4yQkVsOG1KOG92TTNiemF6V2tLQkZYdDZZWEpvdGhZQmRiWW5PV0thMkRLU0NJWFBpVGN2NjRhTVh4NG1rSFdXVW9CcXR1RVc1d0RZNU5tS0Q1Ym9Pa0NxLWQ0UzdZUmVfTHNKcFhObUVid1U5NXlGVFFadUxjbUNuNzcxd01VR0RnUnNlZUZQMA?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Governo Lula reduz projeção do PIB e vê inflação acima da meta para 2026",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaHoyVExaeTBkcEdFLTBFdGtIUDhjdF9rQzlxMTVyS1R0N3AxdmNDaXd0SklXTWJYUU9oMWdMa2NhZnBIcXdmbU1RMU9GOGFHZU84UzdrNWJ0VXdYYzV5NXBVRzZ4dGpTaXE4a3VIZDk2cUN6eXNhN0JMZTJuaGc1Y3dzZjRYYzRkejk2R0x1anBWSVk5Vi1OSlBIdFYzU1pTcjQ4bC1BM1Z3dUp4SkdXazgyQkhJcWFrMkR6d09QUExjc0JtVjUzaGtva0NwTVVtanVDTFo5QTBUQ1ViaVhrakN4NElnMDg?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Alimentos podem ficar mais caros já no início de 2027, alerta Fazenda",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBocE5FaDZYRUJBODNRSkJybTFjejhNRTdzMDdnRU5oYWJKTExLekoyQjhkcWVHVmFocjJzV2VzcWtQOWdjRXVMVzhMYzRJSk5lMzlYRUoxT0xhMk91ZE1jTHlDelNELTVQbWFCV3c0Mmk1Y05oWEV2MmhtSlg?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Fazenda reduz previsão do PIB e eleva inflação para 2027",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHEzQjl1WEZRN2Z4amdyQ2RlbUJNWHFpQzVmaFRZS0lSdElIY1hSRk9Ba3JTNDJXY19qRlY1V0JKbUZCc25nSjBOOGR1TXdnREFtZWxvd2IzOXZUX1pDUV9pd19QZ2dQNlBIZ2tyRVlEaUZ1M3hpMkhXREI1S0tXVTJLZnRYOUtwNmJLcG8xSjlFeWx4XzhhN19lTHJ1VFMzTkQzdzZCUGF6VDhiX3h1c3hqT1d6dw?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Governo reduz previsão de crescimento e aumenta estimativa de inflação",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSGZZQzF4Q0Q1bHdJMDVZX0RVUWp4Y09lZ0VfVGJpM3Vtc241aHRsS1JTNHlGMkJwQ3htNk1WYko4V0hiM2EwYzNpZkVPSF9vOWJGcnJPZ0s5UnBJQWN0dTBSZmx1cFRXODgtQTNIWmN3a0haT1JRT0hzbWJHc1RZTXQzVUw?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Previsão do PIB de 2026 cai e inflação pode superar meta",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLalAzYThSRmhaZXFkNFBYSjlyRUZRZldLcGU2SWZocks1SXhMcHhQSGVqLUVFMjA5akhCekk4dC1JTEZ1OW9ZOGlZZTFMMG1nTzVnZXc1M1ljdTE1UllZWVNobTc0aTEteEpMT0VRWldqUmFldzkxdQ?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Governo eleva projeção de inflação e reduz estimativa do PIB para 2026",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar a R$ 6 acende alerta sobre inflação: veja como a alta pode elevar o IPCA",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmZnM0k1ZFB4RGU2bW80OEhwQ3pMZ2hiNDZsRG1pZ1JmamhPVDlHS21jWHR4ZmVpZ01QLU9ZbXdjTkNpZzRNTHJyN1BiTWJPUnRMUjRpcWpsM19ydlBUXzF5T1lpSDkxRjhEc3QyUXo1MDB2UjhaVmM3dkJHa3pDajZnMTdHdHZUalA2SE9uM0F6ei1jZzdpLTNWTHROclNSelVyRW9DNjBpT1lOQWVxMExqMVROcWJSc1RoN2pn0gG-AUFVX3lxTFBuZmczSTVkUHhEZTZtbzQ4SHBDekxnaGI0NmxEbWlnUmZqaE9UOUdLbWNYdHhmZWlnTVAtT1ltd2NOQ2lnNE1McnI3UGJNYk9SdExSNGlxamwzX3J2UFRfMXlPWWlIOTFGOERzdDJRejUwMHZSOFpWYzd2QkdrekNqNmcxN0d0dlRqUDZIT24zQXp6LWNnN2ktM1ZMdE5yU1J6VXJFb0M2MGlPWU5BZXEwTGoxVE5xYlJzVGg3amc?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar perto de R$ 6 reforça alerta para inflação",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMTGNvSHl4eHVleDhUNlZZVDdvLXJWVHdXUF8xN2h0eTk4TXAwNjhRczdNUTRqeEQtLVZxMFhOSXVCRk9FMV9iR0FDTW90Mm1STGcxeTM2ZlVBOTNpN3YtWnpHVWRsOWI3WlIwcUtQMThXd0xFUFNTVg?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar acima de R$ 6 pode pressionar preços de alimentos e combustíveis em Goiás, avalia economista",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGVrUHF5TVJ1RU80b3BpYWJfZVVlXzRteTYyUkVnenFEcDE5bG9BZTJvT3N5Z2hvNGZTMTA5aGJBc3BLaWh0MnRNSDZreHNqQW9QSElfSjQ3dzRFMy1aY0lFZjU0M3NXNkpiOXQ5azk3UUtzVW8yWEEzV3hRS1lRQ2ZBV3I4bWZGM2VWSC1VX2Q4ZlpXaHNEOHliaktoRVBNaGE1eFRNVFFGTmtiQkN6a1lCcGMzekgzd1hfWkJibDJFVEZUcm0zTVN6YzhQdmp2b0swZEMzamRKVksyRGRzY0pHS2haR2c?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar próximo de R$ 6 pressiona custo dos alimentos e ameaça ampliar despesas das famílias, alerta especialista",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYWt4bGdUM2lMNWtmUkRsM0U3dnlOM2ZRZW9QZEpEQ0hRYXF6a3hfdDRBVzdJN2hpVmVqWHdPcHNfM0JhcnZCZ0M1M1RpRDdWUjZORkhIaDBkYktEQ2JfSlRTeVdSRGVsWURxNUlkRUZ4dk4ySV95SkJoNXpOYmpjRUZnUzV3cEZSRkJnY3h4UTc0TjFIeXpLLWVuZjZhaWtRN00zYWpZVjdzNHR3M0FxMEotRTcxNks0aDB5clFBenVzM3Q0OXNTRG1KcW5uc3dQTm5WV2ctWjNibWFFRnBIVzlR?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar perto de R$ 6 pressiona combustíveis, alimentos e viagens",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CMEtPMUJrRlhNLXF0ejU2b0taMTU3eUdvY1B6WWU2QXNUdWt4VEgwMnZkNnR4SEJBMGc1SHpWSUZzeFFNSFJtME5SVnZxRVVlNGNmRnd6bjlxa01NcV94MlNCZFZ0ekVKdHp6MExFZktWUQ?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar se aproxima de R$ 6 e ameaça o bolso dos brasileiros: veja o que pode ficar mais caro nos próximos dias",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvVFhNVTIzc0Q4WWZUR3Z0aVRYRHptNFdUWnhSRkFsc0JuaDRhSW1nSXNic0d2OTNaN0lXcjU3QWNPenQ2b1BkZFhhMnBUQ3JoaGhYQW0zSG1TSDY0WWdUelBkd3pfMS1xYWZZcw?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar acima de R$ 6: veja quais produtos podem ficar mais caros para o consumidor brasileiro",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkc1MmEtTEU3Wlg4M2IwczVVd2J3YTdXN1l6NTJkc3ZfUExhel9RT3ZsWDVsMFBfRWxpZnM0bmMxY1ptbXI2N2d3NmY4U0tNSndNUjVObzJrWF9TZHlkeHdxQ0Fmd3BmcFpwVldha1VqMm5US0RPS1pOMnZ0emlkclZ1bTVKb1BKSXFVM082cXlkNGVUWWNGV2xaTnh1cWZKMXFnc2lxNVl6alI0eDQ1Y3hUcmFFdTJLX3ZyUEpUeTlWNU0?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Dólar próximo de R$ 6 pressiona custos de alimentos e combustíveis",
-      "link": "",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Inadimplência de empresas e famílias bate recorde e chega a R$ 371 bi, diz FecomercioSP",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHpyUGtJSmt0UnZoT044UXV5OUo2dzFXNFo0VW9CdjQ0aUJQWHhiWHlKSjBJTEw3V0pBLUJaVEZkbmdudTJuMWlneENNUHQ5eVZ5dUoxLTJJTGx4X1hYWjQxWlV4WmRNOHZ5OER4Rl9TaVdVU0Z0N0VuOGNVOHp4ZWs3emtJTktNaE94UlN0Y3BwUDF2WWdyWWhSVHduT3gwcjl5OW9YUElBRDcwTzhDcVV1OVRNSTA3ZDUweU5wRzN6bUx0aW0xVV9adFg2NXl2ejdn?oc=5",
-      "data": "2026-11-24"
-    },
-    {
-      "titulo": "Inadimplência sobe para 28,9% no Espírito Santo, mas segue abaixo do registrado em 2025",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlNjLV9Ja3NPemhNQ0RoSXRkWGZ5d2lucE54T2dtRFJpLWt1c2pHVWlfOG9qbWJWZ3RMSS1ONUtMeUxQdTlsX3VJMVg3TW1jOXZfcUU5eW5wWmo0TndpZjljd180d0NLVkotWTJrSl9QbFBUNE9kNHh1WkhOT1Vud0JKSWoyWERtYkRCR21ocjlvckpUUGVsQkhlbEZKVUJ4QkFuMXVhd25TQ2o2OUlCZUR6T2d4cE5mNEpSTmdwRQ?oc=5",
-      "data": "2026-11-24"
-    },
-    {
       "titulo": "Inadimplência atinge recorde de R$ 371 bilhões entre famílias e empresas",
       "link": "",
       "data": "2026-11-24"
@@ -3999,6 +3769,236 @@
       "titulo": "Irã declara que cinco navios petroleiros atingiram minas no Estreito de Ormuz",
       "link": "",
       "data": "2026-12-14"
+    },
+    {
+      "titulo": "Grupo Mateus reduz 6,6 mil vagas e fecha 28 lojas para focar no setor de alimentos",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRnliWW5aVHYyVm9Cb0lwaFBRb2IxaEFfc2JEUjNBem9MOUFVZXJTWmVPOGtaS2tpbGViQmtaQlBEeWVvdnFiT2NfUm9aWXZ3MzF1OFJRVnhBRDFCMlNQOVotZHJBMFVJbl9rMjN6eDRoNUN4LWZhRTRSU01wQUZTanoxVm81NXJ4em5MNzl0aWFoTWt6aEY0emlVZFZrUnlVeXI2S3VaNzlfSlBQSnBJUXp30gG2AUFVX3lxTFBOZm0yR2p4enJraTgwd0VSMU5PZ0QySHdIMlpwMFpqSE45bnBFa2Q4VzVnYThYWWFlT3pTdlpUNkVFanZNUGctSGlOTXdleGJURUJ6NDBYSzJVZ2QwSzZmS2t3alJMcXAzVTF4ZGtWTVV2YjNoYkFMVG5RR3VfcWNOSm1HUGZQaVRLMFFzYUZDTGRtTUVtUEZHV1lfV3FjdWpodVpxSS1EeF81WEJqUjNNYkMxVVpR?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "De mercearia a gigante do varejo: conheça o Grupo Mateus, que fechou 28 lojas",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUnNjVTFGRmZVMEVvV2JVSXpfX0FtMVZIbDIxWjdvOF94U0hLeGZkR1g5aVgwOTZrT1hXYmFqWmF6cGdzLXZUanlrUml1RTc2QVVMYzNhUDM3eVVtTjZ2TmRha2diczh1aWdicG55a1dCMExRS0dsODhPMzFBOFVZYXFEMzlVLW1NcEVoTzF1Tnd5TFN0cmdIa2cta2tsbzZuS1NhaTFMUmtSMUd4TkE?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Grupo Mateus reduz quadro em 6,6 mil trabalhadores e fecha 28 lojas após faturamento bilionário",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkU3YVJ1dzRkQnBTRWlJNlpFX2FxWlVpLUk4cXc0bk1GOTlOVjJ2al9jRXNIUF82amx5dTNWZkVuYXlPVW1TRnEyQUxpM3VmMlVKeXJaR0FGX0V6RnJSNno0SEh1Smk2ZXkxX3FGRFU2Z1dVWmRFN1lGa0xGREVYYkNXQ2o3NDVJb3YyYVkzNkVJYXBkaTZJbldFblc4SjU1Nlc4b3dDUDZJS3VNYkJmeFFQaWxldEdYUTRXcFlvZlRXMlMtbzcyS3dCQTNZU1k?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Grupo Mateus fecha 28 lojas e reduz 6,6 mil postos de trabalho para priorizar setor de alimentos",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Dona do Assaí aprova pagar R$ 470 milhões em juros sobre capital próprio a acionistas",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbGI3Ulo4eWd4ZzAyTF9IMXJNQmI5UnRJZ2Y2em5NVk9POTJ6VUx6VnBxME8yem9zSS1PeFdiODBMWXZVRGNpNnVtNXhHODNtbTJzdXlJTHdiV2xGN3JYUGUxNmhYb29fZktBc1JvR05TQnBSbGdmbS12d0V4VFIzdXRGTC1EOTRYcWJvMWhpN3MzUC1EMGtBWV9vbmpnM3VfeVlUaWgwaGhQWVpIN3Z6WWhUMjN0WjV3c3VTeEMtQWpXQUQwMFJ5a0g4bWdFcjRGREc1NnJ3cExyS05uRmJLOXlNM1dvUQ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Assaí (ASAI3) anuncia JCP e aumento de capital de até R$ 470 milhões; quem não embarcar, pode ser diluído em até 4,4%",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1RuZkF6Q0N2RDVub1lGNEFpcDhaMEdFX0xrRWtkUzFicVNVUTMzYVNtSE51T294WGo5S3RwOGNHTmF6ZkZOejBkanJ6WVFlekNaY0ltSXNIUDB3dDBWWEY2SFVxXzZMVE1DVmpCc3MxU2dLU1AwUnhNZFVfUEhPYUdSWGtkNzlXTWFIcGk2Z2JoZE9TbXpWNmhocnY4SjZuVVA2ZElIRG5kdnBySFJQb1NMMTFaLVZHWHdLQ0dkUDQ3Nm9QQ0VkWlBrU2JaVHkxZGNvT04tSjA?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Assaí aprova pagamento de JCP no valor de R$470 mi",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lVmtpZVJqb3o2TUNuY0xDdXc2U0ZNcUdSa2FQcGJVMGllZGVCbHYxemxZSVRvVUctbFFYTkJ5NlZJV3dCbjF0dUFQanRSTjBDQWNFMTNlZlpKX2JhazduSXpxTHpaY1pKSEVkZDJWTHFEamlIRU9R?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Assaí (ASAI3) aprova JCP de R$ 0,3530 por ação e aumento de capital",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWUpLa0xWNzd0UHo3a01EZnY0cEtUei1MaFBFSWxORXZid29BZjdYQks5LUhVNWFJZEtCQU1MYjM5SFd4R2dLcHVadmhjM0kzY2VmSjAzaklOV25ZWmRCMWNnamxjd0hjWE9tY252WnpheDYwWjhxblA0T0x6bUlYRk15Y0tBSllEbWQ2TVgydUtKUkJvNUxoMFYxcnN3UDFkdXZv?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Assaí aprova R$ 470 milhões em JCP e estrutura aumento de capital",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Com o fim da escala 6×1, varejo revê equipes, custos e jornadas",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaEZGMG9yRTl0UkdFMGdid3hPMS1TSlFPa3drcUxUeE9UTWFjZHpDWmt6Z09uMkZWNmh3ZWhDRmx2NjVwQjNkdGQ4Skt5VkV0eXotaXltVVJ6NXFHV0FLVkx2VndQYVdUVXhzVDI0bkxEbFN6c24wLXJ1X3FMWWE0VHZYWW52QTZlMl90UzJJSFAxM2dnSGVCNDRpcWlPMGliSmVOWUlkRjhVT0RDNEpvMmN3eTd0Vi0ycFF3QtIBwgFBVV95cUxPb1FtYnVBd2hxTlVhb0M0bXdpeldhenRZLUIyWDVxU1Fwa2NJekxNelFjeGNYbTFLNnJlN0ExT0FFVVVPSzdqR0gweXhia1hpSXJuLXprZjRMWUxCY2pBdnF3ckEyaXZCZDJqZDd1alYxdHhNNEZJa0thRVZjUjNEN3dUdDIxZmNXR0hGX0l6T0RhY2FKWnFBVUtMNWhBbDI4S3NpaTVzVUU1eHQydVBaN0ZiOENhYnNGX193NzJnZ1VxQQ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Varejo tem pressão em custos e risco de ruptura com 5x2",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkQ3Z0M0S09TZXhhLUJfakoxSWI0ell6bmRFdXp5TE4xa0kza3oxVmk5S1hxeXJIM29na1N0OG8yR0lCSGIzazAybEowQWN3UFF0Unh2eUo4QVV5Q2lRX3hhdHdIZXJITzdtM1JBTDN1c3Zma2EtU1JEVGQxaFl4UHRKckVUOGg4MklCMlhxSDdMVm82eGUzeUhwMjExRV9rdjR4S05OSG1fTzR6QjJLMkE5TdIBwgFBVV95cUxPUFh4Y1VqUFppX2QtbFpiQTQ0WllkdHZPbTVVMDdrU1FvTFp1YkE0T3dyNW1HaVI0dWNwTGRPODU1VHVQZ3FVcDJNQXVVTzJ1WmFYTm5UV2dIWjk0SlpOQkROYTVlaGUwOExYX3c4cDRtQWNOYVBwblFUSXBERUdkYnN2Zl85UHY5cEdrSUlJNEhBNHVaR0M5UUlwbUJxMmZscUl0V3lwU1BjNWNGMFdXYmYtZUlTUkQxMjlZekcwdlQzQQ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Escala 5x2 no varejo: a nova jornada de trabalho das grandes empresas",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPREpSN2pKTU1rOGxScmxmMnFJVTFQZkVRQnB0RzVwV2FUbnlMNlZEalhCQ3NfdS05bzRUSUpNZ3llWnFxZU5nV0ppdVd2X2Vpa2E5c2VES1lQcjBjN2k1Q1p0cEk2S2lUelZZZ2tHV09wenEwdy1kc05oT2E1SjBtb0ZLcFR1UHpDY2c?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Duas folgas, novos horários e dificuldade para contratar: a estreia da escala 5x2 no varejo",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUHpzU3dZS0phQzVNcHJ0bXhJTWt5ejZiNWZIRVRyYjlLTVY0cW5UZUxqcll0NlJrenpPYXJ3Qk53OVpyZnJtcXFXeHR3TEpUdHZoaXo0aGp2X3VlZENkOEx5WlZNRHo0NlNjMkFacXNSOElNQ0tIdXNCM2Q5ZDjSAYQBQVVfeXFMUHRpZlNORnhEYzl6RFlNZE13dmFLaHhaN0lXY3pFdW1qYmt4MlRQY0hfZTkwTkdXbFU0WXlpeXl0akg0cUoweGs0MjY2VGpEWndqRHprNWs2bmZ2YXBMSGFxRHdIYXpXR1RuM0VkRWNNcWJPSy1LX2hyNDloZFppcko5T0xU?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Falta 1 dia para o fim da escala 6x1: Varejo usa IA para reorganizar jornadas com adoção da escala 5x2",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrSmg3UFh3OUhPa1ZCSjVtdWI0Si1iOEltMlNuODg1OVBSVHplQjhfaVhDejBtT2Y4d0NNTzZTQU1YT0p0RUtJSWdkdGJuc2FuUkJScXZEZmhGMWJ5djYzVjlwME1fcDh4TUwyRzJoOTFtTmstZjBiS0N1TTRpTjQ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Varejo recorre à inteligência artificial e revê custos diante da implantação da escala 5x2",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Alta do feijão reduz pedidos do varejo e aperta margem de empacotadores",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFgxVWhWZDlIUC1kTVJaODB1Tmt1SU5VeFlRR05rVnJTVEdjdjQ4cko5eVhiNFI5X2dsMGxHSjczbV9RbHBEOG9ndzRnbFd1bnVtQ1JDamRvNlBwWk1odHpzZFdhZEQxSFQ4a2h3bUx5V1ZHUE9CVEZGY3h2eFVsaFhpVnFEbkFaTDRmM1RMcnJDUWlzQ3JKVzFPVDh0OVV0cTVQOTNYOHM1cldYNEE?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Alta nas cotações do feijão contrai pedidos do varejo e aperta margens da indústria",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Natal deve girar R$ 6,2 bilhões em MG, mas só 9,9% das lojas contratam mais",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkNmY3dRcmd3OWt4M1dJOGF1OV9aaEx5V3BMTlNOV25tVUtSaWdBdlQ3cGpWQ0RhbWVwcmRjZy1nLWpaSU1oYkFKYy1KY0pIdndWQjI5YnNNazV4QldzQWV6aTgzZmUtN0EzbVdsd0VxNjFuZE9sMlcwZ09ZcldmSmY4OFIxWVRMZk1kclJlNUxSbzZYLVM1aEZINGE5S3dNRlEtMVpyenQ3NUZoQkFJ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Natal deve movimentar R$ 6,2 bilhões em MG, mas só 9,9% das lojas ampliam equipes",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2l6TUd5T2RJYUJ5dHppaVhMRFV5eWtTT21xSEZ1MWtSdU1fZ3B2cFQ5S3h5eFFjNG5OMlA0RFFHbHBoOHJETzZwU21uX1JfYWFJN29OUEVETEZyQW02cVZRajc1Ny1kOGU1NVBsMTNwUkhKSmlfT0drNXlJbmtFZjllN2tSaFFFRTRQclZGQVlUTDBSczZZMmZzWVhFTl85a3JnTQ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Varejo de Minas Gerais projeta movimentar R$ 6,2 bilhões no Natal com contratações contidas",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "O Novo Atacarejo, pertencente ao Grupo Mateus, inaugurou na última quinta-feira (10) loja em Surubim, interior do Pernambuco, a cerca de 120km da capital Recife. 📍 Confira a matéria completa no link nos stories. #GrupoMateus #NovoAtacarejo #Inaugura",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xUHFXcFk5anhmMmlyWEJJdkJfUGpiZ1Q5UzhhWUNVaUJrc3VvS1QwZVhQdmgtOU1ZN0I3akZITDFqbW44R2gwbkJZdGVUSlVoRFE?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Novo Atacarejo, do Grupo Mateus, inaugura supermercado em Surubim (PE)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczZJQndsV1hwMmxFN1ZORUdZZ2lzeDMtbGpHRVBFQUszenNCc21yNmxJaE1JRzBqYk10eG9ybWhIOS1BZ0pNZkx4UG10LWtkN3VleE9ORGNWTGZtMVR4TEFhWTUyd2c3aC16bGVfWjQ5LUxGV2Y5TGI5MXBfdVRmSzktT0JZaDFCdWViYw?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Grupo Mateus inaugura quarta loja de atacarejo em Fortaleza (CE)",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLThYdGpPOVk2UFBVMzQ4UmlzaHBnVmxoQk85NzF1Q0l5Y3pJUVhvQUJHVF83RWRUZ0k4TW1BUXFWTDhSRnFyT25HTUVhSnpDZXlYYVlVTXBHWTItVHhnbkdCVlhPSkZ1QjlJbWFtU25WZDhob0ZLTWpzVGhyZ2NlcFhVZ2ZPX2NKQXRPUE9QdDg4QmVHOTlYY3ZfSklZUmJjUDVZVUlR?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Grupo Mateus expande formato de atacarejo com novas lojas em Pernambuco e Ceará",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Inflação dos alimentos é a maior em quatro anos e leva IPCA a 4,82%",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGl0cHdvZ3l6TjhMS2x5Vk1yemtFaWdkNldUcy1hWk11U0hJQ1VvZ1lsczhpaTNWUE9lNHNEcVhlMVlZVGFhbU1NQU4zSHRvOTAzNlE4bURYZTR2MjNVYl9nMnh0XzBDSFBlTHJVYWhDS2lTc2hTU3FJSHdhTE1GTWpkYnoydTd0dWFmSnZTckIyYTYxUHJIdHNvb0ZFZ3dQM0ZVUjVB?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "IPCA sobe 0,36% em novembro com pressão dos alimentos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVEoza05TNDdMYUJxNjBTNzc4MzNUOExqSVFwQXk5RDdCRnVsSjdDV0JhTkthMzdqXzBabFlKVVZGdkdRRDdFWVY3a3l3X1ZrMS1jeENndkVybjY2WnVFa3BwWjZ2ZFl4OGNORlo5V3FiVGJTR1NyTGw4ZjJVYTlsQzZhNGNLOE51X0dEbDRQa3RfZlNRU0oyQTBBT0lHdw?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Inflação sobe 0,36% em novembro com a maior alta dos alimentos em 4 anos",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOU0tNnE2ejE3N2hSZF9qMWhJSVd2ZFo3V0RLbEtkTzhUckJjaGQyeHVJQ0RBamlfM0NWWDdtQkM2OHFBOHZNR0IyQ3RJU082X3I3R2liR25CRk1NanBRQmkzNGxwTnFzVUJyRVltdzUzZzJrTlJSQmNqVnJkODR2cjBSMA?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Inflação chega a 0,36% em novembro, e alimentos têm a maior alta em quatro anos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1FxQjdkbGxreUFMWGQ2NGNkcjdsNlYtdkxyQmRPNjdFSkEzS0h0d2psNV9xSURWYXR0NzBvY0dvdEQ3X1FIVmhmYUdSbXBZNi1QS0p1ZkNXRlVjejVib2dyQUl4bXFTckx3VVFRM2pkcUFMVWlocFpYRHEzRUVpLUxSWXpKaFVYUWY0VGw1WU9mcTliWFYtdGVwMzUwWEVqclVnay00SnVvSklpR0E?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Tomate, carnes e cebola puxam inflação em novembro; IPCA sobe 0,36%",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTR4dU5BakllV0lhSjhKQVBlMDBCcVAtTDI1WVdqbF8zUTlNUXpVcXlMd05Ta0VoeHh0TE5XbW5RVEZGTzdRMHYzZ21zcUNRc3NjWEtjd1FMc29TRDlCdnFBMXlGRzJmMklybllRbTBtM0VuLVppd0VSaGp0ZTVCWVBCOE9ZNjhXVFh2bWhJdjhPb1FNMGk4Vmp3UUpmWDIzaGln?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "IPCA acelera para 0,36% em novembro com alta de 43,36% no tomate e de 3,54% nas carnes",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY2QzUE1OcUs2VkVReE4yRks2elFmdjFOOWIyUHRhSEhvbnFXM1Y1V3RIakM1WC1zelhJYThjaFJfaFM5TFFfdXlkV1lMdVBIY3kwSUtpTEVjUE1yTUw3dFc3R3M0YkFwOVBNZDhSSTR5UldyQWI3TTNESXQ2Wi1qdFYxU0tTb1lodmNSV0c0Q2pwZFlDTDhVZEo3eVZmT0htVndud2JfNk9jM2t6dDB2azliTkhUVjA2cER1ckpMM0VLZ09qX2thLTh0V0YxZTZ4S2xPbENlT3M4MHdTSjdsMzFTOFVVaXJiZDhpLUpORnM?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "IPCA sobe 0,36% em novembro impulsionado pela maior alta dos alimentos em quatro anos",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Mercado eleva previsão da inflação para 5,2% e projeta alta ainda maior em 2027",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPalNJY2tmcW5Bd3oza0kzNGc5dlV2WWh6NlE2amdLNm40MWlmN2U0Z3BDZmVqbzZGaExWcURsRGR2M25hVVFuOVh5eVFIWjYzOFdScEdRMWxOclBzQUtWemw4bWNFRUsyYU1PenhWQ05kOGw2cHQtVDNlakpaRE9rNVlmbnlBNWRlcFBGSzQ1Z1JnVElSWFNKVW9WNzAwUDZPM2tZQnRtcm1yb3otYU4zcWdqVURpdw?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026 e mantém projeção acima da meta",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVS1zcVRVNXVINXNXb01iVnNiVFN2N1NkWGxfQi0yck5hVGFFck1QQXVSa3B1ZUFNLWRGRDQwNE9xZlQ0X0Z4c3d0aFRnLU1FcnpjRXN3eDJ5R0piUFBtSl9MaUhNdV9hcWlBS3ZyR1VNTWQ5THhOMnVraFVqX2I3RFNtUVFfS2FtX1JEUVJMY3Fma19IdUE2Q2dDTzVyTk5CQTlwQjNHcGJMVGwzTWdXTURaUG1jLXRJU0xGTkhIQUk?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Focus: mercado eleva previsão da inflação para 5,2% em 2026, quarta alta seguida",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUVoZTZ6Mk0wd0FBN1d3ZF9WeDdHZ05lV3drY3NDYk8tcjJPMUpfYWdleGtLeWZhMDBSY0tWTXZhQkpEaE5VWGJPSDlRTjE1X1hhV3ppR2VPb0ZZWVpMRHlLSXRmcUdqTm9jaVhrWXRMRlEycjF1dzhUS3Z6VW8wRHJwS19faEx0eDFTVFlVNmVjYVpSQ3V3bzh2X2s1dk1Fdmw3U245VEhER3B1T0ZrNXFMS09JenlHRVhsMHdIeTZxMjBmNnJhX1gybjM5d2VQSEw3NE1MWXktZkxI?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Mercado financeiro eleva projeção da inflação para 5,20% em 2026 no Boletim Focus",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "INPC acumula 4,89% em 12 meses e influencia reajustes salariais",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2E5T00wUy03OFdRQzd0czFHWmRZZFJOVzI5akFwMVh0QzJnQ3NLQ3hUVTJUSjZCNm1wdDBseXF4NloxVW5qazdvZVlkZWU2MFJCc1ZxQnllcGZlU0M5dWFyUVhzRTVzMHZ6QWE3M3ZRSUV3Slc2MElmaGZ2ZkRpTzFMWldDV1pnMnNHV3VEellUbjRERUVCb0Z4dUZiS3hYSDNoVXJDcWU5cTA?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZHU5dG1pTFNSSlhrdmpwRGVrckVfXy1aVEZQeFcycWU2amFrcWtIa0VuUlJEb0pWd0JXOWNBckhXSUVHRkZZNjR2TWMzMklQQlBLVjFhSUc0THFDMy1ESjFTc1ZfaTQwQmQ4bVgxVVYzNkgtNTl6Q2ZCbkpfT2V6TTJBb2VBVDBtN1g2Z3ZOUHpKeC1kNWlPUHg2UGNGWnE1dFVXWTJPcEV0UjVMV0U0TU1ZUkUwX2RVVDYxTEtnNGdNVTRUOXc?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "INPC acumula alta de 4,89% em doze meses e baliza reajustes salariais",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcTBHUHN5cUVXS3hLdmxRbWRWOGlLX0RrZG1LeEdsblNBMEN2NDRrcG15eWFDUGxXVEtjM1I3bkhkYnluZ0s4WUVqSlcxNUU5MkxvWXNvd01nVVhDNDV0bjZCZjRiNGxfNEtYaTFwRGZicnFzd1d3d0ZTelNOSzJoVUtJTXpVbXZmVGpOS0lWSURVdDdWZ2VnQTkxYkFLN0tHR0tWUnhiaThGZlhFWlRaWmZUR01IcXh3cm1KQUlaUFU4blpEcTRfWXRwOGNtQmFXaHpuUmVROGdEQWl4Q21LTlR30gHwAUFVX3lxTE9FQUNqdTVvMEc0NlRRaDlPaTAzUnZRdkhZaE5wY0dfUkpTWW9oU2Vxd0c3emJZY240aC1ibWM3RGtZc00zdUlJd1pwVlpmRnBETkU2ZkQzbGxrblRmbEdDX0pyOGp3SEZjSXJjeXczTXQwNlRpMTlKdk5XX2poR0dnRmxOTTh2WDRyci00OEhBTm5aWjFWaHRjSGQweWFDR0RyRDliZ2tobS03NnlqQmYyaUdIWktfQklNOGhHbXo2UVY4bjhVWnAxNDZBY2JZdXhkX0dVX1ZpeVpoejZDdGs1VFhOamlHQmtsVzI4Ny13OQ?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN2hpdWdsdEZKUl9LcVQ4cG9KRi1PWWlPelVaLW5GU3pCb1NtV3NDdHA2bUhyMXpEOXRfbjItNlFES2w0aXRTakxnWHhZeXM3RnUtM09oTklrYkR6M0k1WWI2c0pfT1Bob1dNaVdFOXBaQ1pINUVtQUxsdjdvQTN2YmVURV9zakxYd3ZnbFl5aEh5WGU1RmZTems5c01xSjZrcVUyOW9HN04?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Líderes europeus e diplomacia brasileira confrontam posições de Putin e Trump na cúpula do G20",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Colômbia rompe relações com Cuba e Nicarágua e anuncia novos cortes",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFpOc253UThtZ1JnOUk1LW9ZN1ZCQnhoNjFzMjMzb1l3OGN4RGhjZGxsT0pldE1OVVE5VEF4Y3gyeV9MNVVjTW93YTAxekU4QkFMcDZqeTUxeVczcVZSaXJTYzRSOEJRTDIwUVljeTFVV25RVUNRNDAwNU5Vbk5ud3dPdUlubGR3Q2k0SHhuRWRZYzZKOU1EaURTWVZVdXdnQ3BReENjLTMteWlOUVV1Qw?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Colômbia rompe relações diplomáticas com governos de Cuba e Nicarágua",
+      "link": "",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaE83RG1TLVNrX0hFZDFpWFZ0ZmV4eHlGYkhWQUFLN1d1U0hDQkc5YmpPUFRUM1lNUmFOQ0JEWU9MeWJGVXZzVk02VnhtTzhpRXhwdWpidkdKY0pMUnc3eG9fbE8tdnJ2N1IxUU5PZWNCT3NXTGh5ZGRJLWR0SXRjdkJDWXE4N2dnZFdBYnFPTy1HVFJIdXBqc2Z0NGdkY0syOUtB0gGyAUFVX3lxTE9xVmpSTWtGTmlGUl9CN0xHeUtTck5ONHlYZnpJY2xPX3lRVlVzcUcxeUdWR0h0ZzZ2R0ExRnZ2d2VKVVNJMlV3VHBzOGFLOTY3MjU4akpfZUZBekgzQWRHVTZqbGN5Mkw1cE9KMEt3aVItM0ZDdU52TVRQc2ZhNnZsVWVEWm04SHJNUG1TN0Z1bWhfOUhtTVB4NmdrZTdVWnVsWTNFOEwwckd2THZ4WXdpdEE?oc=5",
+      "data": "2026-12-15"
+    },
+    {
+      "titulo": "Venezuela concede anistia a 1.200 pessoas, incluindo 300 presos políticos",
+      "link": "",
+      "data": "2026-12-15"
     }
   ],
   "curiosidades": [
@@ -4042,6 +4042,7 @@
     "O código de cores nas presilhas do pão de forma",
     "A invenção do pacote 'six-pack' de bebidas",
     "A padronização do Palete PBR na cadeia do varejo",
-    "A invenção da porta automática em supermercados"
+    "A invenção da porta automática em supermercados",
+    "A origem da palavra supermercado"
   ]
 }
