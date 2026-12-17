@@ -1,166 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Rússia está se preparando para lançar satélite com ogiva nuclear",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGdxQVJLRjg4RGt5cGZkWUZGTHl0US14NHZwOVNrM2FBOElRbjJMQXItT0tjcndKZXE1ZTlPdldNUUdhaHpJaWZNMHlwNzBUYTRIOHpqX2pxYUJkUy1aUHJCUng2cm9Bajh5ODM1aTdTd05oMGV6MmZ6NjQzVTR4ZWc0OHBJMnhHOFh1ck9hdkZfVnBjcE1tN094SmhtOWFNcjNzYmpFZHhtOVZTLXV6NzQxNzBMTUhzRE1VXzZHVHhsWUhMcEFWUXFKbWlPNlJkV1E?oc=5",
-      "data": "2026-11-25"
-    },
-    {
-      "titulo": "Rússia planeja lançamento de satélite com capacidade nuclear",
-      "link": "",
-      "data": "2026-11-25"
-    },
-    {
-      "titulo": "Falha em radar afeta mais de 300 voos nos Estados Unidos",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUhuRS1nejlySXFpcW9JZ2tXTDNkak03RHQ4amRpTTRDR2VDV3dOZElnTDJXYVlNU0h4ZmtId3JnVlhOLW84Q0tSZ2pjaENwd1ZrdFFlTzRiaWwwRHNzM2tCZXJ5UUVodGtHOUdYMEpaXzExY2xNZHRzX1BuTVJVLWFCZ0lQX3lhdG1sTkFpLXA4eEJUVUNtZzc4N1VrYVluMWFNSWV3U2FvRmvSAboBQVVfeXFMTW5qX1BEekpzdWZNSzA3eEFoTTdhci14N3hMMFY2UThCaE9PWkFHRjZFRXU5UHdTcEFCOGhZeEVaTWRSTXNmeGV5d1J6bGRBNkR6TEpYYWVQMU9EOXdjUm1rMW1LdmJ6Vko5dl9VaG1vQjVoMWpEWERaMi1MeTdCby11SHZfSzlWNUlxcDhaQVVYbmJ2c0JFdGloeEV0b1ROb2hNMm5idE1ybU53WWhnVVFzLWhaWXVseXBB?oc=5",
-      "data": "2026-11-25"
-    },
-    {
-      "titulo": "Falha em sistema de radar provoca atraso em centenas de voos nos EUA",
-      "link": "",
-      "data": "2026-11-25"
-    },
-    {
-      "titulo": "Dados da Nielsen trazem boas notícias para ações de Assaí, Grupo Mateus e GPA",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmthNjZxbEJsczc0U0Q2UVlDaTd0OFFtOU5iRnRaeDNjNTlucTQ2WkVIb1lTLUF2VDdXdWhfRlo5dWo4Q1FQXzF2UlBmZ2IycGpYajlRcE5pUFhlZ1dDOEM0T3hOWmw3VV9JTnNQN24wMk5NWW0zeUZxWEMyaE9YS3prazRzZXNIOWRXTjY0djNHaldBZVIxS21HWm1IOHlsdW1ha0FuZV8tNTNMMzRUb19JNWhiQdIBuwFBVV95cUxQbjRBR3UwTFpmRk1HUjFNVkhFNDVwamJkOURUUkNrcUlLSXA0MWNSZDFGSTF3eEJaSk1XZmRRZS14UDVYWG42RlByUU5vcE82dDA4dHNpTWFEa1pBOEExRlNJRzBNdzc4dVR1clpTSnJHWERQR2hvZzdJR2hMbWFySDJaT1VNN3VFUFZSemhMVE5xTGtJSzJadVJLT2xNcktiZUw5bXdldzJjMTgzMHhtczdMY0NROVJKd28w?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Grupo Mateus tem 3º tri estável, com controle de custos e redução de investimentos, avalia XP",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMGh3Zkl2YkRLalBXdEpfZ3BadHpubEhSUHl3WXJ2VWpfVjdPdElZWWs5UndyTHEyU2NGeG5rQ0xzdVpLVktwSGdvU2xvaHQtZl9ZdEY3Q1V6dGRzTUUycElsaWJKaTBEV1E4WExEYnBmTnM4OUZrbEM3cTBjLXRIenN5cDlYbmtkYWV6cjBNOHN0RUc3YVE5NTFOZ2NGbHphanhNSUp5M0gyNktURXE5bkFDWkM5V05iWnUwV0hkSURzV1BPaE03MW1Va2wtVFNnQ1NzM0lJVXJBYV9SNWfSAewBQVVfeXFMT05sOElvQzRHRUpvaVUzemJpVV9SZ3pMNWIwR1UyTDU0Skl4ZzVvdFZ4dlpHNklBdzJNYW1yRFBtLUo1MmdFQ0NWdVFpeDM5X1VoU0phaFNFUi00X0lFSWJKUlFVRm16SGcxeG1WSXJoeE9zOXdxUjN0Y3JsY2NFNUFPNlVGZXB5d3diYWdua20tVVRaTUJpaW5PQmdVR0tlQS1UZ0tEUkdwNm43Z3VkWkw2VmFwY2REcTUwbjh0c0ZuX2lWdEF4Mms0LXZ2TndvT3g2VXVsTEp3V3RGRHg1MUphekVxMDNyT3hDMk8?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Grupo Mateus mantém estabilidade no terceiro trimestre com foco em eficiência",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Carrefour terá 100 hipermercados abertos por 90 horas ininterruptas durante a Black Friday",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTVsbk1PU3ZHSVBfekJ1aGJVMEpxZVoyLUpDVGRSNGVkRkxSRjNTUmdidzJ1bU9kV0xyN0VraldFWXRhcDhsdTRIbU9EY0FvVzl6Y0NoMWkyUHhIT1BUaWJpeFNzZ2dpOTRaekdvVWtoelI5QnRtZjQ0dGZuOGVQUjhJTmR4clRialBpU2lHb19CZUx5MDBBV0FTMXRXN0lra2dyRVdZR1MyVUZTNHI5ZUY5MU9UUzBOOFZZRktTRU1xVkMyWlE?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Black Friday: Grupo Carrefour Brasil usa inteligência artificial para evitar falta de produtos e ajustar preços em tempo real",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTDJlOW1ZLWItQXMxZldsb2hJZFpIdzZsR21taDNNU29OcloxYVhiRTgxQkFadjBBNXRqWFc4bE5HLWtJb1lXLVhVSVVSdXR0RWpleG90elF3WW9kbnFWOHlVVjREYmkzMjF1WnZLbDlKVUI2cVpsZzY2SnVwY0t3cS03OE9HSWdOYWJKb1hhMDlCdDkwSFJleFRXaWFWU1BwRjlvcnkza0Nmb2ZydkJpWVJTZUM2UGJ1Mld1djhpRXFXckdQRjJRbjk1MlVZdEdTek8xQTBqdFQ3d2hsak9QclV1NWlwVG52R09tdUZQN1NXSmM?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Black Friday se consolida como antecipação do Natal, e salmão supera vendas do Réveillon no Carrefour",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbWJFWE9VUUZjMFlwTmpESnc0SXp4NjRDV3FlemZMeEx3V1BlTzd5RTVweGFBdmxTWElfUXZYUThjVHpZMzNHN25wOThvNHB3cFFPRTA1bWE0N0lvZkdyVVI2dENfWW1aNVNBYm1oeTBlaFJvQl9ZUWMwcjFNMGl4UVBGLW1oNDZtakMtQkRQQXQ4LS1veVR1Z3owT1d1N0FSTUlVYzFyMjdTZ2FsYzl5OVc2RFp3Rm9oRUNQWXJON2NWaGtxRkg0RE1NZTh2ZjRHV2NN?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Carrefour intensifica operações para a Black Friday com foco em tecnologia e antecipação",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "O Assaí fecha novembro com dois anúncios que reforçam sua presença no estado de São Paulo. A empresa estreou na categoria de cafés com produtos de marca própria e confirmou que inaugura em dezembro, sua terceira loja em Osasco, na Grande São",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jeGJ2NlV4UVRUTFJlekpibjFqcFpyUVJORTY5X0dXdHJQNThHMTNWQ3ctZGJJSmxFek5EMVVUZWFXQUd0N2Ewb3hYZGtDMW1tQkE?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Assaí instala baterias para otimizar consumo de energia em cinco lojas",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3VnZkFaODl1T0YxT2NnRjV6X0dYTGJUV0JLaUtJT1dTNENhX1FyVGdWN0QzYjVVX0xDWnVCUjdJQS1Jd3R1QkZ1OC1fVE05VWIwNUg5YTBZQkxvRElvVmx3ZlVNLWwwM1l2ZXNjV0dyMkhiNzZYT2c2aHgtTVl4Q2NKYnYzUmtMOTM3a2RObXU3V1Y2alc2U1VpWjhYOThyQnBR?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Esquenta Black do Assaí antecipa economia para clientes da Paraíba com pneus a partir de R$ 239,90 e ofertas em alimentos",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMUFYampTMG5QMVR2d2tFdUxQZUZudHU1Yjl3Z2pQRDZqd1NkQ0lkYTdLaDMzR3AycVNOUXFMUUtLc2Z3VFRkZ05FR3VNNFNUeUxmQmw1Nld4TXpfN3VMemNwVzhvRm4yWVdZUjdIenJKZ1JPTmc4bkN1U3ZIWlI5NHpLYkp3MHZLRmFpNzRES1FOYXVRR0ZxZmhGbGh2TDh6bGZDM0ctSXdQR3NGQ2pIcWFudDFDV0Z1Q2V1bDJmelItcTBmekxiVTE1TUhmVmF2b1NNSlpITjhxZGpmU21RUUxGMUliY3FzYVV4TjV3?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Assaí expande presença em São Paulo e investe em eficiência energética",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Varejo aposta em atendimento e promoções para o Natal 2026 com expectativa mais moderada, aponta Fecomércio MG",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFgwQ2wydERUelEzYkRCOXVneUxmWGVTelJrX0V2dGJvOGlHeDhwRU9qVi1WVjBOd0xua1ZEOUZaVC1LenA3Y25GYllvUmhuNGNWS3ozRU80STRWd2ZpVGpaMnhDQjhWY0dHUWlwVWkyUUlxekhSQ25aTVhueU00STcxMDl2QlhERUpRcUxhNktMbEw1c09sOG0tampiQmJNZ01jSDFmRVkyT1BmNWljbk01bUdUMTd6bjlIWnl4M2dlVDdZZDJScEhDVmNGS3VxNi1mSjJVZ3gtckRrNTFXdnBMQQ?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Comércio mineiro aposta em atendimento e promoções para impulsionar vendas no Natal",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzRKTkpQMmdVWFFROTRiRy1hdUppMWliS25RcDRYLS1CSTlPemg2RUFHLTJha1VkT0w4NVRyODJuZ0lLOTNGQnNMNkFmWmJKNXMxeDladHpkcFRma3ZRWW12cS1JWkxuU25HSGp2ZWp6NDJhemNraHlTMFdaUGlfZTdlMzUxUWxoRDlCZWt6cDBydWxncE14SFh0RVhCRm9nZkprdU9UYnJYOWpTSVhSSms5VUI2YjJP?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Comércio mineiro adota postura cautelosa para as vendas de Natal",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "JPMorgan diz que risco de uma recessão no Brasil no próximo ano é real",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWtNcm1taVpQMVdBR0p3ZnZhTThFX2xaY1Q5cHQyMzZmUzBuejJESENpUzVZOFJQUlZ0WHFiWWFhd3VXdDJtdVpST2d0RGVQaDVrcTBNYTMwVlhSTW5FQTMyd2xEVG9yZWp0N3hTeWVIaTZHdkVrc21lOHh1ZDFiWERWdnpNUzBpRjlWWHdZVGp4RTVCVThKUW1yU2Y4cl9TZkVkRW1kQXVUaC1DcDlB0gG0AUFVX3lxTFA2WWF1aV94ejhHZmhrSUtLSEEtcEFtT2xWR2ZiY0xWb1hjNEZKeVhQTHJsT3NGZm5FdzdCaGhXcHVEMmZHX0hDNmVONFYyYnU3QVFSRURqLXZEd3E2eFdQUjBRRTJxUVpMR2JMWnBnSUFRdHBpNVFuUFdFb2Z6WEE5cTNkQW5tQ0dmRk83NUxkQTk2dC1VSWtmVWItZmJvbjEybjk4NWdQdm1lZzB0UmtvNFhobw?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "JP Morgan alerta que risco de recessão no Brasil em 2027 é real e aponta crédito como ponto crítico",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lOVk4WlYteDBmOXNTbjNwa0dDd2ZPTlVlTG9pZUxMOGlnbWFwNTUySG81WDRXX3BCS1hkamlHTHVmY3VNUlNYSi1VOTIwZGR6TkkxOEVGMHVsM0FQZkp5NjB4Q1ZRZkN6U2JJOS00SG5NaVl5MzNJRXdlSHQ1NXM?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "JP Morgan vê risco real de recessão e PIB de 0,6%",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWh4S3VNQUJSOEpJVUxDbDAzWUk5cERreVhPREh4MEtFbE1TYllldTQyZ0plOTFCZ0tJUlYtMURtNmZiOGRCSEF2RkhNdEJqRWJvMFJTb193VTgyYUYta1B2a2lZSndfazMwT3hRMzZvQm9WWnR3Q3l1b2tyNXM2Q1BNdWhzUTFCbkZfY015ZlBHaDV4X1FsNkNB?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "JP Morgan alerta para risco real de recessão no Brasil em 2027",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Por que a inflação de alimentos não dá trégua e o que virá",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BMHVzdlFkZkR1QktVWTFRcWNCRlB6YWtpU2ZGcEdNR3gxUEZFWmtwYTFPM3hJSE53bXF3eFhOWGdpN0dWOUNaYnVrV1BLNl90MXUxYVlfbzlydFkweTJETEZULTVJdkJfNzhsbFJ4VjdWQdIBd0FVX3lxTFBQWVBmVmlYdHlaMzFNVnEyZTJtTnV3VUVhOXZoUVVRZ014QWd5S1J4R1NybEpVN2VwOS1OXzJzbm9LdVJhdVVtenAxbnFIcUZyOU5ZTmw2bzJFcl9vbVE4LTlVNmxwbnk1a3hCNzZ6TDYzSFlicUV3?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Alimentos pressionam IPCA e seguem no radar para 2027",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaDNvMTNPNFh2QWY3Mnh2VHJINFFZbmZrQU14Wkt0Ty1mcVFRVURTRDF1cm9yd3NYV2tISnRRd2QxOXExb2FHaHFhQko4WHdoTWVMQzRDZnlFUHpUdEJwNlUzUGJOSVJXV3YyODZmTTRXZzN2T0E?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Alerta da NOAA aponta El Niño e risco para alimentos em 2027",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmdETlVPMkJkTFBuVGNYZjFvT3BaYi1PLU80dWRiU3J4bnVPMlJELVV4TVF5Ml9POTNVcHpiQWE4c293WkE0NUt3NUtISkJvWmc2MG1ETDU0LWg3TXJDS2FrTnd4Yzg1bFBHY0VlMVVGdjMwa0FCRGNfYnJIOEZUOVRCektqMWVDLVppYjVR?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Inflação de alimentos permanece como principal preocupação para 2027",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Caminhão-tanque pega fogo e deixa ao menos 30 mortos no Egito; veja VÍDEO",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUk80djlMU2Fta1NRQS04OFhsX3hZUlJsSUJkRGtDOXlaQnU3a2tiN0pHWHJHVV9oR3VKdUI1bWtYekdWYnVTTTItdHBLZlFFdkw4ejJEeWliQ0JCM295bFBJZkYyUWlQcUp2SkM1SHhmTG1HV18wN2g2MXlHYnp2ZEZaUkhXaFZHUW55eWJheVNRZzdGM1VFdVJrdUxGc3hqUUstalBtQzJzcTdXczJVckhXVdIBwgFBVV95cUxOSlg3U0NWc1NBWWljVDJEYTBDYS1hNnVDRENmLU5jWWV4X3YtZUJhcUt0cXJZeklpWjJTV0QtdUNPNWljbGpNN013M1duNTlnN29Hd21vRFZhV3dwMkh6RUtTMFd6cDdFbm10UUZ1am1OWXMzQjFTYlhycXBHRm5xaWN0MG5ZQWR3dUV3TXg4aEhZVnFPYmxVdG5qdFE3YmJqT21fU1hGQVhFRFgwN2tlRnU4ek04WURSYUJKSGp3cXNDQQ?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Acidente com caminhão-tanque deixa ao menos 30 mortos no Egito",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Polônia pede reforço militar dos EUA após incursões russas em quatro dias",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbjZqSjZ1eUJpSzFIVVJkMFBYTWx1MDJQWHplYkpGWWx2VHR0MkQxSjdrRlZBTkNvV3VxUkhQRmZzWVQteXVBWnJIckFKSWRZNTA3SDAtYlkxdHBaR21zZnV2YklReUlGcGM5bmtJN25FRGUtbEw2WFAxS1JxOWhZN2hRdGhrNkdaRjgtNlJZUGszOV9FQkwyQUItUUhaYmtvNkhUZGxSZklYNWNIekxHT0k0dnUxU21VRkxCUkJ5clJwakJrTDQ5Q0RVTkpCQlpnemlKNXU1VTJEUDlz?oc=5",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Polônia solicita reforço militar dos EUA após incursões russas",
-      "link": "",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Varejo alimentar tem semanas de alta após restrição às bets, aponta Nielsen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0JtUDBBMExLRExhck1ncy1vMUZocnhtVlRlRHBIaWxDUllHMDRDcW9rVmFOc2MtczRlRFg5OElBTlZ3TDRldEtVU3lmdU45WVRtYTlGODh6UmhaaXZRYkFhUDRqTy1aNHU5YjREUEtsbjFHYU5RN1NnMERrUVpTU2NtbGFuODI4RlJKV05LUmRjdGlUUTlQeU1mN0x0cTltVEptWVFkNDdhSUg2akVN?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Consumo nos supermercados cresce 5,75% após restrição às bets",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pVTBTTlR2aFV6QTV4a3hRN2RyLXlBNTRUUXRvMkxZSUlPUGVQZjRrUlg5dWNmLWM1Nm1BZzMwVERnRE1Ec0RkSU5HSldDOS1uaEIxTzR1VUVjSEJ1V0lWaE5hNTFXZkNmbzJDOHdnR0dZRjhwb2RuallFZDd1UQ?oc=5",
-      "data": "2026-11-27"
-    },
-    {
       "titulo": "Restrição às apostas online impulsiona consumo em supermercados",
       "link": "",
       "data": "2026-11-27"
@@ -3999,6 +3839,166 @@
       "titulo": "Explosão em mina de carvão na Índia deixa 18 mortos e dezenas de trabalhadores presos",
       "link": "",
       "data": "2026-12-16"
+    },
+    {
+      "titulo": "Supermercados BH acelera expansão nacional e registra crescimento de 83,6% no faturamento",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTNTaWxxMmszdVFMalktZURUa0VKWkZfdHNYOWF1SUFEb2p0cXFSdm0yUVRjRlhUTklxcTVHa09McHBxUXV5cUUteVh6MUVoNjgyQUN6aHZubGpjV1dqZkt1Sm5NRG5MWnNsUGtzcXZyUVltVmprc3hTWlh3dlBYY2REeC1KalBUSVlZdERLbGoxVHl0STBBNnlweUZJMng4V2pHUWlIQ2VIVUxsZ25qamhxaw?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Supermercados BH avança na expansão nacional e já tem mais de 11% das lojas fora de Minas",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEt0N2VVMDBEazd3dFBwOXM2c1lndnlrbjNSWjhQQksyNGM2aUFCMEpWQTQ2ZGNqSGhnU0lTWFIyYTR4OHdLUWs5dm9xZUItZXkzbTNHQXplRHhYMFFUSHJRLTJGTHpTSGtCZTZoVjNhWW9obVBPWWZpOV9NaHM3bXRnOTM?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Supermercados BH amplia rede em Minas Gerais e gera mais de 200 empregos",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1dIZXF3TXI3c19yMnhNV00yYWlfaUg0S1NKWEZkMEZsZWxyUmVFazk3N0NudkRtU1A3M0dpSUlZT3pNNkNORi1fNi11SFBGUFhfcDd0VUJDVHotREp0MFhhTXVkaXJaTTQ1Mmo5R1lSbDVUb25iQXlJbVhIN3FlalZNeFNBNDd4N2RGa1I0TUk4VS1BdVBYVHFUWV80QkdEa3NCeFMzWmZUTFJkdUd1azFJTjJabVVJdk9MY1dDWEtyY1VHZHc0RQ?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Supermercados BH acelera expansão fora de Minas e eleva faturamento",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "GPA (PCAR3) entra com pedido de recuperação extrajudicial para renegociar R$ 4,5 bilhões",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkhadnBjNnZ4VXlKQVRaeHBBZHFFbHlRNnU1YWphYkxfNHVjeEtwME1nX3cxWURYZGt5RXZ5Ynk4dEN4SGNjVzZucDlLU3FUNHktaExkanlTS2wxS2hqc2lNSnFPQmd4VEFoTHpXU2hqRGRuUVhKc0dpNmtWTmxZd0FnN3pqVlpKVi1ueWQ3ZG1CUdIBlwFBVV95cUxQb0UwNU42VG5MMlNtbDF5d0V2X19nYkpJTGlUNzRzV01ORzFwLUw3a0t5WEVUeDl3Y010LS11c1lZeUgxQ2hwS1N1aTRfOTZfei1ZbzFweUpZTGhpTUw2aE5DckRIMkRLSndydlJRMFJQSGFhNXl4RVpiaFU4X2w1RGRIOTZvQmY4SWZyM2FjdHMzbDJhclVR?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Pão de Açúcar aprova emissão de debêntures de R$ 576,3 milhões para troca de créditos",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRVBxazhQdjBsRS1BRjBJbVptRjV1Q05RQ29IQXNFVTlHaDNzdkI4eHQwaGJNbmh0YTBBdW91VXdYTVVnSHRFVXdWOWRuWGNmWkJTUUl5akI3UG4zaElTOF9IRjQ0RU5CRURGbTN2bGhDb0REMGd5S3lnUDVkVGNHT09jMDE5amFXYThxTnVuWklSQXJFZ3RVMmZvdjh1eDNkXzVXYnBsSjBRWmQ2ZHhUa21aeTN0bXAyaFd6dFNlS1NPN1k3NjBXWmt4dHg1Yl82YnZpSzdEcHI1NjBnUUQ3bm90NGVJcnBpX282RzFzUF9CUQ?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "GPA entra com pedido de recuperação extrajudicial de R$ 4,5 bilhões",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Lucro do Grupo Mateus cai 36,1% no ano, mas sobe 33,3% no trimestre",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1ktOGF3VVN5NkgwOVlpTVYxYjRxUFBKNzU3VlhYN0M3el84Z2MxV0huZU9fbVk2eGVkc2lZQXdDTmJnRTVNY3NKZjRMRmtVWjFVdFZQektfcFJRN3llQzNLWG5DX1oxN1duajBERHVaczNjalpqQXN3SmRkcUdaS2VwdnlDWnd4MUVpeXd1TklLVkc5a0E?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Lucro anual do Grupo Mateus cai 36,1%, mas reage no resultado trimestral",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Projeção do Ibevar-Fia Business School indica que o varejo restrito deve avançar apenas 0,71% em dezembro, na comparação com o mesmo mês do ano anterior. No varejo ampliado, que inclui veículos e material de construção, a estimativa é de crescimen",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFJ3RzJQbTJvRGlWSmRpa1pFUVJuQ29TRVJ3RFNxYTVnbE1BV2tyTHdENTZfa1g1VHBCLXlBR3BiY2lZZGJOdGhfZEIxd1hKSXlzUXJudDhyOVRYN0lZSDR4eGpzckx3RlhlUXJ3bWtfMVNwTmt2S0RDU0R0TWFPWFRiNnhGUzg0aWxSRFI3Z21yREhMZlZjWkd6MmFTNDg?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Consumidores pretendem gastar, em média, R$ 351 com a ceia de Natal, aponta CNDL/SPC Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUR2N2FGSFRqdVFsQnVoRWhsZ2NaeXNMb3BIWGZzLXZzMElPRWJmU2lvX0tpSW95X3E0SzEyT0dMNG5ZcTYyN1FES1pzQ3dNMVpsVWpRMThLa3hrTDF5bXBzSU9QVEF5VDdldU9MZnBGS0ptTFVDdGtrU1Z3b2RvQlRiVTdYNEhLVERiWHZXbHVvcUJ4UUpFVTFybWxIb2tCd0V5S3hmTmtiUXNTUko0T1R5UQ?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Varejo restrito deve crescer 0,71% em dezembro com ceia média de R$ 351",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Bauducco expande varejo no Nordeste e chega a Sergipe às vésperas do Natal",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdHRxZmxEcF90NXBpazJpV2VQOWdWdnVLaWN6NmxKQTctbXl1d1NBYVZNOHgzQnBwZ0ZIYnNMLWlZYVVOdk9xVzdiNng2TWxjUWloVG4tNzZXdDVhOHBlRTNOb1otbGVpYnFCWkt5UFdiSnhackhkZHk5ODRBdTZ1SUxIN2hZRmZiMy1HVDZCeHdtVlBMdkFjZkw5ZDVCOE1obUFpNmptNG9XTHA5OVpOdi1wcW9xUW53QTk0VG82WlZfX1ZxenM5QW5MS0NaZGxPY2c?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Com investimento de R$ 17,5 milhões, Renner amplia presença no interior de Minas",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VSnRFSWx2alhaS2N6VmxLTHBIOEtJNWVzVGJPNzdieXdOZGQtTjR5VjJHdFZDUmR4aWpJdVo5Tm1XcW1pNkZHNVlRM1hxcVpXdGw4ak93WFdQdzl5MmVLVVFSa0VOS293aXhtUTFoeDRNaWFGSldSMA?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Redes investem em expansão física no interior de Minas e no Nordeste",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "‘Cheiro de peixe podre’: moradores reclamam de forte odor após incêndio no Assaí em BH; veja vídeo",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40ZlpocVcwUWlxVms3MTF6V2dkQ05WbjIzZThLNlFqQVEwcmhUeXlTeHlrVFBweTlHYXQwb1NkOHZQT0p5bXdBVXFKUHhfWS1CcHdWOEFkSGt0NUpsRVdtNkNjWEMwZUdRLXk4UElub2dXZHZWV1hVLQ?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Incêndio em loja do Assaí em Belo Horizonte causa transtornos com odor",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Senado aprova Política Brasileira da Alimentação Escolar com reajuste anual vinculado à inflação de alimentos",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3dOOFVsV2VqRkV2NmtrNU5HZUdoamdYNENNYkh3MGE2SEJEZm5NYlIxWDBTZnVNdHpQbmJrQW9nM3cxOUNXZWhxQW1iR3JGUWRKNDV0U2NtajdTT19yNENqNGU5MlUyYUtqanVkNzBrY2c5Z0c1aTc3c1pLWW1nYW5vLUhPXzUxRlp4N0VOeWxSaEpFZGNMR0pvandKaTBlM0RvV2prT3FBZ3BNQzJKQTZVZURYWHNTME94TjZaZDd5UTF0RjBwYk4yQWw4SVp0QlE?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Reajuste anual da merenda com base na inflação dos alimentos vai à Câmara",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMHFseFU4R0JET19fQWZHak9HN0N6VHk5U3pVQ0J3cFpheVprNmN3OGNIODlycUgyYWhoMWM5ay12UnEwNjA0d1lpeWMxVFRvcUQ5OHJ6amNFdkZxOWU1Qk9GaVJoTEpZZW5EaF9TdUhLMXBWX3Ita1lqaE9vc3J3V0pfV0poNDlYQzM0a1hIX0draVd3YmZrTDBjSmxZbW92QUpV?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Senado aprova reajuste anual da merenda escolar pela inflação de alimentos",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Segunda parcela do 13º deve injetar R$ 176,6 bilhões na economia, mas quase um terço será destinado a dívidas",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNEhEbmh6d0R2MjdyRWZTcEpYN0c5RlJRZEdPSi13ZmF5YVlvR3FyVmpqbjNBZndBQ0M5MjI3eUdMRWk0VGpMcWdsd2hudFFhRFdWOHg1Mk1YZklXX0NwV1BuejhuQjlJZ3FJMnBlamdSelVDRk9ILXEycGhwb0dxZ3hMQ1FFeTlQLVBsaUN3VVVSbTJrUjE1XzNLMUxjVl8wS2IyRzdqZXVsZExKQUR0VGpmbWlHZVRDbVNlakRIRWtidG1sRGRDaXBxTzlJOG1kUWxqZXZRMWMyRjNpNmE5cE1QNW1Nbk1zdks0?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Segunda parcela do 13º injeta R$ 176,6 bilhões, mas um terço vai para dívidas",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Confiança do consumidor sobe 4,4%, mas intenção de consumo cai pelo nono mês",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFRqWWFhcm5BOW4zTFFjMjloWTFKZE9POHBnVlJacVcybWV1V1o2cllRellJdl92T2o5eHBid2Fuc0pWbHdSdzl4M0otRXJWY25wQmFfQ3V6aldEWU5SNTJyU0pCQ3pLWnJUYVgwZlVhS3RTWjh5S1owRTgxeDdEeEhhYnJlZ1ozUXRMNDhYOTVCQ0N2RzF1WmN3WnV5NjNWYnNhWEVVVkpoeFczdng5aQ?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Confiança do consumidor cresce 4,4%, mas intenção de compra recua",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Senado aprova Desenrola 3.0 com desconto mínimo de 90% para dívidas de até R$ 10 mil e inclui MEIs",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX0VXdzAxcjVFUnVZWFZYWWVxc1Y0THlwMk1ENHAwN3BPaEFsZXN4b1h6bEtmQS0tOF91c1pERHhQQ0VvSjZYOXRHQktRaUY1Z1NQZ3RkVDk4NmJLQ3R4RTZUbGhTcEo5SUIxVEc3Z21lWjU1Ni1wY18tck9VS3dGY2JFQ05JOTVoTDRoSnA0S25VbW5hT1V5NlZ0VWczem5sczlKU3cxMmgwN2pkaFJvUkFUMnpzLUdaRm9zeWszdXUxR1N2YmgtcEQ1aS1TN28?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Senado aprova Desenrola 3.0 com desconto de 90% e inclui MEIs",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Rússia e Ucrânia fazem maior troca de prisioneiros; ataque mata 7 em Kiev",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVElVM04zMTc0WFNlUGNtOGJiQU1KME9QZ3R1Um9OMFd6YUU3N0tDTlNaNUZfZUxBUmJxOTBiaEFIZkI5NTR3aE1ITXlIMnNyLW05czVzUXRHMXpVSk16TjMteXhBQjZsc0Fzbk5yTlNQU3ZEalF6YVUzOWY0dTVrckx3S3NLejB1UlprX3ZUV2U0SHNQaHFiVXZuLWZPeFU0Z1NDTWh6RkV6blhINF9Nel91blktOEFmR1BWczMwUQ?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Rússia e Ucrânia realizam maior troca de prisioneiros após ataque a Kiev",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Em vitória de Milei, Congresso da Argentina suspende eleições primárias",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlhTeEJseDRZM2RhZkQ1WWNQUTdWWmFJMEtCcTBsblpuZTgzT1U3a0VZcXl3My02VlY3Y1lmZExTNlV2LWtPVFFSRF9VWDRLcWt0a1YxZ3pMNE5sUEcxc2ZROUlhOEJUM0dLdlJNYk5TMDYtampCZ19QTlA3MkNpWlBJMlg0M1MydVVtRmp1UjFHS1hQSFhpT2tzZFBnN2wybU9HbnY0M0R1am80enQ2dUJ1UjM?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Congresso da Argentina aprova suspensão de eleições primárias",
+      "link": "",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Reino Unido anuncia taxa universal de 150 libras para financiar a BBC",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPakxQdUJ6S09RVVppYjk5QmJzTXZWbkdrWmU2MzYxSGVEUGh5a2pxSFNsQ09aUndKQmpKVHF1LVYzWEJ3OUJzOGt1MGJBYVhWbFFsc1ZXN25wMEVBUUpRdFJ2bVROcnotZ0xJTnY5cUdoZkhuZlFPeXpKeXQ5NnlNZHFSelhNLXNRWmRibF9oclRNLVI4MG1ZX2ZCdnRtMEplb2c?oc=5",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Reino Unido cria taxa universal de 150 libras para financiar a BBC",
+      "link": "",
+      "data": "2026-12-17"
     }
   ],
   "curiosidades": [
@@ -4044,6 +4044,7 @@
     "A padronização do Palete PBR na cadeia do varejo",
     "A invenção da porta automática em supermercados",
     "A origem da palavra supermercado",
-    "A estratégia do planograma"
+    "A estratégia do planograma",
+    "A esteira rolante dos caixas de supermercado"
   ]
 }
