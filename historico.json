@@ -1,211 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Restrição às apostas online impulsiona consumo em supermercados",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Comper compra unidades do Carrefour em São Paulo e Brasília",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMGt0VERKSGhqYm5vd21HRURWMTdJN2tZSFRaeHRHNkpLMnoyOUtrU2NIblNudXRDNlpMckw5MHJpZXlGRG5QMWw3V0duSEJodm0tNVBvMHNwVFp6VEFtdGZKcXFyRXY1NHhWR2ZQOGFVZTJkRF9OZzE5TVFhcGdwbldmUVdQNGVGRG5LWXhGaFlNN2RtbU55RkJIQzZqT0pWUk90WFZaS0ptX1JqUV9XbkJiSC1UTVN0NEZMenMxMA?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Grupo Comper adquire unidades do Carrefour em São Paulo e Brasília",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Com fim da 6x1, Verdemar oficializa esquema de 15 folgas mensais; saiba como funciona",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYWMxZXIzZUZMczA2cUk4Y1ZSaVlNOUdLc0VkY1Y4U3ptXzlkYUNveTF0dkhHMk9nNnB1MW5qTXE4b0FqSlhhNWVFMEFuZmNEVy02RndQSnlzWHMwV1NXcVU5SnFvdUg2VEdXbjFZUXlzaDFFaFBLTzJhTGEyYmdNVG1ZbHlPX3lyVWNEX0g4N0l5YmJFM04xbUlxdk5aYU04eThfbFduLXJORW4yV0ZISkFOZU91RDNhZ2F5UDRGbnozRTlzc25waQ?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Verdemar: escala com 15 dias de folga por mês não performa como esperado",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmRYTFBkM0gzYlYtV2xRb0ZkQTJuaVJqTzFhcmRja3g4U2w2YUx1SlpfcUFna0F5dkEwa2xndkIwa3kwWnBRYXY5cXppRnJ4bFpoWkI5VXdySUJNVE9qVHd4V3d3SkItY2Z2RlVXRmUxZjQ1cGZEa1g1aHRDblBRWkFuelFtR0k4LXdwZzZaUl8tdkl3NHBtRHlaNS1LRHVxLVNnWG5FdExwdw?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Verdemar relata baixa performance em escala de 15 folgas mensais",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Supermercados BH abre unidade de atacado em Contagem nesta quinta-feira; confira onde",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZFRWUmEtMzczMDBJQnZJdEpkMkxhU0k1czd1SmpYNjdLT01hTTZqNmQ5RUVGUEV6VGJTVkVua3lDdUEwOTc2QTdzU1N2Q2wzWkRVWm9QclhNVEFMQ3hWMkFaRWY3YkRYMmVyVktBbl9oTDFHNUoxdXVybDVUS1hBb29Fc0pLRW5VQ0xTRHVjM3U5UnhLcVB2dWtFTmZYVVVKNjVlLXFhUlZKQmgyUUNTendLbTloSVdjOVZBN3hNZGZOMU5rbFE0R2d3?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Supermercados BH anuncia fechamento de algumas lojas aos domingos em BH",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFlSbmNtT3p2b2ZBSVpkVWoyV1lfMnBBd0xVMENLd2lfSHNrTXdqYmtsWWZlYWFqZ1dQYzNHdHd6eDN4dHFMOXZPS1FscWRUa1JMQ2VyWXVnMDFKMjZGZ1RKREk3Y3BkSXh5YjNfVEQ1dDk5ZUxHTHJ4U1pWZjZtZ2Z1dnNjZ0R5dUJINkRobWxSS3lRU2FiUUlfN1dZclpxWGFFLWJB?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Supermercados BH inaugura atacado em Contagem e fecha lojas aos domingos",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Supermercado pagará pensão vitalícia a homem torturado por suspeita de furtar carne",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlBIS3I5TEdSaWU1NVJCbGtuWHhldGF3MlEyaU1xUmZQVjRjTjBFSnJsczBSeW5OeGNmVWNQNERkUVpQT1E3eTFhUGwwMkM2bWlXaFdyeDladUp5WUlWNVJveVNMdkZzNVNpbTdNZEd0SGVzNkp3azYxWUkwdXlOODZJZkVnSmRfQkNxMGlJbUZNbjJPT2RQUU52dGRiem9XdHNRck9Tc28yNnpuN0VoYzBrbw?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Vigilância Sanitária apreende 500 kg de carne estragada em supermercado de Maceió",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWtWajZiaTNXWFd0cmF0MmZsdGI0S3Jnb1B3eUVlNUludTVFdkFpc05ONmVqNnVQVFZNN1JXdHlkaFcwYVpfNGdsOEJlM0hYdUxDSUxDUEpWTEJaSVNPdnYzRWpqWkNEbHBvQW5RNlR2el94UHhKSVBsR2FKX1BBQUNmcUg1SG1WN1pTWGFybWtnV0pqN0ZZZDRyMmc4bHNZQTYxY1ZoMVZGTXJydFlEaFpxRnJLcWVnYmVQQVYwdTBJa0RwS0w4NU00TEZWdm5lamdjZtIB4wFBVV95cUxORTE4STJ1bkIyVGdaY182YVRMdW1PaG5xcGNpeUswVWJUM0Q3MGx2NEtiVDcyWllVLVZjRGc0QXp6Z1BNckdnbUdyMDBmdjdzdjUtVjU4bFdaSDJWbFZVT2tYSnF5SExycEJzVjJJQXRwWEN0aTB0ZEpsdnNVZV9fbFBXQWtTZXY0V1ZLZ3daZ0pTdGYxY0ZjaDVDcmM3dmhteS1SN1ZxQzBFd3lMbUxuTnFKZ1I1NjQwOHozQ1FvbVN4VVNiOE5HZ01xX2VTRDJMVEh6ckVkcFZEeUJEdmtYOFdxVQ?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Supermercados enfrentam condenações judiciais e fiscalizações sanitárias",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Queiroz Atacadão expande atuação na Paraíba e chega a Santa Luzia",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnNvNV9URWRHVS1iTDV3NmlmajVRZjlKeUxvd1k3YmpyRmZncTFUSDRPZFFlYUpRMnViNFVRbUFrdUpsUWUtMzEyWm5iZDRwMGJTSW4xT2U1RnZMVEI5aXVMalpvbWJYWE43MkdrR1VITE9FYjFlbEVhOU5sdzFSeVZkNk1rVEtTaG5NMmtYcGZ3MU96NXJHbWlMT1hnc1JEVUR2V3NjUFJ3QQ?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "A hora da verdade para o Atacadão na França",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemJMSXo1T2Jia2hYY1lwZUJsbDdGS3FDM1lrVFUxZjV6T3gyU3NfS1RrOFllNTlvbFNDY0s0dS04TmtGbndfOTFLalRJX2ZoMW94SVFPRVJHcGRqR0FzdlJ5ZVJEUWdMaG14NkwxaWlGNmtPVXhCZ1k1QmtvdXU3WU4tcEJMcmNmRFE5V2pYQ3JYRWEwbkd2SVNyZzRZeTRjZFZV0gGyAUFVX3lxTE1tSkVLcjMzazl4aGhqWHB5R0RSdGZFbzBSLThnN0Y5M0w0YkY0Xy1hZ3NmVmFPVXh2aW5GNklweTZ2VHdmeXFaNnJETTF4aER1MnUzbmE0QXdGbkQ1Q1ZlNmg5YV9kb1BsdmJGb2NKOVFCaWpVVEFXZDFRV2doSTQycG4zTjVVNFZiQk9rVnV0LVZ1QWdRRDg3TlZQSGR5YTI2VUY5WG5MaHVRZURHMGxLcHc?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Redes de atacarejo expandem operações no Brasil e no exterior",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Prévia da inflação: IPCA-15 fica em 0,22% em novembro",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0JLYzU4MDZUeENEZGJ2TkFGbUxadmVnUHhSNXBIQXRyRFJuR0NwRnMtQVBWSzktbE1LcVlrUF8zMDdObUU0Qk5QcVRVRWNLV2lnZGpNZ1pkc3RTY0RlZHF5ZjdISVJxalhSenNWM3RucHZoOE1aOXFnRUl6dVBCRTFSU1Y5bXk3VUw4RlN6aUlSQUxoTVc3bnJKNEZSWGZNLXNDZjNLWmhzVW9ZTlYzSEhYeWZyaXZhenBoT1F3eUdrQnVSdVpN?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "IPCA-15 desacelera para 0,22% em novembro, mas alimentos sobem 1,51% e tomate dispara 38,92%",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRkxuMWlkbG1XaDlZQ3FoNWtYTjg5SUdVSzJpX0djMGJlYzJQOHJTM3RpcU1yQWZNMWRVaGIzcnlNYUVuNUN3OWxobUdyLWdNVnVsRTJ6UzliWkJES1Z2dDdHcGY1dnowMTdDTkJjWmo0OG1qa3A1TmEtRXZ1UXBXM0VzZjVUcFBjSnR5S0FwZndFVl9jeGRSVnNRSm1WcHhGaXgzUjVLbmNldng0STNZX1E4Z2VkS0Jxdm1wU3FSRUxEUzZxT1JabDBNQUozV3RTVEdxbnlNaHAzTTFyY09qX2ZNRVpwZVQ4LW5UaVNwbEVheFF6S2Q4?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Tomate fica 39% mais caro em novembro e puxa alta de alimentos no IPCA-15",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUdhUHd5MXNNVk5BOTZXRlJMNS05M01mZkxJTzR6Q2ZaTjFERFMwNEIybEJreUIzQmRjbGhKT3V4VktTcmwyTGFOODU4TVE0SWd2UVhQYURYVjZ5QmRqZXMwajJnLXh5MWQ5SUktY2hLQkt1bTFuVzZIZzhkQXVQSWV5UDcxVlpQbkU1b0szUTBSNnJhQmhSX2tVYXVaVGp6LV9mWXF4WDlIaGs?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "IPCA-15 sobe 0,22% em novembro com pressão forte dos alimentos",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "BC endurece regras de crédito para conter o endividamento e mira uso do rotativo",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnNwd0dwMG1MdGdXanlOaGFkTk55NUpvQ3FDM3AwNHNDYUd4T0RTU1oxS2stWHJ3dnM1NmtMeWozLTdFeVZfalNDUGZCN2VKblpaTzd1RDRzWkR1bEk0NHp1UUZHWFZZdFZBYkEydVJaS2E0RUVrT2Roek4ydGlsRjJVQm1kRThWM0F6QkhLeUZCaTQ3NUhsMGdhd1U3WVAtSDZVUFpaX1o1NERyczFWeUhBLWpaQ3A1ODhwYW5Bb9IB0wFBVV95cUxNMlI0cXZQZlRoZlZaMEh5QjVoNHhxSmVsM3B0Qk92SHJUcDltT2JwRTh6T0lRdFJxMGtxdE1nbnJkSTR1RFdqMEFRZWlYZ0Z2NUVRaU9LQ0xLUUN3YnY2bUh1UDZsSE0wckxxbExRVXd5OHR6aTgySktabjdCTi1CTDEzdGcxSTJrTGpUU3JxMVptS1VrbllVTHlsenNnS0lpX1c3OXQ0QTlUbUJ2Yld1MC10SkFPWkdScVlBbkF2WDBNT2lKc25zTGhFRURCcXhIMDFJ?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Anunciadas novas regras para conter endividamento das famílias",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzRlMkxBbU5MQndveUxVRUtGNTdUQ3hvalBEcnN0U1BNSXpGbHJJN1NGMnVmd0ZRYUVFcmt1OHJQSXJ5SkZjQlkyN0lKUWkxMUdZQ3J6ZXI2NmZXemhjSExEVFl5QzBGSXhLOUFfS1h2dXBCZzVRTjkzSUxTRnZMYXpMdjBxeUVmdHA1T1hTbVI3WmNfOUM2M25mcEc0UDU0MDFv0gGoAUFVX3lxTE9KY3RIUDc2ZUtGd2NyQzFQYVFUV0R3bFdKNXcyaGVpVXJURDdDSmdmZnpQOXVmN3Q0WFJkTkx4ZUVnWVpBM2lvQzdzYXZCOGRta19KdU54LWFyRVpVeVpXT1NPekM1a0RkYjBRVV8xbGY0REdPNS1XbnNZTEVHZlpfYzFWS1dneFlHWC1FckVTY2dhOFRMSXNTYzdKeFUxNTNBVjhReW45SQ?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "CMN aprova corte no limite do cartão para quem usa o rotativo com frequência",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlV5bzMtYklua0VlUTV6N090aDc5TUhpVE1WVG1yNzBBQndGckpwa1NhS0YxZHFHaTBWOTgyckphMnRMdnBPT2w4d004Nkd3SDhrMGpUbG9zUkhuMjdLNW03U1FPZ1RINXNaXzRQR3h5Rl9UZ3dTYTBObVFVd3h1OUdLQ2RYd016bFZYdmpyWlg?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Banco Central endurece regras de crédito para conter endividamento",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Trump pede a Putin que interrompa ataques 'por toda a Europa': 'É um banho de sangue'",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVNXbXBwM3owOTRpQnExYThsWjlzZ3E2UmtIVlYzR3ozZ2VldEVXZUd6VU9MSUxLbWQtbzJ2Ujg0aGJ5VXNjTGtRQTc2NjBiV3FxN2tsVlc2NXA4RXdCVXAtUUN1Y09EZmpESTFfaUpTakdmaTZVemlFbFNPcmlZRkhLdkg3d2RabmhYWHNGVE5FbHhOQURyOVBzdW10R1RVN3c3c1lKMWI4TkJKYnlneTl0dFhvbHljaC1Z0gHKAUFVX3lxTE1CbjJfa0hkVGlOUF9WMHdwN3VoeFJrQzJJSV9FcVJjRkdPYWtRNHNzUFI1YlVWY3MtemUzSm1ER1Y2cTNwV3lXamhRR05OSW1vX0RGUzl3OWE4SUNvM2lNakswbFV0b0RIODJYWjh5bE5KN1NFWkNFMk1SVVN0d2M0bUxkMU9rWllxUThxV2NPWGxqT3d0VzRhUktibGVlVGVCYWU3YTFmZ2RtQ0hKeDI0cWRCUlZ3ZnB0VlpyamlPUzhiLXVtNnN3bWc?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Donald Trump pede que Vladimir Putin interrompa ataques na Europa",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Senado da Argentina aprova projeto de lei que suspende eleições primárias",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmZTVk1PMVJaQ2tsRzJYTUNEUWplOTJ3NmU4YURQN1MzeHpaZklxb0ZYQmlkS3JtbGdzMmhza3VIdzhCbGJLTnVpNl84NUI5X2RGOGRDdHpORk1TRWdVTDRWeVczMTBjRENXcjBHcTlRbVFfaVpRTG9lMF9wSG1DR1lCZDdEUmk0MVVmSi1ZTy1wek1LdDVqLUgyeUhEeEV4cTYyalJvMVZTOFlueFBmaW9mR1hFRE1X?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Senado da Argentina aprova suspensão de eleições primárias",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Houthis dizem ter atacado maior refinaria de petróleo da Arábia Saudita",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEczeWtIdW9HLVRHVGNKSEZyVjMzdVg4bjdLNUI1VlFTNUM0MHpYWEViMjZmWHROcWlSMHpsOVlGZUoxNEk2VjUybXg2dkEzeUY0ZlFrVFUybGJmTEhTcVJDMlJ2YW1raTM3Ulp4ZWFRd1I3NW9mVm5EUjR0RTBLZUp1Y2xuQm1MaHpPZ2NBRS1RN3NQby1wdWtZZXRIU1BEdzlJWk85MUpYLUM1RTJXTWl5NEY4Zw?oc=5",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Houthis reivindicam ataque contra maior refinaria da Arábia Saudita",
-      "link": "",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "GPA negocia desconto de 65% em disputa bilionária com o Fisco",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1EybUNUeDlIU3BWUHBfLWZwenpaVmw2VlMxcENnM2pDaE03TUF3a2dzNVh1ZjBkbXRzSDB1QlE0RWNsWnJaa0pHdzZMM3RtVlJLZzFxS1J3bjBudnZTOUpNdEUzV2xRbmtwQWk0VVFadnhtRjFPSFV5MWtoSG8yOS1iLVRzLUsyRHFJdjUyMFlSMGJUWXlVb2hQX2U?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "GPA negocia transação envolvendo débitos e contingências tributárias",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRUw0dEdSTVlmVG4yUFVTTVQ5TmNVSWZxSDNPd0RzM3ZIQlFyR25kc2o3djBXTnhFRV81Z2liV0R6NlRiOS1vSmJRMjhfaVNqcWZUcndnMjQ3aklMQVVkQVN3cU9OaWw5MFFlb1QwSDFOMWd2NWhOMnYwWDFFbUtKMmtLQTNvcjBUUUNwbnQxMFlmb1BPTHBBN0RydGp0MElvTzEwNmVUX3dWQnI0MEplOTBtQ3ZpWENqbV9SWklGNA?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Fato relevante Pão de Açúcar (PCAR3): o acordo tributário ainda sem assinatura",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORGR1NHRlcERxb3k0d0xUNXNoNGc0RE84WmhVTHEzNUFtRDVMNkxIRk9adnE2cDRCR3A2RF91eldCZE85Y19vWXJWRDBIbWNTNjJmemVIOHp5RTA4YWVqWmh3SjZQYklFU2lhU2J5cUdFejZjalZlZEZ6dlgxcXpkcGNLN2NhdlVGcHY2V0RmVWs3UV82bWtjQ1lEdjhCOG5uNmRyYm53NHJRYmJlQ21HWG5hYUVzcDhtaHFZNHlIRQ?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "GPA negocia acordo tributário com a Receita Federal e a PGFN",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclZwb2p2QWlHVzJfZFptdTRpNGNTbmlZUUlpVTdvM01uQm1oMkhLYngtLTZYVHRrd3lEMGpMMUVCZ1hHM014UzhpaGV5dG9Ob1J4WHhwdzg4NnphYTZPa1RWZzkyQ2V6RXF6UlAyd2ZnOUh1X0FxenpTaFR1TGc2RWZNWVRDai10RTVLaGRESEdsYUhZbHhyWnV5VkpMYno5Y2fSAaIBQVVfeXFMUHJWcG9qdkFpR1cyX2RabXU0aTRjU25pWVFJaVU3bzNNbkJtaDJIS2J4LS02WFR0a3d5RDBqTDFFQmdYRzNNeFM4aWhleXRvTm9SeFh4cHc4ODZ6YWE2T2tUVmc5MkNlekVxelJQMndmZzlIdV9BcXp6U2hUdUxnNkVmTVlUQ2otdEU1S2hkREhHbGFIWWx4clp1eVZKTGJ6OWNn?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "GPA negocia acordo com o Fisco para reduzir dívida bilionária em 65%",
-      "link": "",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Assaí prepara mais de 7 mil ofertas e abre 313 lojas às 6h na Black Friday",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzFhTEc1VXBuV2U2Z0EwbUZEYllWU3ljdGtkRXQwRUUwWEhPQVE3cXRNRjRiWVdkcGlzMjNhY2JKZXdqVXRVUlg3NWxocE03bnloMHhUcy0zUTBXNEpldGRDRFpZSEFqd3ZEdVdCcWRPSVh3c1J3TVpqOUhnLWY1WnBOUlhobjBJdmw1N3NiNnp3dzlBMkZPa21YOE9lZkhnb2pFb3czMmx5LTZoanRyQU1n?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Assaí abre 313 lojas às 6h e oferece 7 mil itens em promoção na Black Friday",
-      "link": "",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "SuperLuna inaugura atacarejo em Betim (MG)",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2xxVld0YnByazFoMHBxN0NfMHlnMlY4alBZTXdWaDNQTjZxNTdwV1dnTmQyM0pWN1JwNjVkRlg1RldaRFRLVWhmOGtKbVJTOHJuUTAyekZCeE5XdENTOW9TQkM4R0RoVGhsa3FWVmxraEFUQXNIdDJEWmZfbUlEdVNEVXBZZndxVGViYXlqSnNoeW9CR2pCLV9R?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "SuperLuna inaugura unidade de atacarejo em Betim para reforçar presença em Minas",
-      "link": "",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Socos e chutes no Atacadão: comissão da CLDF pede apuração sobre transfobia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmhjSEpaY2lfb2lNRmtvdXdNTHFsakVJR3FnT2x0T2NmblZxYmVZZGZrWjB1WVNsODV5blJILVJyMExqYWFzZFhGVDN5eC1KVDZjQWNTZGZJZWZwVTNvX21nc3hRR0NUM0lsV25RWkJEU2FEa0pDVjFnbzMzOWl4V284T1V5ZDY5SkgtUlppODBlV3duZ2w4QldvZHVMY2tXcl9udW9sR044ZEtXTnc4cTVVT1ZKM1VDSXc?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Sindicato dos Comerciários vai acionar o MPT contra o Tubarão Atacadão de Campo Grande por falta de água e calor extremo",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Falc4LU1xUlBQOFJtUTJmamRCV2lGVm9mZjctdmthWGNZYTd0SHhENlY1Q1kxZ3VJRDB6RU9ZSE40a29iM2ZFSHlyZ09XaG13eW5TUkJJeGVXSGs0MGxRQVlfQURPUTFRRDdqMFlJYXRSaXYtdXYwMw?oc=5",
-      "data": "2026-11-28"
-    },
-    {
-      "titulo": "Redes de atacarejo são alvo de investigações por transfobia e condições laborais",
-      "link": "",
-      "data": "2026-11-28"
-    },
-    {
       "titulo": "Roupas ganham espaço na Black Friday, e varejo integra lojas físicas ao comércio eletrônico",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVkVFbEtLZ2RyNzZleU43WGl4bkNtdUVEOUhGZE5EWnRmMkswZ1JNTWJHbVZScnRFNlZQbnpSX1R2X2hrcFRzeXFjUDZCdmN4c3VaSk9TSm5fWU9uak1wNEk4S2dOdVNxNEYxY1dHNzRHV3R0ZlNCaHphUDFyeXBENV9jTTdFYXVuY05JdmZ1TzBDZHJmanpQOG41eGRaQjlkN1plT3k5Uk5Lb1NjbUJDb21KXy1iNmJfZWRvTDh1aEJMTElfUEJWR1JBeTBkX01WRl9DWTE2dkUtT09ZdEtQVWh4QdIB8gFBVV95cUxNd3pDVk5zMnRvdE5kOWNzTHEwMVZGTWFzNWZMMjdNeUtOVFVLZ0YxeGl3MFRodjBBc1d4OExDcTF2WVUyZEZOb1ljai0yajZUNHBlWndybUxnTTFXeWlldUFmcG9XUUZtYlFsazRTaWFORFc5b1BRVWpxQ3ZmMmNRWkdkYXZ1WWpTNkxsTjhWeE82WnY4ZV9QMTFqRTZBREY0LW84SVBxeXdwOTJqSV9wOUt3TGR1QTZBMkRPNDJkRDRWdGwwQzdzRlNKNHJxTFJnQXREMU1PNVVaQXd0TlIzM0FfWTFfN0ZfZG1kQ1lsZ3J4dw?oc=5",
       "data": "2026-11-28"
@@ -3999,6 +3794,211 @@
       "titulo": "Reino Unido cria taxa universal de 150 libras para financiar a BBC",
       "link": "",
       "data": "2026-12-17"
+    },
+    {
+      "titulo": "Guarujá é escolhida para receber a primeira Assaí Farma do litoral paulista",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlVLU19uc2x0Nm1CRnpuRDk2TVJGMmRUclpiZWMzUlU2VW5VUnFQWXdSVnhMTmpIU3NoT0ZaalRhUlB1c1FDN3pfVmNTd3NLc2NmR3pYdDJmcTBSODZrZ3dzbXY2V2diZUU4TE1WQWdHVVB3dERhMHlZUklCZ1ktX0pNcmdWZUxyYlM2QXZ2cjNpWUI5Z2puRHVPcXdKcGNWZ3laWFNMUW9XVkZKcEM4ZVZQaG43V3BhNmgxQlhCblJnNm5VVUY3cDJoTDM2TGPSAdQBQVVfeXFMTlNRVUN3RVpZZ0FCb01faVlpRURFX3ZHS1Jtb3JaT2Q1QjN3bDhQNm5uUkU2cHhLdm8xSEdMT1pBejYyTW1Gcm9pNUlqX2RvQlprSTVLaGhubUNMS0RLS2U2MVVOZWRqYVhhdmpzS0Vra3JFeFNRMDQzNkpWeUE5UHJJYUp1S01DZTFrLUp6LVp6RGV0TDdCcmJYYk55M2U3WmxWQTBUYUxKaEdUU1RIUHlSTlk4eUVHYzVzV09FWjQtUy1ZUG1SRmpDY1lxMXpvUHZOb2I?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí Farma inaugura sua primeira unidade no Guarujá (SP)",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnZDdkpndFBWMWd3Q3Z6bk10WEZjeDJhT09WS2RnX1ZGVnlXSU4wVnY1Z0oxM3pqX0kzRlVPVUEyVVIyaEw1dzJScnFydHhtMWt4aDN6Y1BRd0xaR283SVFIaFYyMVRYbmJMYWRiaFhMRk42WTdiWjFBYTJvSi1PVWZBNEJEZllpMmItNEIySVF1N3hOSUpzLQ?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí Farma chega à Baixada Santista",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kX3lILS1xa3ZHTWNoQ1YyM1FqWXZxRlN5bWVqcmt2OVNxbTQzNmVuOTFScjFDQ2JOTkZDRldLQTY5Mkdtei03OE9KWWlCSlRRQjhHTDU4OFNzeVl4QWJRckotWWw3Qm44MnN2ZEFpSDZRSzRVYWc?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí inaugura primeira farmácia na Baixada Santista",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlRRRGE4dlVobkRvT29UU19acFdhc2doeGxGOUc0U0VveDBSZ0VmTVh6QmF5bXJjOTY1LTFNZVJTVmhmMk9mRldWQjMwXzB4Y09xQ05ldWtHdW44MUhfZEpYd0xmeDVSd3lUM1VhaXhLTXF3cHNBZlZzZVZueDBBREdQOW5aY1FEYUJVdzh2R1ctUXRVaUE?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí Farma inaugura primeira unidade no litoral paulista e estreia na Baixada Santista",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Villefort chega à 40ª loja de atacarejo com investimento de R$ 54 milhões",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTN3bENsSUQ1TVEtQmJlak9JeHpvb0Q1QmF5VWlLbFE4bmd5QmpRWlViczBOVmtGQkpMci1nSG5FWExzMHZMQzEwX055dTU3eFI2MEdZVlFCR1BlQ0pxd0NZSFlEQ1RuZlBRQ29TVFVGVE5hemZ1dWlrX3FBWnhvbGlwVll3ZDZERk1BU09rdU51UzFVeEpCQXRYQV95cjc3c1NmTWNVeDdQZw?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Villefort inaugura em Pouso Alegre seu 40º atacarejo",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN0xzbEJ4V1BmakdwMVBfTmh6OWpfRGFPQ1hBWVlLbV8xRFU3SDJBb0dMSndsT0tWZmNsZDhlSERiQUFmbVhPVDM5aTZQT19WckpldExvRTFHckRVVXh0VUVGTTVGdmNxM0NMeE1UaFdfOHViYThZTmlmejRUcUhvbndFdlBqR2dJdDR6Vg?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Villefort investe R$ 54 milhões e abre 40ª unidade de atacarejo em Pouso Alegre",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Carrefour notifica ao Cade venda de 22 imóveis a fundo de investimento imobiliário Patria",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3ptbEVZYmVtbS1aa1lnbEZJRFFkcEpmR1JYenY0d3RTT3Bwb0ZjSlRnWjRYdlBkekNZRWFadFZaYXVoNjZNTzJPTVZKUDlrQ1hKNEI1LVhjbjk2SUc4X2k3WmlGSnpSNk1JcUdiLUxRQ3MyNXVSR3k3OHhjQk11SVBfLWQtT041X2ZoRl95UF9hdnVaZWNIUEJ0NGhVZ3Z6Ynl6S0poak5OLVhWSXlub1JOWGdlUzd1THFrckM0SUtwbndzTmJBeDZXVFVHZw?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Carrefour submete venda de 22 imóveis ao fundo imobiliário Patria para análise do Cade",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí: conselho aprova programa de recompra, com aquisição de até 0,814% do total de ações",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnJMU0dnRERSV3Y4cjJWQlZ0YkdZbXhhcWg1Z1I3MnJlSzEyX0dOTmpqLVExY2hqM1RVeF9LWmtkYnNPS2VDSFI1c1gtODFQbml1cl9LM3dMUDhsbXdwLTFFWk0yb3U1YkdLWm03TFJCcjFtUW5nd0FHZUp2SnhWc280SEwxX3ppN2hWTXhCUXpKVGc?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí informa que fundos e investidores atingiram 15,02% do capital em ações e derivativos",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFFvWXBiMGtXcEkyTWE1a3N5eV9oWEhvRFFoZXdfdzJ6bGEyelFxVDhsMUtWSFpRcUdRYUZSTV9pUGVPYi01ZEJZOVVWSkpDaFMzUnRIbUR1VU5Xc3VQeGZ0MWNkcUdramVOQU5VRjNxYUZmZ1lEZ2phd2lmUWIxVjRveFJPcmNiaTdleU1pSkVWUWM3X3VfeXAydlJ5cG9kTmttRURXTzE?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Assaí aprova recompra de até 0,814% do capital e comunica avanço de fatia de acionistas",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Natal de R$ 82,9 bi exige reforço no estoque do varejo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc21fNUFPY3VhZnRlYTRPUVY0RU80NlhaS0p1cW5oXzNITG0xSHlKNjBsZHh5U0ltQlRzOUxqRzYxdWJQb3F5M2JSMGVlZENGOV9rbFBKVDlUU0d5WnBUOVJZYXRENVNjcXVveGIwVkFLb1lGSDlEOTNOWkxqR3VWTkZSUEczaF9OdjZxQk5tWDMwZ9IBmgFBVV95cUxOaWQwME9WVFJzZ3lWaTFIX2tabnZzM25QNkJyU2FGODAxN3BLVTBEemNJMjFvUl9RM3F5aFlLZjZPVy1RWU5lU0NVdld6aEZLQUt3b0dJcE1mS3JST0ZXbndDVlotVEw5LU1oWkRvbWY0am40czVsMURfVnQ2Wmx1dWtYX1NDZWx3VkoxcWhqeTgtMTFYWFlkeWJR?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Presentes mais caros, orçamento pressionado: 43% pretendem gastar mais no Natal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWgyQVVKeW1mTkItVTZvZWVwRUVXcVN3N1ZCNUxiSzMyTld6UlNjU3ZYUnVtSU5yVXpBUGFnYzA5eTFER2RHRWEwbmQ3RFItOWR0OGxhdlBWb2Njd1Y0czNNY3VzVW8zVnZWSGlnYnU0d2JIMVE1WXZ2Q3JRZ1llWUVidkdQQ3hhdWZ2NURLSDFTdzExWnN1QXpic0w1TkgyWGNac2gydEd4QQ?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Varejo se prepara e planeja estoques para movimentar R$ 82,9 bilhões no Natal",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkhXSVJBT3I4V1ZIcVFtaUd2N3VDNGtNeFItdDJrOFVtU2tpZHpxa19pbjBUUDBYcDZVbC1xN0hndk1NeTNScnFtTTFWNXBEWFlwa0VhdWdrVWNfYnRSUmRzOHFKTkcxQVozTC1TVDZtUFJEV0RaMGdmOEd5SkFxYndUc3dMM2l0VmFzTkdmeHREWEVFV1p3V0tMRlR0QXduNDBob3lCUWYzanNOUUZDdlFIX1JKcDc5eDU4?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Comércio reforça estoques para movimentar R$ 82,9 bilhões no Natal",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Carne suína custa 60% menos que a bovina e é destaque nas ceias de fim de ano",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlVNNGcxd05pcW1sRnk3eDh5aTRlQ3VTMmxoTDR4WXEyR2tmR3JyUFFiS0EwTFJ6elJUWXpMaFIwSWRsQmY2SkxJVlRfSl9UM3BVZ2dGNGpadlhnX2NRZDBjTmpPU0h2QWg4MGRyVTUxZ3VUZWZvcEhVdUFVY3I5aDFlYTIzSW9EUThXTTR3UHhOS0JYaXRobVI0QUlaUGVIZ2ppRV9QTklUU1A5Q0tDNE1DUU4zN0FQRVhn?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Carne suína tem preço 60% menor que bovina e ganha destaque no cardápio de fim de ano",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "IPCA deve acelerar nos próximos meses e bater em 6,05% anuais em fevereiro, diz BC",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ01zOFpUY21uX3lfOVE1Yk55Uy1KOTYzcmdoYWVUaEppa1ljNzRxMURLZUxhWEItNEkwZDZCZDlhNVo1RndOMXlmQ1dCZlg0Zi1UQkdiTUJZZzIxVENXTnVYRlJCQ2VEb3JNNm1vZTNtcFNybWxvTm9LODlvZGdWQkl0Rk9VQU9HNmg1dG9GREhIZUZRaHcwdnhUUlMyNEpvcmRoUklUdGtCRWQyVG1fX0dqcVRneFIwaUHSAb8BQVVfeXFMT3hzelVIdEl3aUEwTXFvcU1ZU1RTSWpQR1RnelVIcXlxNVk4Wmp6ZWJ6MjJ5eEJsZHhtRlZjVUFtODBMUFQxQTJLcnJaT2lua3FaaTZFRzM0czJ4d01hSTlzSG9OSng1U3V4NXhYSENraW9BWlc1OFdoajZDTUpoNENnMGRER05Sa1dyUjFhRDFENFdWWkc1UlBGdlpmRUlIX0NhR2Y2RHdVYVBDQ19UOEI1U2ZOb0poX2Q2dEVNTkE?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "IPCA deve chegar a 6,05% em 12 meses em fevereiro de 2027, projeta BC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JbHNFSlhNVVFmMVJmY1VkNkstTm5ZaDVSQTFYeWVabWpnRTQwVnV6ZF9fM2VKV0VJblpwWDFkTm9JU1EzSVBxZFpUVVRnVzRlUUZKYVVYNC1hQzJUNzhtc0pqOWJCRDNZSEFyS043SUNSQ3UxTlFlRg?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "PIB 2027: BC corta projeção para 0,7% e o que esperar",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1U2QmI1aGZ2OVhxdUxwZzkwM1RjTVRXaF9KSWRyWkdZYnpxWmJpeUhuelpxUTR0MUQzSUFlTnQyOTBxTTE2MnlPTFpsNkxSa1V2cTN1Z2d0S1paMVFJbWdxajVTUGlkb3RSbHdNS3U5cEYybU5lTTFoaHQtTkJ3c0NWUGdaXy1FUmc?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Inflação deve atingir 6,05% em fevereiro de 2027, projeta Banco Central",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDBWX2pLTWJZSUJDR1N5QnFTWm5LRFJqVFZRd2xnc3VodVYtZEZIeDJJRXZhYVQ4cDZHYmNILWlmdWFVdjFxZDMxMnpNaUJ6NGRyVWhHR0V0WGlZNEZpcDBxQ3NfclVDVU5FdEhxcnNZMG1PSWkxaGo1VXRiR1pfZ0dUc3NKY1VQSnVHSjROUmF5UE1IcUFRZl9BY0ZWMFR1MXN3SnIyX29WZw?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "BC corta PIB de 2027 à metade e sobe IPCA a 5,1%",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzhwZ3RkTDVuUkpPRHl5RDd5TnFseDFaVUprLXNyQktpd01OWnpPLTJpZU5PZVNqUUxpb0puaDd2VjVNRG9McFZ1X1pNODZ4UkJtTVF6MUJ4RjN4azJnN1NXdE5wM2Z3NnJmWDJMUmJkUmJxZ3hIN2ViYnZxNDZtQ2pKUDBpSnQzNlBfMUdXWkU1QzdVQml0LQ?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "BC reduz previsão do PIB de 2027 de 1,4% para 0,7%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeTVaUTJKenFNRHRXYjFsUGhfeE5QQjd2WDJHRkZhOEJ3Y1Q0V3lmRE5vUFE3Zm1FeTRpRVdzdFBZOUUxZTNLaXhOeV9jSmJQVDZXbGFMWHJzcm5VX1RGdA?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "BC vê economia crescendo só 0,7% em 2027 e inflação maior",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xNGwyc2k0Y1FyUEJLY0FYOXFwYXlmYld6NUpfMXZGRTBnVHY3VjFvdVdFRE1yNU5GeFlHbVlkc2ItaXNMUU00YXJZU2VqaUpQNjJTaFA0NlNiTmtGaTBNMXc5RXlVRDNZMzdqdFl1UWdaUjNKazVnYVlVUmJPLTg?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Banco Central reduz para 0,7% previsão do PIB em 2027",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbExnYTFXODhXbGVtenJHZ3RjLWR6YXBVTnVZWGFta3ExZHZhcTY0S1N6UkxsUDRvTnlpWWRWcjk0akdrVkdhTldMaVp1VzVSbldqVnZ4V3dRRlpsQjRQMnMtM0NJUmZPTnJncDFJZzZJZ0dOSDc5Zm83Qkx0UnNZYXBRb0hYTm9TREF3aXVHZDB0M1lvRWRqNXBjMkFGZm9VWTBVQ1d3?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Banco Central corta pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlRVRWhHNkRpdXJHWEpKaHZibVdhMWF0LThha0NzamhIUWtIT0VjZnpSdFFSUVJVTFdZcFNDU2tpSTlKempqZ0xjV3pYRG54QWZVdlE4MHA4NGVNRjMzVmhnZ3FsaGpqb3RvQTZrRGc2NFQ3NUlhdDhYNnAtN3l3NnBB?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS01uYTJSVWMteVV0aDRlQTAxeDJsVFNjX3RyeHo5R2YwSDVSdTVKcFBXZGJiWk1VNjlMYnBGY2g2Q19aal9xZ0IzUE5DcUxFeUhpY3lsMGZyTnFoSnNZQklUZ0xHMy0yNW04eDB1Uk16Z0NJNk1nMjJ1Vm5VajRvRjBkd25oQ21NeWp2T1V1S1lRUkllMG53Z05aTDF6T1dCZ0xiNg?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Banco Central corta previsão do PIB de 2027 para 0,7% e alerta para inflação em 6,05%",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Endividamento das famílias brasileiras atinge 50% da renda em setembro de 2026",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjFyUUQ2bTlydUdSWHdwRl9KU0lBY0tIY3N0Q3pqanNVNDVnN1BMVFpRQjl6dFRRUXJhZk5BYy1SU0syaDl2M1BpNHNFM0hnMTRRbFk2UGxORklpNVJvYlFlVWFkdEdXcUh6cDRWX25VTDlFLTBqVDRjYWVzS3RhNDFUYXdocjIyTlhvcU1rb05qRy1RTVdpeFlqRjh2WlF4bWxFc3BrTFpUbzlVbFRRaFQteW9wNkU?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "CRÉDITO CARO E INADIMPLÊNCIA EM ALTA: NO GOVERNO LULA, DÍVIDA DAS FAMÍLIAS ENCOSTA NO RECORDE E RENDA FICA COMPROMETIDA",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeHlPRzFubkZsZXc0LUVXTXhjc0pENDBIVzlld3NQbksxZkltRGZxZnN3UDNJNEdzNFg2cE5zenlMS240My0xbHZYRG1kMHpuZ1MyTnM0MmxMT09nNW1GTkZRSFFuNTdlbXBrVWVkVjdsMDZqQTUwYlhEY2VDUzlsckhCU1hlWE8yZmg5Unl4Znp3MVZ4UHZ4T3lXZTJDWTRnYW9QeTlBaWlaYVE0eXpYbFZxeTlQQzUxUHJ4SHRFX2JrVUxOZG9kYnhSMnhOdDZaVk1HeHBpTUxKQjVQdGFBRGduVUt0eGV1d1E?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Endividamento das famílias atinge 50% da renda em setembro e pressiona poder de compra",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "PIB do agro em 2027: Banco Central prevê crescimento zero",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYUp0OHh4TDZ1b1lBeDh0RUEzNWFfS0lSQUF6cGVyLThEVVgxdFZNZmNFUTdCRG5LSEwxLW1Zd1l3OWVVaTRyT1piWlg5Vk1qa2puenpuQmdFclprZEpycVQxeFZOYWFYMVdJ?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Banco Central projeta crescimento zero para o PIB agropecuário em 2027",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMFlSdm9xUUNkTDcyTVVlMEo3TkVVaEZPS2R3U0l3Z0Z0Rk56OS0wUEZoVzJCV1d6akw3UnowOG9JUjU4S1BpY1ZkNi1WMDR5T0g5UEhqLWlLX1FwTkk5ZXVMd29IR1VhTzJRbGlubWNfSEJPNWl4QmlhZEFyVzg1V1l5T3I0NWI3QU90azZ5Q3lEOEdoVVZ0REliYUpyc1Vpd2VIWXFIdkhLUzFTZGtpY0xEd1R5NmIxenFrakJNdzRjeXFqT2RnemdEOUN4cGtnRHlXQlBB0gHkAUFVX3lxTFBpWmlYS1BpUHZKMlNzajI0OUpaTTRINzE1LXdua0pvd2xFM2NYaU9IbkhjdExicmV6QnRlUjNUWThDTGxOcm5UWVcwLXdsUllYT1Mtcl9QOUZFSlBSLWN2YTQ2NEJ4QU9DNUJVQ0NRV29reDhfTmdWUldnVlAyUlJZMHNLUHEwd091V2dwOGFiWTJsWlpWRFNoOUFmeHNOaGtfbXBjbHdWQnZsNmdheXYwdV9YRWx6WE9sY056OWJyWEhhT096V0VyX2pNbTFKTHlid2gyd0ZhSi1RYzNfT2tOc1Nfeg?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Irã relata explosão de quatro embarcações por minas no estreito de Ormuz",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Premiê do Reino Unido propõe fechar Câmara dos Lordes e trocar por Senado",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQlhNVi1BajhmcWphT1NJUV9SRUNVTk53ajZGcVZMYWwwckJBbVVHT1IxaWl2M21xTlNmLTFpUU84Zk9PQ2VnLVlmN0l5RTRLcW5DMDU5amo4RzFCZ1F4MnRscENYTXZMVmo4c1pzOVV0WjNUV2JicEpScjgySzVCSWx0enE5SFlNQ0pmbTJHN3FhdXdteGJieVd4d3VmWTNNWDg5OGZuWUxkT2ZZWERHY3JxaHRiZW16?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Primeiro-ministro britânico apresenta proposta para fechar a Câmara dos Lordes",
+      "link": "",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Vice-presidente das Filipinas sofre impeachment e perde cargo",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUtlaHFfRnc4WllDa3NncXhkeTV3Y1d1LV84ZDB1VXNGTTBIUmpsN2xLU1pFVkJ4YU5LcVowWjhBa1VITlFBWm9ReVhzaDJ6Z3NLNXBNdF9wMXpvQno5dGwwUlhtQ2h1bUt6MUNzZHZSNnpNM1ZwX1VJM0poc1I0TEc0YUJ3Sk5OTDNBeVhDNzZ1QmhYT284alJscGxFTHZLWHdPLUJxSS0?oc=5",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Senado das Filipinas aprova impeachment e destitui vice-presidente Sara Duterte",
+      "link": "",
+      "data": "2026-12-18"
     }
   ],
   "curiosidades": [
@@ -4045,6 +4045,7 @@
     "A invenção da porta automática em supermercados",
     "A origem da palavra supermercado",
     "A estratégia do planograma",
-    "A esteira rolante dos caixas de supermercado"
+    "A esteira rolante dos caixas de supermercado",
+    "A origem do modelo 'Cash and Carry'"
   ]
 }
